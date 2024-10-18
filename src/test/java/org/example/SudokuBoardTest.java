@@ -3,8 +3,6 @@ package org.example;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-import java.util.Arrays;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 class SudokuBoardTest {
@@ -12,13 +10,16 @@ class SudokuBoardTest {
     @DisplayName("check if two boards are different")
     public void checkIfTwoBoardsAreDifferent() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
+
         SudokuBoard sudokuBoard = new SudokuBoard(solver);
         SudokuBoard sudokuBoard2 = new SudokuBoard(solver);
+
         sudokuBoard.solveGame();
         sudokuBoard2.solveGame();
-        printBoard(sudokuBoard);
-        System.out.println();
-        printBoard(sudokuBoard2);
+
+        System.out.println(printBoard(sudokuBoard));
+        System.out.println(printBoard(sudokuBoard2));
+
         assertNotEquals(sudokuBoard, sudokuBoard2);
     }
     @Test
@@ -95,12 +96,16 @@ class SudokuBoardTest {
         return true;
     }
 
-    private void printBoard(SudokuBoard board) {
+    private String printBoard(SudokuBoard board) {
+        String table = "";
+        StringBuilder builder = new StringBuilder();
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
-                System.out.print(board.getCoordinate(i,j) + " ");
+                builder.append(board.getCoordinate(i,j) + " ");
             }
-            System.out.println();
+            builder.append("\n");
         }
+        table = builder.toString();
+        return table;
     }
 }
