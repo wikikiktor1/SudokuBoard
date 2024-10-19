@@ -7,8 +7,8 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
     public boolean solve(SudokuBoard board) {
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
-                if (board.getCoordinate(i,j) == 0) {
-                    int[] tab = new int [9];
+                if (board.getCoordinate(i, j) == 0) {
+                    int[] tab = new int[9];
                     for (int z = 0; z < 9; z++) {
                         tab[z] = z + 1;
                     }
@@ -20,13 +20,13 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
                         tab[z] = a;
                     }
                     for (int k = 0; k < 9; k++) {
-                        if (isNumberInSquare(board.getBoard(),i,j,tab,k)) {
-                            board.setCoordinate(i,j,tab[k]);
+                        if (isNumberInSquare(board.getBoard(), i, j, tab, k)) {
+                            board.setCoordinate(i, j, tab[k]);
 
                             if (solve(board)) {
                                 return true;
                             } else {
-                                board.setCoordinate(i,j,0);
+                                board.setCoordinate(i, j, 0);
                             }
                         }
                     }
@@ -36,7 +36,8 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
         }
         return true;
     }
-    private static boolean isNumberInRow(int[][] board, int row, int[] number, int k) {
+
+    static boolean isNumberInRow(int[][] board, int row, int[] number, int k) {
         for (int i = 0; i < 9; i++) {
             if (board[row][i] == number[k]) {
                 return true;
@@ -45,7 +46,7 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
         return false;
     }
 
-    private static boolean isNumberInColumn(int[][] board, int column, int[] number, int k) {
+    static boolean isNumberInColumn(int[][] board, int column, int[] number, int k) {
         for (int i = 0; i < 9; i++) {
             if (board[i][column] == number[k]) {
                 return true;
@@ -54,7 +55,7 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
         return false;
     }
 
-    private static boolean isNumberInBox(int[][] board, int row, int column, int[] number, int k) {
+    static boolean isNumberInBox(int[][] board, int row, int column, int[] number, int k) {
         int localBoxRow = row - row % 3;
         int localBoxColumn = column - column % 3;
 
@@ -68,9 +69,53 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
         return false;
     }
 
-    private static boolean isNumberInSquare(int[][] board, int row, int column, int[] number, int k) {
-        return !isNumberInBox(board,row,column,number,k)
-                && !isNumberInRow(board,row,number,k)
-                && !isNumberInColumn(board,column,number,k);
+    static boolean isNumberInSquare(int[][] board, int row, int column, int[] number, int k) {
+        return !isNumberInBox(board, row, column, number, k)
+                && !isNumberInRow(board, row, number, k)
+                && !isNumberInColumn(board, column, number, k);
+    }
+
+    static String printBoard(SudokuBoard board) {
+        String table = "";
+        StringBuilder builder = new StringBuilder();
+        for (int i = 0; i < 9; i++) {
+            for (int j = 0; j < 9; j++) {
+                builder.append(board.getCoordinate(i, j) + " ");
+            }
+            builder.append("\n");
+        }
+
+        table = builder.toString();
+        return table;
+    }
+
+    static boolean isBoardCorrect(SudokuBoard board) {
+        int[][] wholeBoard = board.getBoard();
+        int[] wholeNumbers = new int[9];
+
+        for (int i = 0; i < 9; i++) {
+            wholeNumbers[i] = i + 1;
+        }
+
+        for (int i = 0; i < 9; i++) {
+            for (int j = 0; j < 9; j++) {
+                if (!isNumberInRow(wholeBoard, i, wholeNumbers, j)
+                    || !isNumberInColumn(wholeBoard, i, wholeNumbers, j)) {
+                    return false;
+                }
+            }
+        }
+
+        for (int i = 0; i < 9; i += 3) {
+            for (int j = 0; j < 9; j += 3) {
+                for (int k = 0; k < 9; k++) {
+                    if (!isNumberInBox(wholeBoard, i, j, wholeNumbers, k)) {
+                        return false;
+                    }
+                }
+            }
+        }
+
+        return true;
     }
 }

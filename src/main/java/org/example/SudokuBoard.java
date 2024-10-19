@@ -13,7 +13,7 @@ public class SudokuBoard {
         this.solver = solver;
     }
 
-    public boolean solveGame(){
+    public boolean solveGame() {
         return solver.solve(this);
     }
 
@@ -31,8 +31,14 @@ public class SudokuBoard {
 
     @Override
     public boolean equals(Object o) {
-        if (this == o) return true;
-        if (o == null || getClass() != o.getClass()) return false;
+        if (this == o) {
+            return true;
+        }
+
+        if (o == null || getClass() != o.getClass()) {
+            return false;
+        }
+
         SudokuBoard that = (SudokuBoard) o;
         return Objects.deepEquals(board, that.board);
     }
