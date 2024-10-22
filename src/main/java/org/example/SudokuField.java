@@ -5,7 +5,6 @@ import java.util.List;
 
 public class SudokuField {
     private int value;
-    private List<Observer> observers = new ArrayList<>();
 
     public int getFieldValue() {
         return value;
