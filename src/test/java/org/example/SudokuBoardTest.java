@@ -3,6 +3,8 @@ package org.example;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
+import javax.lang.model.type.NullType;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 class SudokuBoardTest {
@@ -27,9 +29,7 @@ class SudokuBoardTest {
     public void checkIfBoardIsCorrect() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard sudokuBoard = new SudokuBoard(solver);
-
         sudokuBoard.solveGame();
-
         assertTrue(BacktrackingSudokuSolver.isBoardCorrect(sudokuBoard));
     }
 

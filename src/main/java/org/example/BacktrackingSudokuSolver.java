@@ -37,31 +37,31 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
         return true;
     }
 
-    static boolean isNumberInRow(int[][] board, int row, int[] number, int k) {
+    static boolean isNumberInRow(SudokuField[][] board, int row, int[] number, int k) {
         for (int i = 0; i < 9; i++) {
-            if (board[row][i] == number[k]) {
+            if (board[row][i].getFieldValue() == number[k]) {
                 return true;
             }
         }
         return false;
     }
 
-    static boolean isNumberInColumn(int[][] board, int column, int[] number, int k) {
+    static boolean isNumberInColumn(SudokuField[][] board, int column, int[] number, int k) {
         for (int i = 0; i < 9; i++) {
-            if (board[i][column] == number[k]) {
+            if (board[i][column].getFieldValue() == number[k]) {
                 return true;
             }
         }
         return false;
     }
 
-    static boolean isNumberInBox(int[][] board, int row, int column, int[] number, int k) {
+    static boolean isNumberInBox(SudokuField[][] board, int row, int column, int[] number, int k) {
         int localBoxRow = row - row % 3;
         int localBoxColumn = column - column % 3;
 
         for (int i = localBoxRow; i < localBoxRow + 3; i++) {
             for (int j = localBoxColumn; j < localBoxColumn + 3; j++) {
-                if (board[i][j] == number[k]) {
+                if (board[i][j].getFieldValue() == number[k]) {
                     return true;
                 }
             }
@@ -69,7 +69,7 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
         return false;
     }
 
-    static boolean isNumberInSquare(int[][] board, int row, int column, int[] number, int k) {
+    static boolean isNumberInSquare(SudokuField[][] board, int row, int column, int[] number, int k) {
         return !isNumberInBox(board, row, column, number, k)
                 && !isNumberInRow(board, row, number, k)
                 && !isNumberInColumn(board, column, number, k);
@@ -90,7 +90,7 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
     }
 
     static boolean isBoardCorrect(SudokuBoard board) {
-        int[][] wholeBoard = board.getBoard();
+        SudokuField[][] wholeBoard = board.getBoard();
         int[] wholeNumbers = new int[9];
 
         for (int i = 0; i < 9; i++) {
