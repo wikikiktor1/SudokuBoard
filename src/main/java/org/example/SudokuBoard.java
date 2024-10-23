@@ -1,9 +1,7 @@
 package org.example;
 
-import java.lang.reflect.Array;
 import java.util.Arrays;
 import java.util.Objects;
-import java.util.Random;
 
 public class SudokuBoard {
     public SudokuField[][] board = new SudokuField[9][9];

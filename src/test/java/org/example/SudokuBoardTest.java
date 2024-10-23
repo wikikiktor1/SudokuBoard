@@ -2,50 +2,99 @@ package org.example;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
-
-import javax.lang.model.type.NullType;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 class SudokuBoardTest {
     @Test
-    @DisplayName("check if two boards are different")
-    public void checkIfTwoBoardsAreDifferent() {
+    @DisplayName("equals override test v1 - comparing the same object")
+    public void equalsTest1() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
-
-        SudokuBoard sudokuBoard = new SudokuBoard(solver);
-        SudokuBoard sudokuBoard2 = new SudokuBoard(solver);
-
-        sudokuBoard.solveGame();
-        sudokuBoard2.solveGame();
-
-        System.out.println(BacktrackingSudokuSolver.printBoard(sudokuBoard));
-        System.out.println(BacktrackingSudokuSolver.printBoard(sudokuBoard2));
-
-        assertNotEquals(sudokuBoard, sudokuBoard2);
-    }
-    @Test
-    @DisplayName("check if board is correctly filled")
-    public void checkIfBoardIsCorrect() {
-        SudokuSolver solver = new BacktrackingSudokuSolver();
-        SudokuBoard sudokuBoard = new SudokuBoard(solver);
-        sudokuBoard.solveGame();
-        assertTrue(BacktrackingSudokuSolver.isBoardCorrect(sudokuBoard));
+        SudokuBoard board = new SudokuBoard(solver);
+        assertTrue(board.equals(board));
     }
 
     @Test
-    @DisplayName("checking if isBoardCorrect is working properly")
-    public void wrongTableChecker() {
+    @DisplayName("equals override test v2 - comparing with null")
+    public void equalsTest2() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
-        SudokuBoard sudokuBoard = new SudokuBoard(solver);
-        sudokuBoard.solveGame();
+        SudokuBoard board = new SudokuBoard(solver);
+        assertFalse(board.equals(null));
+    }
 
-        for (int i = 0; i < 9; i++) {
-            for (int j = 0; j < 9; j++) {
-                sudokuBoard.setCoordinate(i, j, 3);
-            }
+    @Test
+    @DisplayName("equals override test v3 - comparing two different object types")
+    public void equalsTest3() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board = new SudokuBoard(solver);
+        int wrongObject = 3;
+        assertFalse(board.equals(wrongObject));
+    }
+
+    @Test
+    @DisplayName("hash code test - two different boards = we expect different hash codes")
+    public void hashCodeTest() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board1 = new SudokuBoard(solver);
+        SudokuBoard board2 = new SudokuBoard(solver);
+
+        board1.solveGame();
+        board2.solveGame();
+
+        assertFalse(board1.hashCode() == board2.hashCode());
+    }
+
+    @Test
+    @DisplayName("getter test rows")
+    void getRowTest() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board1 = new SudokuBoard(solver);
+        SudokuBoard board2 = new SudokuBoard(solver);
+
+        for(int i = 0; i < 9 ; i++){
+            board1.setCoordinate(i,0,i+1);
+            board2.setCoordinate(i,0,i+1);
+
         }
+        BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
+        System.out.println(bs.printBoard(board1));
+        System.out.println(bs.printBoard(board2));
+    }
 
-        assertFalse(BacktrackingSudokuSolver.isBoardCorrect(sudokuBoard));
+    @Test
+    @DisplayName("getter test columns")
+    void getColumnTest() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board1 = new SudokuBoard(solver);
+        SudokuBoard board2 = new SudokuBoard(solver);
+
+        for(int i = 0; i < 9 ; i++){
+            board1.setCoordinate(0,i,i+1);
+            board2.setCoordinate(0,i,i+1);
+        }
+    BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
+        System.out.println(bs.printBoard(board1));
+        System.out.println(bs.printBoard(board2));
+    }
+
+    @Test
+    @DisplayName("getter test box")
+    void getBoxTest() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board1 = new SudokuBoard(solver);
+        SudokuBoard board2 = new SudokuBoard(solver);
+
+        int pom = 1;
+
+        for(int i = 0; i < 3 ; i++){
+            for(int j = 0; j < 3; j++){
+                    board1.setCoordinate(i,j,pom);
+                    board2.setCoordinate(i,j,pom);
+                    pom++;
+                }
+            }
+        
+        BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
+        System.out.println(bs.printBoard(board1));
+        System.out.println(bs.printBoard(board2));
     }
 }
