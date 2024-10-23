@@ -92,7 +92,7 @@ class SudokuBoardTest {
                     pom++;
                 }
             }
-        
+
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
         System.out.println(bs.printBoard(board1));
         System.out.println(bs.printBoard(board2));
