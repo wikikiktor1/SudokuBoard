@@ -130,7 +130,7 @@ class SudokuBoardTest {
         assertTrue(result);
     }
     @Test
-    @DisplayName("testing checkBoard function")
+    @DisplayName("testing checkBoard function v2")
     void boardChecker2() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard sudokuBoard = new SudokuBoard(solver);
@@ -146,7 +146,7 @@ class SudokuBoardTest {
         assertFalse(result);
     }
     @Test
-    @DisplayName("testing checkBoard function")
+    @DisplayName("testing checkBoard function v3")
     void boardChecker3() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard sudokuBoard = new SudokuBoard(solver);
@@ -165,7 +165,7 @@ class SudokuBoardTest {
         assertFalse(result);
     }
     @Test
-    @DisplayName("testing checkBoard function")
+    @DisplayName("testing checkBoard function v4")
     void boardChecker4() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard sudokuBoard = new SudokuBoard(solver);

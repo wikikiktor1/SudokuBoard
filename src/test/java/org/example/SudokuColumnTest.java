@@ -18,7 +18,7 @@ class SudokuColumnTest {
         assertTrue(col.verify());
     }
     @Test
-    @DisplayName("test sudoku row verification (expected false)")
+    @DisplayName("test sudoku column verification (expected false)")
     void expectedWrongVerifyV1() {
         SudokuField[] test = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
@@ -29,7 +29,7 @@ class SudokuColumnTest {
         assertFalse(col.verify());
     }
     @Test
-    @DisplayName("test sudoku row verification (expected false)")
+    @DisplayName("test sudoku column verification (expected false)")
     void expectedWrongVerifyV2() {
         SudokuField[] test = new SudokuField[9];
         for (int i = 0; i < 9; i++) {

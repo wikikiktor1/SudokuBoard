@@ -49,7 +49,7 @@ class BacktrackingSudokuSolverTest {
         assertFalse(bs.isBoardCorrect(sudokuBoard));
     }
     @Test
-    @DisplayName("checking if isBoardCorrect is working properly v1")
+    @DisplayName("checking if isBoardCorrect is working properly v2")
     public void wrongTableCheckerV2() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard sudokuBoard = new SudokuBoard(solver);
