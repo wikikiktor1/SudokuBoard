@@ -33,12 +33,8 @@ public class SudokuBoard {
             if (!getColumn(i).verify()) {
                 return false;
             }
-        }
-        for (int i = 0; i < 9; i += 3) {
-            for (int j = 0; j < 9; j += 3) {
-                if (!getBox(i, j).verify()) {
-                    return false;
-                }
+            if (!getBox(i - i % 3, i - i % 3).verify()) {
+                return false;
             }
         }
         return true;
@@ -59,7 +55,7 @@ public class SudokuBoard {
     public SudokuRow getRow(int y) {
         SudokuField[] row = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
-            row[i] = board[i][y];
+            row[i] = board[y][i];
         }
         return new SudokuRow(row);
     }
@@ -67,7 +63,7 @@ public class SudokuBoard {
     public SudokuColumn getColumn(int x) {
         SudokuField[] column = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
-            column[i] = board[x][i];
+            column[i] = board[i][x];
         }
         return new SudokuColumn(column);
     }

@@ -20,7 +20,7 @@ class SudokuBoxTest {
     }
     @Test
     @DisplayName("test sudoku box verification (expected false)")
-    void expectedWrongVerify() {
+    void expectedWrongVerifyV1() {
         SudokuField[] test = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
             test[i] = new SudokuField();
@@ -28,5 +28,58 @@ class SudokuBoxTest {
         }
         SudokuBox box = new SudokuBox(test);
         assertFalse(box.verify());
+    }
+    @Test
+    @DisplayName("test sudoku box verification (expected false)")
+    void expectedWrongVerifyV2() {
+        SudokuField[] test = new SudokuField[9];
+        for (int i = 0; i < 9; i++) {
+            test[i] = new SudokuField();
+            test[i].setFieldValue(0);
+        }
+        SudokuBox box = new SudokuBox(test);
+        assertFalse(box.verify());
+    }
+    @Test
+    @DisplayName("equals override test v1 - comparing the same object")
+    public void equalsTest1() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board = new SudokuBoard(solver);
+        board.solveGame();
+        SudokuBox box = board.getBox(0,0);
+        assertTrue(box.equals(box));
+    }
+    @Test
+    @DisplayName("equals override test v2 - comparing with null")
+    public void equalsTest2() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board = new SudokuBoard(solver);
+        board.solveGame();
+        SudokuBox box = board.getBox(0,0);
+        assertFalse(box.equals(null));
+    }
+
+    @Test
+    @DisplayName("equals override test v3 - comparing two different object types")
+    public void equalsTest3() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board = new SudokuBoard(solver);
+        board.solveGame();
+        SudokuBox box = board.getBox(0,0);
+        int wrongObject = 3;
+        assertFalse(box.equals(wrongObject));
+    }
+
+    @Test
+    @DisplayName("hash code test - two different boards = we expect different hash codes")
+    public void hashCodeTest() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard board1 = new SudokuBoard(solver);
+        SudokuBoard board2 = new SudokuBoard(solver);
+        board1.solveGame();
+        board2.solveGame();
+        SudokuBox box1 = board1.getBox(0,0);
+        SudokuBox box2 = board2.getBox(0,0);
+        assertFalse(box1.hashCode() == box2.hashCode());
     }
 }

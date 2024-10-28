@@ -1,5 +1,8 @@
 package org.example;
 
+import java.util.Arrays;
+import java.util.Objects;
+
 public class SudokuRow {
     private SudokuField[] row = new SudokuField[9];
 
@@ -17,8 +20,27 @@ public class SudokuRow {
                 } else {
                     tab[value - 1] = true;
                 }
+            } else {
+                return false;
             }
         }
         return true;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (o == null || getClass() != o.getClass()) {
+            return false;
+        }
+        SudokuRow sudokuRow = (SudokuRow) o;
+        return Objects.deepEquals(row, sudokuRow.row);
+    }
+
+    @Override
+    public int hashCode() {
+        return Arrays.hashCode(row);
     }
 }

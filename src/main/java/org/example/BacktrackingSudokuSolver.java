@@ -100,22 +100,12 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
                 if (!isNumberInRow(wholeBoard, i, wholeNumbers, j)
-                    || !isNumberInColumn(wholeBoard, i, wholeNumbers, j)) {
+                    || !isNumberInColumn(wholeBoard, i, wholeNumbers, j)
+                    || !isNumberInBox(wholeBoard,i - i % 3, j - j % 3, wholeNumbers, j)) {
                     return false;
                 }
             }
         }
-
-        for (int i = 0; i < 9; i += 3) {
-            for (int j = 0; j < 9; j += 3) {
-                for (int k = 0; k < 9; k++) {
-                    if (!isNumberInBox(wholeBoard, i, j, wholeNumbers, k)) {
-                        return false;
-                    }
-                }
-            }
-        }
-
         return true;
     }
 }

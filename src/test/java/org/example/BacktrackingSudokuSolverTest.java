@@ -34,8 +34,8 @@ class BacktrackingSudokuSolverTest {
     }
 
     @Test
-    @DisplayName("checking if isBoardCorrect is working properly")
-    public void wrongTableChecker() {
+    @DisplayName("checking if isBoardCorrect is working properly v1")
+    public void wrongTableCheckerV1() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard sudokuBoard = new SudokuBoard(solver);
         sudokuBoard.solveGame();
@@ -44,6 +44,18 @@ class BacktrackingSudokuSolverTest {
             for (int j = 0; j < 9; j++) {
                 sudokuBoard.setCoordinate(i, j, 3);
             }
+        }
+        BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
+        assertFalse(bs.isBoardCorrect(sudokuBoard));
+    }
+    @Test
+    @DisplayName("checking if isBoardCorrect is working properly v1")
+    public void wrongTableCheckerV2() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard sudokuBoard = new SudokuBoard(solver);
+
+        for(int i = 0; i < 9 ; i++){
+            sudokuBoard.setCoordinate(0,i,i+1);
         }
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
         assertFalse(bs.isBoardCorrect(sudokuBoard));

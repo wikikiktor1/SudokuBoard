@@ -51,14 +51,16 @@ class SudokuBoardTest {
         SudokuBoard board2 = new SudokuBoard(solver);
 
         for(int i = 0; i < 9 ; i++){
-            board1.setCoordinate(i,0,i+1);
-            board2.setCoordinate(i,0,i+1);
+            board1.setCoordinate(0,i,i+1);
+            board2.setCoordinate(0,i,i+1);
         }
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
         System.out.println(bs.printBoard(board1));
         System.out.println(bs.printBoard(board2));
+        SudokuRow row1 = board1.getRow(0);
+        SudokuRow row2 = board2.getRow(0);
 
-        equals(board1.getRow(0) == board2.getRow(0));
+        assertTrue(row1.equals(row2));
     }
 
 
@@ -70,14 +72,18 @@ class SudokuBoardTest {
         SudokuBoard board2 = new SudokuBoard(solver);
 
         for(int i = 0; i < 9 ; i++){
-            board1.setCoordinate(0,i,i+1);
-            board2.setCoordinate(0,i,i+1);
+            board1.setCoordinate(i,0,i+1);
+            board2.setCoordinate(i,0,i+1);
         }
     BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
         System.out.println(bs.printBoard(board1));
         System.out.println(bs.printBoard(board2));
 
-        equals(board1.getColumn(0) == board2.getColumn(0));
+        SudokuColumn column1 = board1.getColumn(0);
+        SudokuColumn column2 = board2.getColumn(0);
+
+        assertTrue(column1.equals(column2));
+
     }
 
     @Test
@@ -101,11 +107,14 @@ class SudokuBoardTest {
         System.out.println(bs.printBoard(board1));
         System.out.println(bs.printBoard(board2));
 
-        equals(board1.getBox(0,0) == board2.getBox(0,0));
+        SudokuBox box1 = board1.getBox(0,0);
+        SudokuBox box2 = board2.getBox(0,0);
+
+        assertTrue(box1.equals(box2));
     }
     @Test
     @DisplayName("testing checkBoard function")
-    void boxChecker() {
+    void boardChecker() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard sudokuBoard = new SudokuBoard(solver);
         sudokuBoard.solveGame();
@@ -119,5 +128,60 @@ class SudokuBoardTest {
             result = true;
         }
         assertTrue(result);
+    }
+    @Test
+    @DisplayName("testing checkBoard function")
+    void boardChecker2() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard sudokuBoard = new SudokuBoard(solver);
+        BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
+
+        boolean result = true;
+        if(!sudokuBoard.checkBoard()) {
+            result = false;
+        }
+        else {
+            result = true;
+        }
+        assertFalse(result);
+    }
+    @Test
+    @DisplayName("testing checkBoard function")
+    void boardChecker3() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard sudokuBoard = new SudokuBoard(solver);
+        BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
+        for(int i = 0; i < 9 ; i++){
+            sudokuBoard.setCoordinate(0,i,i+1);
+        }
+
+        boolean result = true;
+        if(!sudokuBoard.checkBoard()) {
+            result = false;
+        }
+        else {
+            result = true;
+        }
+        assertFalse(result);
+    }
+    @Test
+    @DisplayName("testing checkBoard function")
+    void boardChecker4() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard sudokuBoard = new SudokuBoard(solver);
+        BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
+        for(int i = 0; i < 9 ; i++){
+            sudokuBoard.setCoordinate(0,i,i+1);
+            sudokuBoard.setCoordinate(i,0,i+1);
+        }
+
+        boolean result = true;
+        if(!sudokuBoard.checkBoard()) {
+            result = false;
+        }
+        else {
+            result = true;
+        }
+        assertFalse(result);
     }
 }
