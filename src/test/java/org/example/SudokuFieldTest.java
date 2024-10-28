@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
-import java.beans.PropertyChangeSupport;
+import java.util.concurrent.atomic.AtomicBoolean;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -33,11 +33,29 @@ class SudokuFieldTest {
     @DisplayName("check if observer pattern works correctly")
     void observerChecker() {
         SudokuField field = new SudokuField();
-        PropertyChangeListener listener = (PropertyChangeEvent evt) -> System.out.println(evt);
+        AtomicBoolean listenerSignal = new AtomicBoolean(false);
+
+        PropertyChangeListener listener = (PropertyChangeEvent evt) -> {
+            System.out.println(evt);
+            listenerSignal.set(true);
+        };
+
         field.addPropertyChangeListener(listener);
         field.setFieldValue(1);
         assertEquals(1, field.getFieldValue());
+        assertTrue(listenerSignal.get());
+
+        listenerSignal.set(false);
+
         field.setFieldValue(2);
         assertEquals(2, field.getFieldValue());
+        assertTrue(listenerSignal.get());
+
+        listenerSignal.set(false);
+
+        field.removePropertyChangeListener(listener);
+        field.setFieldValue(3);
+        assertEquals(3, field.getFieldValue());
+        assertFalse(listenerSignal.get());
     }
 }

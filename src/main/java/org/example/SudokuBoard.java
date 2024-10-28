@@ -16,7 +16,7 @@ public class SudokuBoard {
     private void initializeBoard() {
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
-                this.board[i][j] = new SudokuField(); // Initialize each cell with a new SudokuField object
+                this.board[i][j] = new SudokuField();
             }
         }
     }
@@ -25,7 +25,7 @@ public class SudokuBoard {
         return solver.solve(this);
     }
 
-    private boolean checkBoard() {
+    public boolean checkBoard() {
         for (int i = 0; i < 9; i++) {
             if (!getRow(i).verify()) {
                 return false;

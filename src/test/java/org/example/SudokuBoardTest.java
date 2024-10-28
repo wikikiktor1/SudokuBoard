@@ -53,12 +53,14 @@ class SudokuBoardTest {
         for(int i = 0; i < 9 ; i++){
             board1.setCoordinate(i,0,i+1);
             board2.setCoordinate(i,0,i+1);
-
         }
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
         System.out.println(bs.printBoard(board1));
         System.out.println(bs.printBoard(board2));
+
+        equals(board1.getRow(0) == board2.getRow(0));
     }
+
 
     @Test
     @DisplayName("getter test columns")
@@ -74,6 +76,8 @@ class SudokuBoardTest {
     BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
         System.out.println(bs.printBoard(board1));
         System.out.println(bs.printBoard(board2));
+
+        equals(board1.getColumn(0) == board2.getColumn(0));
     }
 
     @Test
@@ -96,5 +100,24 @@ class SudokuBoardTest {
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
         System.out.println(bs.printBoard(board1));
         System.out.println(bs.printBoard(board2));
+
+        equals(board1.getBox(0,0) == board2.getBox(0,0));
+    }
+    @Test
+    @DisplayName("testing checkBoard function")
+    void boxChecker() {
+        SudokuSolver solver = new BacktrackingSudokuSolver();
+        SudokuBoard sudokuBoard = new SudokuBoard(solver);
+        sudokuBoard.solveGame();
+        BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
+
+        boolean result = true;
+        if(!sudokuBoard.checkBoard()) {
+            result = false;
+        }
+        else {
+            result = true;
+        }
+        assertTrue(result);
     }
 }
