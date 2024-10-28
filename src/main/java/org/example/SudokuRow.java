@@ -1,8 +1,5 @@
 package org.example;
 
-import java.util.Arrays;
-import java.util.Objects;
-
 public class SudokuRow {
     private SudokuField[] row = new SudokuField[9];
 

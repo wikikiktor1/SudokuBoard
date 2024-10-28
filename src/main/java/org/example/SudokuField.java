@@ -2,7 +2,6 @@ package org.example;
 
 import java.beans.PropertyChangeListener;
 import java.beans.PropertyChangeSupport;
-import java.util.Objects;
 
 public class SudokuField {
     private int value;
