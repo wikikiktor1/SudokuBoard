@@ -34,11 +34,12 @@ class SudokuColumnTest {
         SudokuField[] test = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
             test[i] = new SudokuField();
-            test[i].setFieldValue(0);
+            test[i].setFieldValue(1);
         }
         SudokuColumn col = new SudokuColumn(test);
         assertFalse(col.verify());
     }
+
     @Test
     @DisplayName("equals override test v1 - comparing the same object")
     public void equalsTest1() {
@@ -48,14 +49,15 @@ class SudokuColumnTest {
         SudokuColumn col = board.getColumn(0);
         assertTrue(col.equals(col));
     }
+
     @Test
     @DisplayName("equals override test v2 - comparing with null")
     public void equalsTest2() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard board = new SudokuBoard(solver);
         board.solveGame();
-        SudokuColumn col = board.getColumn(0);
-        assertFalse(col.equals(null));
+        SudokuColumn column = board.getColumn(0);
+        assertFalse(column.equals(null));
     }
 
     @Test

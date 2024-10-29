@@ -7,26 +7,14 @@ import java.util.Objects;
 
 public class SudokuColumn implements PropertyChangeListener {
     private SudokuField[] column = new SudokuField[9];
+    private SudokuVerifier verifier = new SudokuVerifier();
 
     public SudokuColumn(SudokuField[] column) {
         this.column = column;
     }
 
     public boolean verify() {
-        boolean[] tab = new boolean[9];
-        for (SudokuField field : column) {
-            int value = field.getFieldValue();
-            if (value != 0) {
-                if (tab[value - 1]) {
-                    return false;
-                } else {
-                    tab[value - 1] = true;
-                }
-            } else {
-                return false;
-            }
-        }
-        return true;
+        return verifier.verify(column);
     }
 
     @Override

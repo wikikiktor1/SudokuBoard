@@ -16,6 +16,13 @@ public class SudokuField {
         int oldValue = this.value;
         this.value = value;
         notifyObservers(oldValue, value);
+        /*
+        if (!validate()) {
+            this.value = oldValue;
+            notifyObservers(value, oldValue); // Notify that we reverted
+        }
+        */
+
     }
 
     private void notifyObservers(int oldValue, int newValue) {
@@ -29,6 +36,26 @@ public class SudokuField {
     public void removePropertyChangeListener(PropertyChangeListener listener) {
         this.support.removePropertyChangeListener(listener);
     }
+    /*
+    private boolean validate() {
+        for (PropertyChangeListener listener : support.getPropertyChangeListeners()) {
+            if (listener instanceof SudokuRow) {
+                if (!((SudokuRow) listener).verify()) {
+                    return false;
+                }
+            } else if (listener instanceof SudokuColumn) {
+                if (!((SudokuColumn) listener).verify()) {
+                    return false;
+                }
+            } else if (listener instanceof SudokuBox) {
+                if (!((SudokuBox) listener).verify()) {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+    */
 
     @Override
     public boolean equals(Object o) {

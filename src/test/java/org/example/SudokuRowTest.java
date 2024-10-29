@@ -36,7 +36,7 @@ class SudokuRowTest {
         SudokuField[] test = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
             test[i] = new SudokuField();
-            test[i].setFieldValue(0);
+            test[i].setFieldValue(1);
         }
         SudokuRow row = new SudokuRow(test);
         assertFalse(row.verify());
@@ -50,6 +50,7 @@ class SudokuRowTest {
         SudokuRow row = board.getRow(0);
         assertTrue(row.equals(row));
     }
+
     @Test
     @DisplayName("equals override test v2 - comparing with null")
     public void equalsTest2() {

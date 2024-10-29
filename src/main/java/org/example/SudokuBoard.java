@@ -1,22 +1,78 @@
 package org.example;
 
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.List;
 import java.util.Objects;
 
 public class SudokuBoard {
     public SudokuField[][] board = new SudokuField[9][9];
     private SudokuSolver solver;
+    private List<SudokuRow> rows = new ArrayList<>();
+    private List<SudokuColumn> collumns = new ArrayList<>();
+    private List<SudokuBox> boxes = new ArrayList<>();
 
     public SudokuBoard(SudokuSolver solver) {
         Objects.requireNonNull(solver);
         this.solver = solver;
         initializeBoard();
+        initializeRows();
+        initializeCollumns();
+        initializeBoxes();
     }
 
     private void initializeBoard() {
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
                 this.board[i][j] = new SudokuField();
+            }
+        }
+    }
+
+    private void initializeRows() {
+        for (int i = 0; i < 9; i++) {
+            SudokuField[] rowFields = new SudokuField[9];
+            for (int j = 0; j < 9; j++) {
+                rowFields[j] = board[i][j];
+                board[i][j].addPropertyChangeListener(new SudokuRow(rowFields)); // Dodajemy listener do każdego pola
+            }
+            SudokuRow row = new SudokuRow(rowFields);
+            rows.add(row);
+        }
+    }
+
+    private void initializeCollumns() {
+        for (int i = 0; i < 9; i++) {
+            SudokuField[] collumnFields = new SudokuField[9];
+            for (int j = 0; j < 9; j++) {
+                collumnFields[j] = board[j][i];
+                board[j][i].addPropertyChangeListener(new SudokuColumn(collumnFields));
+            }
+            SudokuColumn collumn = new SudokuColumn(collumnFields);
+            collumns.add(collumn);
+        }
+    }
+
+    private void initializeBoxes() {
+        for (int boxRow = 0; boxRow < 3; boxRow++) {
+            for (int boxCol = 0; boxCol < 3; boxCol++) {
+                SudokuField[] boxFields = new SudokuField[9];
+                int index = 0;
+
+                // Pobieranie pól dla boxa 3x3
+                for (int i = boxRow * 3; i < boxRow * 3 + 3; i++) {
+                    for (int j = boxCol * 3; j < boxCol * 3 + 3; j++) {
+                        boxFields[index++] = board[i][j];
+                    }
+                }
+
+                SudokuBox box = new SudokuBox(boxFields);
+                boxes.add(box);
+
+                // Dodajemy listener do pól boxFields
+                for (SudokuField field : boxFields) {
+                    field.addPropertyChangeListener(box);
+                }
             }
         }
     }

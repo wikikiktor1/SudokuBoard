@@ -30,17 +30,6 @@ class SudokuBoxTest {
         assertFalse(box.verify());
     }
     @Test
-    @DisplayName("test sudoku box verification (expected false)")
-    void expectedWrongVerifyV2() {
-        SudokuField[] test = new SudokuField[9];
-        for (int i = 0; i < 9; i++) {
-            test[i] = new SudokuField();
-            test[i].setFieldValue(0);
-        }
-        SudokuBox box = new SudokuBox(test);
-        assertFalse(box.verify());
-    }
-    @Test
     @DisplayName("equals override test v1 - comparing the same object")
     public void equalsTest1() {
         SudokuSolver solver = new BacktrackingSudokuSolver();

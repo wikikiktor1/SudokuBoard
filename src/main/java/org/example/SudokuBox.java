@@ -7,26 +7,14 @@ import java.util.Objects;
 
 public class SudokuBox implements PropertyChangeListener {
     public SudokuField[] box = new SudokuField[9];
+    private SudokuVerifier verifier = new SudokuVerifier();
 
     public SudokuBox(SudokuField[] box) {
         this.box = box;
     }
 
     public boolean verify() {
-        boolean[] tab = new boolean[9];
-        for (SudokuField field : box) {
-            int value = field.getFieldValue();
-            if (value != 0) {
-                if (tab[value - 1]) {
-                    return false;
-                } else {
-                    tab[value - 1] = true;
-                }
-            } else {
-                return false;
-            }
-        }
-        return true;
+        return verifier.verify(box);
     }
 
     @Override

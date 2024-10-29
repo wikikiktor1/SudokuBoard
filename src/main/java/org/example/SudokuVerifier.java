@@ -1,0 +1,19 @@
+package org.example;
+
+public class SudokuVerifier {
+
+    public boolean verify(SudokuField[] fields) {
+        boolean[] tab = new boolean[9];
+        for (SudokuField field : fields) {
+            int value = field.getFieldValue();
+            if (value != 0) {
+                if (tab[value - 1]) {
+                    return false;
+                }
+                tab[value - 1] = true;
+            }
+        }
+        return true;
+    }
+
+}

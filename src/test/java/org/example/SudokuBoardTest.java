@@ -135,7 +135,9 @@ class SudokuBoardTest {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard sudokuBoard = new SudokuBoard(solver);
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
-
+        for(int i = 0; i < 9 ; i++){
+            sudokuBoard.setCoordinate(0,i,1);
+        }
         boolean result = true;
         if(!sudokuBoard.checkBoard()) {
             result = false;
@@ -154,7 +156,7 @@ class SudokuBoardTest {
         for(int i = 0; i < 9 ; i++){
             sudokuBoard.setCoordinate(0,i,i+1);
         }
-
+        sudokuBoard.setCoordinate(1,0,1);
         boolean result = true;
         if(!sudokuBoard.checkBoard()) {
             result = false;
