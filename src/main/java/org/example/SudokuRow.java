@@ -1,9 +1,11 @@
 package org.example;
 
+import java.beans.PropertyChangeEvent;
+import java.beans.PropertyChangeListener;
 import java.util.Arrays;
 import java.util.Objects;
 
-public class SudokuRow {
+public class SudokuRow implements PropertyChangeListener {
     private SudokuField[] row = new SudokuField[9];
 
     public SudokuRow(SudokuField[] row) {
@@ -42,5 +44,10 @@ public class SudokuRow {
     @Override
     public int hashCode() {
         return Arrays.hashCode(row);
+    }
+
+    @Override
+    public void propertyChange(PropertyChangeEvent evt) {
+        verify();
     }
 }
