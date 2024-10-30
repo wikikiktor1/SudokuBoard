@@ -9,7 +9,7 @@ public class SudokuBoard {
     public SudokuField[][] board = new SudokuField[9][9];
     private SudokuSolver solver;
     private List<SudokuRow> rows = new ArrayList<>();
-    private List<SudokuColumn> collumns = new ArrayList<>();
+    private List<SudokuColumn> columns = new ArrayList<>();
     private List<SudokuBox> boxes = new ArrayList<>();
 
     public SudokuBoard(SudokuSolver solver) {
@@ -17,7 +17,7 @@ public class SudokuBoard {
         this.solver = solver;
         initializeBoard();
         initializeRows();
-        initializeCollumns();
+        initializeColumns();
         initializeBoxes();
     }
 
@@ -41,15 +41,15 @@ public class SudokuBoard {
         }
     }
 
-    private void initializeCollumns() {
+    private void initializeColumns() {
         for (int i = 0; i < 9; i++) {
-            SudokuField[] collumnFields = new SudokuField[9];
+            SudokuField[] columnFields = new SudokuField[9];
             for (int j = 0; j < 9; j++) {
-                collumnFields[j] = board[j][i];
-                board[j][i].addPropertyChangeListener(new SudokuColumn(collumnFields));
+                columnFields[j] = board[j][i];
+                board[j][i].addPropertyChangeListener(new SudokuColumn(columnFields));
             }
-            SudokuColumn collumn = new SudokuColumn(collumnFields);
-            collumns.add(collumn);
+            SudokuColumn column = new SudokuColumn(columnFields);
+            columns.add(column);
         }
     }
 

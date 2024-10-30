@@ -35,10 +35,14 @@
             <version>5.10.3</version>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>org.openjdk.jmh</groupId>
+            <artifactId>jmh-core</artifactId>
+            <version>1.37</version>
+        </dependency>
     </dependencies>
 
     <build>
-
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -145,9 +149,7 @@
                 <artifactId>maven-project-info-reports-plugin</artifactId>
                 <version>3.6.2</version>
             </plugin>
-
         </plugins>
-
     </build>
 
     <reporting>
@@ -199,6 +201,5 @@
             </plugin>
         </plugins>
     </reporting>
-
 
 </project>
