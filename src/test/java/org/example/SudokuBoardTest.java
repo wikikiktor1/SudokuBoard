@@ -120,6 +120,8 @@ class SudokuBoardTest {
         sudokuBoard.solveGame();
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
 
+        System.out.println(bs.printBoard(sudokuBoard));
+
         boolean result = true;
         if(!sudokuBoard.checkBoard()) {
             result = false;
@@ -129,6 +131,7 @@ class SudokuBoardTest {
         }
         assertTrue(result);
     }
+
     @Test
     @DisplayName("testing checkBoard function v2")
     void boardChecker2() {
