@@ -11,26 +11,25 @@ public class BacktrackingSudokuSolver implements SudokuSolver {
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
                 if (board.getCoordinate(i, j) == 0) {
-                    int[] tab = new int[9];
+                    List<Integer> boardNew = new ArrayList<>();
+                    for (int k = 1; k <= 9; k++) {
+                        boardNew.add(k);
+                    }
+                    Collections.shuffle(boardNew);
+
+                    int[] boardInt = boardNew.stream().mapToInt(k -> k).toArray();
+
                     for (int z = 0; z < 9; z++) {
-                        tab[z] = z + 1;
-                    }
-                    Random rnd = new Random();
-                    for (int z = tab.length - 1; z >= 0; z--) {
-                        int index = rnd.nextInt(z + 1);
-                        int a = tab[index];
-                        tab[index] = tab[z];
-                        tab[z] = a;
-                    }
-                    for (int k = 0; k < 9; k++) {
-                        if (isNumberInSquare(board.getBoard(), i, j, tab, k)) {
-                            board.setCoordinate(i, j, tab[k]);
+                        int number = boardInt[z];
+
+                        if (isNumberInSquare(board.getBoard(), i, j, boardInt, z)) {
+                            board.board[i][j].setFieldValue(number);
 
                             if (solve(board)) {
                                 return true;
-                            } else {
-                                board.setCoordinate(i, j, 0);
                             }
+
+                            board.board[i][j].setFieldValue(0);
                         }
                     }
                     return false;
