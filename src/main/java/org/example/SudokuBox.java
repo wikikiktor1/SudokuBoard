@@ -1,9 +1,11 @@
 package org.example;
 
+import org.apache.commons.lang3.builder.EqualsBuilder;
+import org.apache.commons.lang3.builder.HashCodeBuilder;
+import org.apache.commons.lang3.builder.ToStringBuilder;
+
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
-import java.util.Arrays;
-import java.util.Objects;
 
 public class SudokuBox implements PropertyChangeListener {
     public SudokuField[] box = new SudokuField[9];
@@ -22,16 +24,24 @@ public class SudokuBox implements PropertyChangeListener {
         if (this == o) {
             return true;
         }
-        if (o == null || getClass() != o.getClass()) {
+
+        if (!(o instanceof SudokuBox sudokuBox)) {
             return false;
         }
-        SudokuBox sudokuBox = (SudokuBox) o;
-        return Objects.deepEquals(box, sudokuBox.box);
+
+        return new EqualsBuilder().append(box, sudokuBox.box).isEquals();
     }
 
     @Override
     public int hashCode() {
-        return Arrays.hashCode(box);
+        return new HashCodeBuilder(17, 37).append(box).toHashCode();
+    }
+
+    @Override
+    public String toString() {
+        return new ToStringBuilder(this)
+                .append("box", box)
+                .toString();
     }
 
     @Override

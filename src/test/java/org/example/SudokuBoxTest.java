@@ -13,11 +13,12 @@ class SudokuBoxTest {
         SudokuField[] test = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
             test[i] = new SudokuField();
-            test[i].setFieldValue(i+1);
+            test[i].setFieldValue(i + 1);
         }
         SudokuBox box = new SudokuBox(test);
         assertTrue(box.verify());
     }
+
     @Test
     @DisplayName("test sudoku box verification (expected false)")
     void expectedWrongVerifyV1() {
@@ -29,22 +30,24 @@ class SudokuBoxTest {
         SudokuBox box = new SudokuBox(test);
         assertFalse(box.verify());
     }
+
     @Test
     @DisplayName("equals override test v1 - comparing the same object")
     public void equalsTest1() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard board = new SudokuBoard(solver);
         board.solveGame();
-        SudokuBox box = board.getBox(0,0);
+        SudokuBox box = board.getBox(0, 0);
         assertTrue(box.equals(box));
     }
+
     @Test
     @DisplayName("equals override test v2 - comparing with null")
     public void equalsTest2() {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard board = new SudokuBoard(solver);
         board.solveGame();
-        SudokuBox box = board.getBox(0,0);
+        SudokuBox box = board.getBox(0, 0);
         assertFalse(box.equals(null));
     }
 
@@ -54,7 +57,7 @@ class SudokuBoxTest {
         SudokuSolver solver = new BacktrackingSudokuSolver();
         SudokuBoard board = new SudokuBoard(solver);
         board.solveGame();
-        SudokuBox box = board.getBox(0,0);
+        SudokuBox box = board.getBox(0, 0);
         int wrongObject = 3;
         assertFalse(box.equals(wrongObject));
     }
@@ -67,8 +70,26 @@ class SudokuBoxTest {
         SudokuBoard board2 = new SudokuBoard(solver);
         board1.solveGame();
         board2.solveGame();
-        SudokuBox box1 = board1.getBox(0,0);
-        SudokuBox box2 = board2.getBox(0,0);
+        SudokuBox box1 = board1.getBox(0, 0);
+        SudokuBox box2 = board2.getBox(0, 0);
         assertFalse(box1.hashCode() == box2.hashCode());
+    }
+
+    @Test
+    @DisplayName("string maker tester")
+    void stringMaker() {
+        SudokuField[] test1 = new SudokuField[9];
+        SudokuField[] test2 = new SudokuField[9];
+        for (int i = 0; i < 9; i++) {
+            test1[i] = new SudokuField();
+            test1[i].setFieldValue(i + 1);
+            test2[i] = new SudokuField();
+            test2[i].setFieldValue(i + 1);
+        }
+        SudokuBox box1 = new SudokuBox(test1);
+        SudokuBox box2 = new SudokuBox(test2);
+
+        System.out.println(box1.toString());
+        System.out.println(box2.toString());
     }
 }

@@ -84,4 +84,23 @@ class SudokuRowTest {
         SudokuRow row2 = board2.getRow(0);
         assertFalse(row1.hashCode() == row2.hashCode());
     }
+
+    @Test
+    @DisplayName("string maker tester")
+    void stringMaker() {
+        SudokuField[] test1 = new SudokuField[9];
+        SudokuField[] test2 = new SudokuField[9];
+        for (int i = 0; i < 9; i++) {
+            test1[i] = new SudokuField();
+            test1[i].setFieldValue(i+1);
+            test2[i] = new SudokuField();
+            test2[i].setFieldValue(i+1);
+        }
+        SudokuRow row1 = new SudokuRow(test1);
+        SudokuRow row2 = new SudokuRow(test2);
+
+        System.out.println(row1.toString());
+        System.out.println(row2.toString());
+
+    }
 }

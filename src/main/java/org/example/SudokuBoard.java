@@ -1,5 +1,9 @@
 package org.example;
 
+import org.apache.commons.lang3.builder.EqualsBuilder;
+import org.apache.commons.lang3.builder.HashCodeBuilder;
+import org.apache.commons.lang3.builder.ToStringBuilder;
+
 import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
@@ -142,16 +146,30 @@ public class SudokuBoard {
             return true;
         }
 
-        if (o == null || getClass() != o.getClass()) {
+        if (!(o instanceof SudokuBoard that)) {
             return false;
         }
 
-        SudokuBoard that = (SudokuBoard) o;
-        return Objects.deepEquals(board, that.board);
+        return new EqualsBuilder()
+                .append(getBoard(), that.getBoard())
+                .append(rows, that.rows)
+                .append(columns, that.columns)
+                .append(boxes, that.boxes)
+                .isEquals();
     }
 
     @Override
     public int hashCode() {
-        return Arrays.deepHashCode(board);
+        return new HashCodeBuilder(17, 37).append(getBoard()).append(rows).append(columns).append(boxes).toHashCode();
+    }
+
+    @Override
+    public String toString() {
+        return new ToStringBuilder(this)
+                .append("board", board)
+                .append("rows", rows)
+                .append("columns", columns)
+                .append("boxes", boxes)
+                .toString();
     }
 }

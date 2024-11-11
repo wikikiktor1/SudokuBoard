@@ -58,6 +58,7 @@ class SudokuFieldTest {
         assertEquals(3, field.getFieldValue());
         assertFalse(listenerSignal.get());
     }
+
     @Test
     @DisplayName("equals override test v1 - comparing the same object")
     public void equalsTest1() {
@@ -65,6 +66,7 @@ class SudokuFieldTest {
         field.setFieldValue(1);
         assertTrue(field.equals(field));
     }
+
     @Test
     @DisplayName("equals override test v2 - comparing with null")
     public void equalsTest2() {
@@ -72,6 +74,7 @@ class SudokuFieldTest {
         field.setFieldValue(1);
         assertFalse(field.equals(null));
     }
+
     @Test
     @DisplayName("equals override test v3 - comparing two different object types")
     public void equalsTest3() {
@@ -79,5 +82,20 @@ class SudokuFieldTest {
         field.setFieldValue(1);
         int wrongObject = 3;
         assertFalse(field.equals(wrongObject));
+    }
+
+    @Test
+    @DisplayName("string maker tester")
+    void stringMaker() {
+        SudokuField[] test1 = new SudokuField[1];
+        SudokuField[] test2 = new SudokuField[1];
+
+        test1[0] = new SudokuField();
+        test2[0] = new SudokuField();
+        test1[0].setFieldValue(1);
+        test2[0].setFieldValue(1);
+
+        System.out.println(test1[0].toString());
+        System.out.println(test2[0].toString());
     }
 }

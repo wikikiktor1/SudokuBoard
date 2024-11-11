@@ -1,9 +1,9 @@
 package org.example;
 
+import org.apache.commons.lang3.builder.ToStringBuilder;
+
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
-import java.util.Arrays;
-import java.util.Objects;
 
 public class SudokuRow implements PropertyChangeListener {
     private SudokuField[] row = new SudokuField[9];
@@ -22,16 +22,24 @@ public class SudokuRow implements PropertyChangeListener {
         if (this == o) {
             return true;
         }
-        if (o == null || getClass() != o.getClass()) {
+
+        if (!(o instanceof SudokuRow sudokuRow)) {
             return false;
         }
-        SudokuRow sudokuRow = (SudokuRow) o;
-        return Objects.deepEquals(row, sudokuRow.row);
+
+        return new org.apache.commons.lang3.builder.EqualsBuilder().append(row, sudokuRow.row).isEquals();
     }
 
     @Override
     public int hashCode() {
-        return Arrays.hashCode(row);
+        return new org.apache.commons.lang3.builder.HashCodeBuilder(17, 37).append(row).toHashCode();
+    }
+
+    @Override
+    public String toString() {
+        return new ToStringBuilder(this)
+                .append("row", row)
+                .toString();
     }
 
     @Override

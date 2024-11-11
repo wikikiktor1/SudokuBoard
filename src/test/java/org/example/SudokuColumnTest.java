@@ -83,4 +83,22 @@ class SudokuColumnTest {
         SudokuColumn col2 = board2.getColumn(0);
         assertFalse(col1.hashCode() == col2.hashCode());
     }
+
+    @Test
+    @DisplayName("string maker tester")
+    void stringMaker() {
+        SudokuField[] test1 = new SudokuField[9];
+        SudokuField[] test2 = new SudokuField[9];
+        for (int i = 0; i < 9; i++) {
+            test1[i] = new SudokuField();
+            test1[i].setFieldValue(i+1);
+            test2[i] = new SudokuField();
+            test2[i].setFieldValue(i+1);
+        }
+        SudokuColumn col1 = new SudokuColumn(test1);
+        SudokuColumn col2 = new SudokuColumn(test2);
+
+        System.out.println(col1.toString());
+        System.out.println(col2.toString());
+    }
 }
