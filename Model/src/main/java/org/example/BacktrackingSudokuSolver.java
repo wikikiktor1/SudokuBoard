@@ -1,10 +1,11 @@
 package org.example;
 
+import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-public class BacktrackingSudokuSolver implements SudokuSolver {
+public class BacktrackingSudokuSolver implements SudokuSolver, Serializable {
     @Override
     public boolean solve(SudokuBoard board) {
         for (int i = 0; i < 9; i++) {

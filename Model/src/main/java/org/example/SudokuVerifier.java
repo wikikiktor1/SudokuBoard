@@ -1,6 +1,8 @@
 package org.example;
 
-public class SudokuVerifier {
+import java.io.Serializable;
+
+public class SudokuVerifier implements Serializable {
 
     public boolean verify(SudokuField[] fields) {
         boolean[] tab = new boolean[9];

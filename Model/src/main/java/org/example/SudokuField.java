@@ -6,8 +6,9 @@ import org.apache.commons.lang3.builder.ToStringBuilder;
 
 import java.beans.PropertyChangeListener;
 import java.beans.PropertyChangeSupport;
+import java.io.Serializable;
 
-public class SudokuField {
+public class SudokuField implements Serializable {
     private int value;
     private PropertyChangeSupport support = new PropertyChangeSupport(this);
 
