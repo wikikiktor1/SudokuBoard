@@ -6,8 +6,9 @@ import org.apache.commons.lang3.builder.ToStringBuilder;
 
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
+import java.io.Serializable;
 
-public class SudokuColumn implements PropertyChangeListener {
+public class SudokuColumn implements PropertyChangeListener, Serializable, Cloneable {
     private SudokuField[] column = new SudokuField[9];
     private SudokuVerifier verifier = new SudokuVerifier();
 

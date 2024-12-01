@@ -4,8 +4,10 @@ import org.apache.commons.lang3.builder.ToStringBuilder;
 
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
+import java.io.Serializable;
 
-public class SudokuRow implements PropertyChangeListener {
+public class SudokuRow implements PropertyChangeListener, Serializable, Cloneable, Comparable<SudokuRow> {
+
     private SudokuField[] row = new SudokuField[9];
     private SudokuVerifier verifier = new SudokuVerifier();
 
@@ -45,5 +47,10 @@ public class SudokuRow implements PropertyChangeListener {
     @Override
     public void propertyChange(PropertyChangeEvent evt) {
         verify();
+    }
+
+    @Override
+    public int compareTo(SudokuRow o) {
+        return 0;
     }
 }

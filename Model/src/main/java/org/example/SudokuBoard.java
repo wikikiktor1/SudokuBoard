@@ -4,11 +4,12 @@ import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.apache.commons.lang3.builder.ToStringBuilder;
 
+import java.io.Serializable;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 
-public class SudokuBoard {
+public class SudokuBoard implements Serializable, Cloneable {
     public SudokuField[][] board = new SudokuField[9][9];
     private SudokuSolver solver;
     private List<SudokuRow> rows = Arrays.asList(new SudokuRow[9]);
