@@ -1,4 +1,4 @@
-/*package org.example;
+package org.example.view;
 
 import java.io.IOException;
 
@@ -10,4 +10,4 @@ public class PrimaryController {
     private void switchToSecondary() throws IOException {
         App.setRoot("secondary");
     }
-}*/
+}

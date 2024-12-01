@@ -1,23 +1,21 @@
-package org.example;
+package org.example.model;
 
-import org.apache.commons.lang3.builder.EqualsBuilder;
-import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.apache.commons.lang3.builder.ToStringBuilder;
 
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
 import java.io.Serializable;
 
-public class SudokuColumn implements PropertyChangeListener, Serializable {
-    private SudokuField[] column = new SudokuField[9];
+public class SudokuRow implements PropertyChangeListener, Serializable, Cloneable {
+    private SudokuField[] row = new SudokuField[9];
     private SudokuVerifier verifier = new SudokuVerifier();
 
-    public SudokuColumn(SudokuField[] column) {
-        this.column = column;
+    public SudokuRow(SudokuField[] row) {
+        this.row = row;
     }
 
     public boolean verify() {
-        return verifier.verify(column);
+        return verifier.verify(row);
     }
 
     @Override
@@ -26,22 +24,22 @@ public class SudokuColumn implements PropertyChangeListener, Serializable {
             return true;
         }
 
-        if (!(o instanceof SudokuColumn that)) {
+        if (!(o instanceof SudokuRow sudokuRow)) {
             return false;
         }
 
-        return new EqualsBuilder().append(column, that.column).isEquals();
+        return new org.apache.commons.lang3.builder.EqualsBuilder().append(row, sudokuRow.row).isEquals();
     }
 
     @Override
     public int hashCode() {
-        return new HashCodeBuilder(17, 37).append(column).toHashCode();
+        return new org.apache.commons.lang3.builder.HashCodeBuilder(17, 37).append(row).toHashCode();
     }
 
     @Override
     public String toString() {
         return new ToStringBuilder(this)
-                .append("column", column)
+                .append("row", row)
                 .toString();
     }
 
