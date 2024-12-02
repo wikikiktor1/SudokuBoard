@@ -173,4 +173,27 @@ public class SudokuBoard implements Serializable, Cloneable {
                 .append("boxes", boxes)
                 .toString();
     }
+
+    @Override
+    protected Object clone() throws CloneNotSupportedException {
+        SudokuBoard newBoard = (SudokuBoard) super.clone();
+        newBoard.board = new SudokuField[9][9];
+        for (int i = 0; i < 9; i++) {
+            for (int j = 0; j < 9; j++) {
+                newBoard.board[i][j] = (SudokuField) board[i][j].clone();
+            }
+        }
+
+        newBoard.rows = Arrays.asList(new SudokuRow[9]);
+        newBoard.columns = Arrays.asList(new SudokuColumn[9]);
+        newBoard.boxes = Arrays.asList(new SudokuBox[9]);
+
+        for (int i = 0; i < 9; i++) {
+            newBoard.rows.set(i, (SudokuRow) rows.get(i).clone());
+            newBoard.columns.set(i, (SudokuColumn) columns.get(i).clone());
+            newBoard.boxes.set(i, (SudokuBox) boxes.get(i).clone());
+        }
+
+        return newBoard;
+    }
 }

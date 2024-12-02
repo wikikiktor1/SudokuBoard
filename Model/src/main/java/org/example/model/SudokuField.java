@@ -8,7 +8,7 @@ import java.beans.PropertyChangeListener;
 import java.beans.PropertyChangeSupport;
 import java.io.Serializable;
 
-public class SudokuField implements Serializable, Cloneable, Comparable {
+public class SudokuField implements Serializable, Cloneable, Comparable<SudokuField> {
     private int value;
     private PropertyChangeSupport support = new PropertyChangeSupport(this);
 
@@ -87,7 +87,16 @@ public class SudokuField implements Serializable, Cloneable, Comparable {
     }
 
     @Override
-    public int compareTo(Object o) {
-        return 0;
+    protected Object clone() throws CloneNotSupportedException {
+        return super.clone();
+    }
+
+    @Override
+    public int compareTo(SudokuField o) {
+        if (o == null) {
+            throw new NullPointerException("NULL POINTER EXCEPTION!!!!");
+        }
+
+        return Integer.compare(this.value, o.value);
     }
 }

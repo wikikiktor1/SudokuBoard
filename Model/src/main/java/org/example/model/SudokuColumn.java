@@ -49,4 +49,18 @@ public class SudokuColumn implements PropertyChangeListener, Serializable, Clone
     public void propertyChange(PropertyChangeEvent evt) {
         verify();
     }
+
+    @Override
+    protected Object clone() throws CloneNotSupportedException {
+        SudokuColumn newCol = (SudokuColumn) super.clone();
+        SudokuField[] newFields = new SudokuField[column.length];
+
+        for (int i = 0; i < column.length; i++) {
+            newFields[i] = (SudokuField) column[i].clone();
+        }
+
+        newCol.column = newFields;
+
+        return newCol;
+    }
 }

@@ -8,7 +8,7 @@ import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
 import java.io.Serializable;
 
-public class SudokuBox implements PropertyChangeListener, Serializable {
+public class SudokuBox implements PropertyChangeListener, Serializable, Cloneable {
     public SudokuField[] box = new SudokuField[9];
     private SudokuVerifier verifier = new SudokuVerifier();
 
@@ -48,5 +48,19 @@ public class SudokuBox implements PropertyChangeListener, Serializable {
     @Override
     public void propertyChange(PropertyChangeEvent evt) {
         verify();
+    }
+
+    @Override
+    protected Object clone() throws CloneNotSupportedException {
+        SudokuBox newBox = (SudokuBox) super.clone();
+        SudokuField[] newFields = new SudokuField[box.length];
+
+        for (int i = 0; i < box.length; i++) {
+            newFields[i] = (SudokuField) box[i].clone();
+        }
+
+        newBox.box = newFields;
+
+        return newBox;
     }
 }

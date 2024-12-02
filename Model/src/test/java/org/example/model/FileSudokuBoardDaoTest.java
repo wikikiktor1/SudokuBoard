@@ -66,6 +66,10 @@ class FileSudokuBoardDaoTest {
     @AfterEach
     void tearDown() {
         try {
+            if (dao != null) {
+                dao.close();
+            }
+
             File directory = new File("boards");
             if (directory.exists() && directory.isDirectory()) {
                 File[] files = directory.listFiles();

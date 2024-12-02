@@ -47,4 +47,17 @@ public class SudokuRow implements PropertyChangeListener, Serializable, Cloneabl
     public void propertyChange(PropertyChangeEvent evt) {
         verify();
     }
+
+    @Override
+    protected Object clone() throws CloneNotSupportedException {
+        SudokuRow newRows = (SudokuRow) super.clone();
+        SudokuField[] newFields = new SudokuField[row.length];
+
+        for (int i = 0; i < row.length; i++) {
+            newFields[i] = (SudokuField) row[i].clone();
+        }
+        newRows.row = newFields;
+
+        return newRows;
+    }
 }

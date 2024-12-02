@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.view.MainViewController" spacing="10" alignment="CENTER">
+   <Label text="Wybierz poziom trudności" style="-fx-font-size: 16;"/>
+   <ComboBox fx:id="difficultyComboBox" prefWidth="200"/>
+   <Button text="Rozpocznij grę" onAction="#startGame" prefWidth="200"/>
+</VBox>
