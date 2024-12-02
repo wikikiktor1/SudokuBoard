@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.view.MainController">
+   <top>
+      <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10;">
+         <Button text="Easy" fx:id="easyButton" onAction="#onEasySelected"/>
+         <Button text="Medium" fx:id="mediumButton" onAction="#onMediumSelected"/>
+         <Button text="Hard" fx:id="hardButton" onAction="#onHardSelected"/>
+         <Button text="Start Game" fx:id="startGameButton" onAction="#onStartGame"/>
+      </HBox>
+   </top>
+   <center>
+      <Label text="Select a difficulty and start the game!" fx:id="infoLabel" style="-fx-font-size: 16;" />
+   </center>
+</BorderPane>

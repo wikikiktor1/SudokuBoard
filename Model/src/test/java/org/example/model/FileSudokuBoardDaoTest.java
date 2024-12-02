@@ -1,4 +1,4 @@
-package org.example;
+package org.example.model;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -66,6 +66,10 @@ class FileSudokuBoardDaoTest {
     @AfterEach
     void tearDown() {
         try {
+            if (dao != null) {
+                dao.close();
+            }
+
             File directory = new File("boards");
             if (directory.exists() && directory.isDirectory()) {
                 File[] files = directory.listFiles();

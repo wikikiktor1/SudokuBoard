@@ -1,4 +1,4 @@
-package org.example;
+package org.example.model;
 
 import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
@@ -8,7 +8,7 @@ import java.beans.PropertyChangeListener;
 import java.beans.PropertyChangeSupport;
 import java.io.Serializable;
 
-public class SudokuField implements Serializable, Cloneable {
+public class SudokuField implements Serializable, Cloneable, Comparable<SudokuField> {
     private int value;
     private PropertyChangeSupport support = new PropertyChangeSupport(this);
 
@@ -84,5 +84,19 @@ public class SudokuField implements Serializable, Cloneable {
         return new ToStringBuilder(this)
                 .append("value", value)
                 .toString();
+    }
+
+    @Override
+    protected Object clone() throws CloneNotSupportedException {
+        return super.clone();
+    }
+
+    @Override
+    public int compareTo(SudokuField o) {
+        if (o == null) {
+            throw new NullPointerException("NULL POINTER EXCEPTION!!!!");
+        }
+
+        return Integer.compare(this.value, o.value);
     }
 }

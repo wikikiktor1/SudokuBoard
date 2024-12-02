@@ -1,4 +1,4 @@
-package org.example;
+package org.example.model;
 
 import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
@@ -48,5 +48,19 @@ public class SudokuBox implements PropertyChangeListener, Serializable, Cloneabl
     @Override
     public void propertyChange(PropertyChangeEvent evt) {
         verify();
+    }
+
+    @Override
+    protected Object clone() throws CloneNotSupportedException {
+        SudokuBox newBox = (SudokuBox) super.clone();
+        SudokuField[] newFields = new SudokuField[box.length];
+
+        for (int i = 0; i < box.length; i++) {
+            newFields[i] = (SudokuField) box[i].clone();
+        }
+
+        newBox.box = newFields;
+
+        return newBox;
     }
 }

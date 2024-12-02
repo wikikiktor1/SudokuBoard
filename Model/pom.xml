@@ -25,7 +25,7 @@
         </developer>
     </developers>
 
-    <description>Projekt grupy laboratoryjnej mkw_wt_1215</description>
+    <description>Projekt grupy laboratoryjnej nr. 2 mkw_wt_1215</description>
 
     <properties>
         <java.version>23</java.version>
@@ -126,6 +126,7 @@
                 <version>3.3.1</version>
                 <configuration>
                     <configLocation>checkstyle2023.xml</configLocation>
+                    <excludes>**/module-info.java</excludes>
                 </configuration>
                 <executions>
                     <execution>
@@ -200,6 +201,7 @@
                     <inputEncoding>UTF-8</inputEncoding>
                     <consoleOutput>true</consoleOutput>
                     <linkXRef>false</linkXRef>
+                    <excludes>**/module-info.java</excludes>
                 </configuration>
                 <reportSets>
                     <reportSet>
