@@ -5,6 +5,8 @@ import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.scene.control.Alert;
+import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.GridPane;
@@ -14,21 +16,28 @@ import org.example.model.SudokuBoard;
 import org.example.model.SudokuField;
 
 import java.io.*;
+import java.util.Locale;
+import java.util.ResourceBundle;
 
 public class SudokuBoardController {
 
     @FXML private AnchorPane sudokuPane;
     @FXML private GridPane sudokuGrid;
-    private TextField[][] fields = new TextField[9][9];
-    SudokuBoard sudokuBoard;
+    @FXML private Button saveButton;
+    @FXML private Button loadButton;
 
-    public static void showSudokuBoard(SudokuBoard board, Stage stage) {
+    private TextField[][] fields = new TextField[9][9];
+    private SudokuBoard sudokuBoard;
+    private MainController mainController;
+    private ResourceBundle bundle;
+
+    public static void showSudokuBoard(SudokuBoard board, Stage stage, ResourceBundle bundle) {
         try {
             FXMLLoader loader = new FXMLLoader(SudokuBoardController.class.getResource("/org/example/SudokuBoard.fxml"));
             Parent root = loader.load();
 
             SudokuBoardController controller = loader.getController();
-            controller.initializeBoard(board);
+            controller.initializeBoard(board, bundle);
 
             stage.setScene(new Scene(root));
             stage.setTitle("Sudoku Game");
@@ -42,6 +51,7 @@ public class SudokuBoardController {
     public void initialize() {
         // Usuń poprzednie dzieci z AnchorPane (jeśli istnieją)
         sudokuPane.getChildren().clear();
+
 
         // Tworzenie dynamicznej siatki
         GridPane sudokuGrid = new GridPane();
@@ -70,7 +80,11 @@ public class SudokuBoardController {
         sudokuPane.getChildren().add(sudokuGrid);
     }
 
-    public void initializeBoard(SudokuBoard board) {
+    public void initializeBoard(SudokuBoard board, ResourceBundle bundle) {
+        this.bundle = bundle;
+        saveButton.setText(bundle.getString("save"));
+        loadButton.setText(bundle.getString("load"));
+
         this.sudokuBoard = board;
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
@@ -129,5 +143,6 @@ public class SudokuBoardController {
             }
         }
     }
+
 
 }

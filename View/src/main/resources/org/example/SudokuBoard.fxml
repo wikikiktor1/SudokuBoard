@@ -11,8 +11,8 @@
                <children>
                     <HBox spacing="10">
                      <children>
-                        <Button mnemonicParsing="false" onAction="#handleSavetoFile" text="Zapisz" />
-                        <Button mnemonicParsing="false" onAction="#handleLoadFromFile" text="Wczytaj" />
+                        <Button fx:id="saveButton" mnemonicParsing="false" onAction="#handleSavetoFile" text="Zapisz" />
+                        <Button fx:id="loadButton" mnemonicParsing="false" onAction="#handleLoadFromFile" text="Wczytaj" />
                      </children>
                   </HBox>
                </children></AnchorPane>

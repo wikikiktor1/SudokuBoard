@@ -77,7 +77,7 @@ public class MainController {
 
             // Open Sudoku Board window
             Stage sudokuStage = new Stage();
-            SudokuBoardController.showSudokuBoard(board, sudokuStage);
+            SudokuBoardController.showSudokuBoard(board, sudokuStage, bundle);
         } else {
             infoLabel.setText("Please select a difficulty first!");
         }
@@ -91,5 +91,9 @@ public class MainController {
         }
         bundle = ResourceBundle.getBundle("org.example.Language", locale);
         updateTexts();
+    }
+
+    public Locale getLocale() {
+        return locale;
     }
 }
