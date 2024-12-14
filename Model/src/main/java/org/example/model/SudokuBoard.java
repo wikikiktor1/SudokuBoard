@@ -101,6 +101,10 @@ public class SudokuBoard implements Serializable, Cloneable {
         return true;
     }
 
+    public SudokuField getField(int x, int y){
+        return board[x][y];
+    }
+
     public int getCoordinate(int x, int y) {
         return board[x][y].getFieldValue();
     }
@@ -175,7 +179,7 @@ public class SudokuBoard implements Serializable, Cloneable {
     }
 
     @Override
-    protected Object clone() throws CloneNotSupportedException {
+    public Object clone() throws CloneNotSupportedException {
         SudokuBoard newBoard = (SudokuBoard) super.clone();
         newBoard.board = new SudokuField[9][9];
         for (int i = 0; i < 9; i++) {

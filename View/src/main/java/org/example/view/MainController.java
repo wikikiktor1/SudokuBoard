@@ -1,10 +1,14 @@
 package org.example.view;
 
+import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.stage.Stage;
 import org.example.model.*;
+
+import java.util.Locale;
+import java.util.ResourceBundle;
 
 public class MainController {
     @FXML private Button easyButton;
@@ -12,6 +16,10 @@ public class MainController {
     @FXML private Button hardButton;
     @FXML private Button startGameButton;
     @FXML private Label infoLabel;
+    @FXML private Button languageButton;
+
+    private ResourceBundle bundle;
+    private Locale locale;
 
     private Difficulty selectedDifficulty;
 
@@ -19,26 +27,42 @@ public class MainController {
     public void initialize() {
         selectedDifficulty = null; // Default: no difficulty selected
         startGameButton.setDisable(true);
+
+        locale = new Locale("en");
+        bundle = ResourceBundle.getBundle("org.example.Language", locale);
+        updateTexts();
+
+        selectedDifficulty = null; // Default: no difficulty selected
+        startGameButton.setDisable(true);
+    }
+
+    private void updateTexts() {
+        easyButton.setText(bundle.getString("easy"));
+        mediumButton.setText(bundle.getString("medium"));
+        hardButton.setText(bundle.getString("hard"));
+        startGameButton.setText(bundle.getString("startGame"));
+        infoLabel.setText(bundle.getString("selectDifficulty"));
+        languageButton.setText(bundle.getString("language"));
     }
 
     @FXML
     private void onEasySelected() {
         selectedDifficulty = Difficulty.EASY;
-        infoLabel.setText("Easy mode selected!");
+        infoLabel.setText(bundle.getString("easySelected"));
         startGameButton.setDisable(false);
     }
 
     @FXML
     private void onMediumSelected() {
         selectedDifficulty = Difficulty.MEDIUM;
-        infoLabel.setText("Medium mode selected!");
+        infoLabel.setText(bundle.getString("mediumSelected"));
         startGameButton.setDisable(false);
     }
 
     @FXML
     private void onHardSelected() {
         selectedDifficulty = Difficulty.HARD;
-        infoLabel.setText("Hard mode selected!");
+        infoLabel.setText(bundle.getString("hardSelected"));
         startGameButton.setDisable(false);
     }
 
@@ -49,11 +73,23 @@ public class MainController {
             board.solveGame();
             selectedDifficulty.prepareBoard(board);
 
+
+
             // Open Sudoku Board window
             Stage sudokuStage = new Stage();
             SudokuBoardController.showSudokuBoard(board, sudokuStage);
         } else {
             infoLabel.setText("Please select a difficulty first!");
         }
+    }
+
+    public void onLanguageChange() {
+        if(locale.getLanguage().equals("en")) {
+            locale = new Locale("pl");
+        } else {
+            locale = new Locale("en");
+        }
+        bundle = ResourceBundle.getBundle("org.example.Language", locale);
+        updateTexts();
     }
 }

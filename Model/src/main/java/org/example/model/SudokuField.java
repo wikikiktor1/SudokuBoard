@@ -4,6 +4,7 @@ import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.apache.commons.lang3.builder.ToStringBuilder;
 
+import java.awt.*;
 import java.beans.PropertyChangeListener;
 import java.beans.PropertyChangeSupport;
 import java.io.Serializable;
@@ -60,6 +61,24 @@ public class SudokuField implements Serializable, Cloneable, Comparable<SudokuFi
         return true;
     }
     */
+    public void bindToTextField(javafx.scene.control.TextField textField) {
+        // Aktualizuj TextField, gdy zmienia się wartość SudokuField
+        this.addPropertyChangeListener(evt -> {
+            if ("fieldValue".equals(evt.getPropertyName())) {
+                String newValue = evt.getNewValue().toString();
+                textField.setText("0".equals(newValue) ? "" : newValue);
+            }
+        });
+
+        // Aktualizuj SudokuField, gdy zmienia się wartość TextField
+        textField.textProperty().addListener((observable, oldValue, newValue) -> {
+            try {
+                this.setFieldValue(newValue.isEmpty() ? 0 : Integer.parseInt(newValue));
+            } catch (NumberFormatException e) {
+                textField.setText(oldValue); // Przywracanie starej wartości w przypadku nieprawidłowego wejścia
+            }
+        });
+    }
 
     @Override
     public boolean equals(Object o) {
@@ -99,4 +118,6 @@ public class SudokuField implements Serializable, Cloneable, Comparable<SudokuFi
 
         return Integer.compare(this.value, o.value);
     }
+
+
 }

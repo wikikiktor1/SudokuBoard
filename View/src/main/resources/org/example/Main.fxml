@@ -1,17 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
+
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.view.MainController">
-   <top>
-      <HBox spacing="10" alignment="CENTER" style="-fx-padding: 10;">
-         <Button text="Easy" fx:id="easyButton" onAction="#onEasySelected"/>
-         <Button text="Medium" fx:id="mediumButton" onAction="#onMediumSelected"/>
-         <Button text="Hard" fx:id="hardButton" onAction="#onHardSelected"/>
-         <Button text="Start Game" fx:id="startGameButton" onAction="#onStartGame"/>
-      </HBox>
-   </top>
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.view.MainController">
+
+<top>
+        <HBox alignment="CENTER" spacing="10" style="-fx-padding: 10;">
+         <children>
+            <Button fx:id="languageButton" onAction="#onLanguageChange" text="Change language" />
+         </children>
+        </HBox>
+    </top>
+   <bottom>
+        <Label fx:id="infoLabel" style="-fx-font-size: 16;" text="%selectDifficulty" BorderPane.alignment="CENTER" />
+   </bottom>
    <center>
-      <Label text="Select a difficulty and start the game!" fx:id="infoLabel" style="-fx-font-size: 16;" />
+      <HBox alignment="CENTER">
+         <children>
+               <Button fx:id="easyButton" onAction="#onEasySelected" text="%easy" />
+               <Button fx:id="mediumButton" onAction="#onMediumSelected" text="%medium" />
+               <Button fx:id="hardButton" onAction="#onHardSelected" text="%hard" />
+               <Button fx:id="startGameButton" onAction="#onStartGame" text="%startGame" />
+         </children>
+      </HBox>
    </center>
 </BorderPane>
