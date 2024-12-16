@@ -12,7 +12,7 @@ import java.util.ResourceBundle;
 public class SudokuApp extends Application {
     @Override
     public void start(Stage primaryStage) throws Exception {
-        Locale locale = new Locale("pl"); // Zmień na "en", aby użyć angielskiego
+        Locale locale = new Locale("pl");
         ResourceBundle bundle = ResourceBundle.getBundle("org.example.Language", locale);
 
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/org/example/Main.fxml"));

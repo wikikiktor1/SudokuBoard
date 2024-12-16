@@ -6,8 +6,8 @@ public class Authors extends ListResourceBundle {
     @Override
     protected Object[][] getContents() {
         return new Object[][]{
-                {"authors", new String[]{"John Doe", "Jane Smith"}},
-                {"authors_pl", new String[]{"Jan Kowalski", "Anna Nowak"}}
+                {"authors", new String[]{"Wiktor Pankanin", "Pawel Rajnert"}},
+                {"authors_pl", new String[]{"Wiktor Pankanin", "Paweł Rajnert"}}
         };
     }
 }

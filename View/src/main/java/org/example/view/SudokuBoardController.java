@@ -1,11 +1,9 @@
 package org.example.view;
 
-import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.AnchorPane;
@@ -16,15 +14,18 @@ import org.example.model.SudokuBoard;
 import org.example.model.SudokuField;
 
 import java.io.*;
-import java.util.Locale;
 import java.util.ResourceBundle;
 
 public class SudokuBoardController {
 
-    @FXML private AnchorPane sudokuPane;
-    @FXML private GridPane sudokuGrid;
-    @FXML private Button saveButton;
-    @FXML private Button loadButton;
+    @FXML
+    private AnchorPane sudokuPane;
+    @FXML
+    private GridPane sudokuGrid;
+    @FXML
+    private Button saveButton;
+    @FXML
+    private Button loadButton;
 
     private TextField[][] fields = new TextField[9][9];
     private SudokuBoard sudokuBoard;
@@ -49,11 +50,8 @@ public class SudokuBoardController {
 
     @FXML
     public void initialize() {
-        // Usuń poprzednie dzieci z AnchorPane (jeśli istnieją)
         sudokuPane.getChildren().clear();
 
-
-        // Tworzenie dynamicznej siatki
         GridPane sudokuGrid = new GridPane();
         sudokuGrid.setHgap(5);
         sudokuGrid.setVgap(5);
@@ -65,7 +63,7 @@ public class SudokuBoardController {
                 field.setPrefWidth(50);
                 field.setPrefHeight(50);
                 field.textProperty().addListener((obs, oldVal, newVal) -> {
-                    if(!newVal.matches("[1-9]?")) {
+                    if (!newVal.matches("[1-9]?")) {
                         field.setText(oldVal);
                     }
                 });
@@ -88,16 +86,17 @@ public class SudokuBoardController {
         this.sudokuBoard = board;
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
-                int value = board.getCoordinate(i,j);
+                int value = board.getCoordinate(i, j);
                 SudokuField field = board.getField(i, j);
                 TextField textField = fields[i][j];
                 field.bindToTextField(textField);
                 fields[i][j].setText(value == 0 ? "" : String.valueOf(value));
-                fields[i][j].setEditable(value == 0); // Only editable for empty cells
+                fields[i][j].setEditable(value == 0);
             }
         }
     }
-    public void handleSavetoFile () {
+
+    public void handleSavetoFile() {
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Zapisz Sudoku");
         fileChooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("Pliki Sudoku (*.sudoku)", "*.sudoku"));
@@ -112,6 +111,7 @@ public class SudokuBoardController {
             }
         }
     }
+
     public void handleLoadFromFile() {
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Otwórz Sudoku");
@@ -129,7 +129,6 @@ public class SudokuBoardController {
         }
     }
 
-    // Aktualizuje planszę na interfejsie użytkownika po załadowaniu z pliku
     private void updateBoard(SudokuBoard loadedBoard) {
         this.sudokuBoard = loadedBoard; // Podmieniamy planszę
         for (int i = 0; i < 9; i++) {
@@ -137,12 +136,9 @@ public class SudokuBoardController {
                 SudokuField field = sudokuBoard.getField(i, j);
                 TextField textField = fields[i][j];
 
-                // Aktualizujemy TextField na podstawie nowo załadowanej planszy
                 textField.setText(field.getFieldValue() == 0 ? "" : String.valueOf(field.getFieldValue()));
                 textField.setEditable(field.getFieldValue() == 0);
             }
         }
     }
-
-
 }
