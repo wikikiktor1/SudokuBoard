@@ -1,6 +1,5 @@
 package org.example.view;
 
-import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
@@ -23,6 +22,8 @@ public class MainController {
     private Label infoLabel;
     @FXML
     private Button languageButton;
+    @FXML
+    private Label authorsLabel;
 
     private ResourceBundle bundle;
     private Locale locale;
@@ -40,6 +41,13 @@ public class MainController {
 
         selectedDifficulty = null; // Default: no difficulty selected
         startGameButton.setDisable(true);
+        showAuthors();
+    }
+
+    private void showAuthors() {
+        ResourceBundle authorsBundle = ResourceBundle.getBundle("org.example.view.Authors", locale);
+        String[] authors = (String[]) authorsBundle.getObject(locale.getLanguage().equals("pl") ? "authors_pl" : "authors");
+        authorsLabel.setText(String.join(", ", authors));
     }
 
     private void updateTexts() {
@@ -94,6 +102,7 @@ public class MainController {
         }
         bundle = ResourceBundle.getBundle("org.example.Language", locale);
         updateTexts();
+        showAuthors();
     }
 
     public Locale getLocale() {

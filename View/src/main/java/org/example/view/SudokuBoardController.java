@@ -10,6 +10,8 @@ import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.GridPane;
 import javafx.stage.FileChooser;
 import javafx.stage.Stage;
+import org.example.model.Dao;
+import org.example.model.FileSudokuBoardDao;
 import org.example.model.SudokuBoard;
 import org.example.model.SudokuField;
 
@@ -96,41 +98,49 @@ public class SudokuBoardController {
         }
     }
 
-    public void handleSavetoFile() {
+    public void handleSavetoFile() throws Exception {
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Zapisz Sudoku");
-        fileChooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("Pliki Sudoku (*.sudoku)", "*.sudoku"));
+        fileChooser.getExtensionFilters().add(
+                new FileChooser.ExtensionFilter("Pliki Sudoku (*.sudoku)", "*.sudoku"));
 
         File file = fileChooser.showSaveDialog(null);
         if (file != null) {
-            try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(file))) {
-                oos.writeObject(sudokuBoard);
-                System.out.println("Zapisano planszę do pliku: " + file.getAbsolutePath());
+            String fullPath = file.getAbsolutePath();
+            try (Dao<SudokuBoard> dao = new FileSudokuBoardDao(fullPath)) {
+                dao.write(fullPath, sudokuBoard);
+                System.out.println("Zapisano planszę do pliku: " + fullPath);
             } catch (IOException e) {
                 System.err.println("Błąd podczas zapisu: " + e.getMessage());
             }
         }
     }
 
-    public void handleLoadFromFile() {
+    public void handleLoadFromFile() throws Exception {
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Otwórz Sudoku");
-        fileChooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("Pliki Sudoku (*.sudoku)", "*.sudoku"));
+        fileChooser.getExtensionFilters().add(
+                new FileChooser.ExtensionFilter("Pliki Sudoku (*.sudoku)", "*.sudoku"));
 
         File file = fileChooser.showOpenDialog(null);
         if (file != null) {
-            try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {
-                SudokuBoard loadedBoard = (SudokuBoard) ois.readObject();
-                updateBoard(loadedBoard);
-                System.out.println("Załadowano planszę z pliku: " + file.getAbsolutePath());
-            } catch (IOException | ClassNotFoundException e) {
+            String fullPath = file.getAbsolutePath();
+            try (Dao<SudokuBoard> dao = new FileSudokuBoardDao(fullPath)) {
+                SudokuBoard loadedBoard = dao.read(fullPath);
+                if (loadedBoard != null) {
+                    updateBoard(loadedBoard);
+                    System.out.println("Załadowano planszę z pliku: " + fullPath);
+                } else {
+                    System.err.println("Błąd: załadowany obiekt SudokuBoard jest pusty.");
+                }
+            } catch (IOException e) {
                 System.err.println("Błąd podczas odczytu: " + e.getMessage());
             }
         }
     }
 
     private void updateBoard(SudokuBoard loadedBoard) {
-        this.sudokuBoard = loadedBoard; // Podmieniamy planszę
+        this.sudokuBoard = loadedBoard;
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
                 SudokuField field = sudokuBoard.getField(i, j);
