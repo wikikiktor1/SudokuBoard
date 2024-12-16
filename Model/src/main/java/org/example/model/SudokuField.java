@@ -4,7 +4,6 @@ import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.apache.commons.lang3.builder.ToStringBuilder;
 
-import java.awt.*;
 import java.beans.PropertyChangeListener;
 import java.beans.PropertyChangeSupport;
 import java.io.Serializable;
@@ -21,13 +20,6 @@ public class SudokuField implements Serializable, Cloneable, Comparable<SudokuFi
         int oldValue = this.value;
         this.value = value;
         notifyObservers(oldValue, value);
-        /*
-        if (!validate()) {
-            this.value = oldValue;
-            notifyObservers(value, oldValue); // Notify that we reverted
-        }
-        */
-
     }
 
     private void notifyObservers(int oldValue, int newValue) {
@@ -41,28 +33,8 @@ public class SudokuField implements Serializable, Cloneable, Comparable<SudokuFi
     public void removePropertyChangeListener(PropertyChangeListener listener) {
         this.support.removePropertyChangeListener(listener);
     }
-    /*
-    private boolean validate() {
-        for (PropertyChangeListener listener : support.getPropertyChangeListeners()) {
-            if (listener instanceof SudokuRow) {
-                if (!((SudokuRow) listener).verify()) {
-                    return false;
-                }
-            } else if (listener instanceof SudokuColumn) {
-                if (!((SudokuColumn) listener).verify()) {
-                    return false;
-                }
-            } else if (listener instanceof SudokuBox) {
-                if (!((SudokuBox) listener).verify()) {
-                    return false;
-                }
-            }
-        }
-        return true;
-    }
-    */
+
     public void bindToTextField(javafx.scene.control.TextField textField) {
-        // Aktualizuj TextField, gdy zmienia się wartość SudokuField
         this.addPropertyChangeListener(evt -> {
             if ("fieldValue".equals(evt.getPropertyName())) {
                 String newValue = evt.getNewValue().toString();
@@ -70,12 +42,11 @@ public class SudokuField implements Serializable, Cloneable, Comparable<SudokuFi
             }
         });
 
-        // Aktualizuj SudokuField, gdy zmienia się wartość TextField
         textField.textProperty().addListener((observable, oldValue, newValue) -> {
             try {
                 this.setFieldValue(newValue.isEmpty() ? 0 : Integer.parseInt(newValue));
             } catch (NumberFormatException e) {
-                textField.setText(oldValue); // Przywracanie starej wartości w przypadku nieprawidłowego wejścia
+                textField.setText(oldValue);
             }
         });
     }

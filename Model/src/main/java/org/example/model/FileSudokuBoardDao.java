@@ -8,26 +8,25 @@ import java.util.Arrays;
 import java.util.List;
 
 public class FileSudokuBoardDao implements Dao<SudokuBoard> {
-    private String fileName;
-    private String dirPath;
+    //  private String fileName;
+    private String filePath;
 
-    public FileSudokuBoardDao(String fileName) {
-        this.fileName = fileName + ".txt";
-        this.dirPath = "boards";
+    public FileSudokuBoardDao(String filePath) {
+        if (!filePath.endsWith(".sudoku")) {
+            this.filePath = filePath + ".sudoku";
+        } else {
+            this.filePath = filePath;
+        }
     }
 
     @Override
     public SudokuBoard read(String name) {
-        Path fullPath = Paths.get(dirPath, fileName);
-
+        Path fullPath = Path.of(name);
         try (FileInputStream fis = new FileInputStream(fullPath.toFile());
              ObjectInputStream ois = new ObjectInputStream(fis)) {
             return (SudokuBoard) ois.readObject();
-        } catch (IOException e) {
-            System.err.println(e);
-            return null;
-        } catch (ClassNotFoundException e) {
-            System.err.println(e);
+        } catch (IOException | ClassNotFoundException e) {
+            System.err.println("Błąd podczas odczytu pliku: " + e.getMessage());
             return null;
         }
     }
@@ -35,35 +34,27 @@ public class FileSudokuBoardDao implements Dao<SudokuBoard> {
 
     @Override
     public void write(String name, SudokuBoard obj) {
-        Path fullPath = Paths.get(dirPath, name + ".txt");
-        try {
-            Files.createDirectories(fullPath.getParent());
-        } catch (IOException e) {
-            System.err.println(e);
-        }
-
+        Path fullPath = Path.of(name);
         try (FileOutputStream fos = new FileOutputStream(fullPath.toFile());
              ObjectOutputStream oos = new ObjectOutputStream(fos)) {
             oos.writeObject(obj);
         } catch (IOException e) {
-            System.err.println(e);
+            System.err.println("Błąd podczas zapisu do pliku: " + e.getMessage());
         }
     }
 
     @Override
     public List<String> names() {
-        File folder = new File("boards");
-
+        File folder = new File(filePath).getParentFile();
         if (folder.exists() && folder.isDirectory()) {
             File[] listOfFiles = folder.listFiles();
             if (listOfFiles != null) {
                 return Arrays.stream(listOfFiles)
-                        .filter(file -> file.isFile() && file.getName().endsWith(".txt"))
-                        .map(file -> file.getName().replace(".txt", ""))
+                        .filter(file -> file.isFile() && file.getName().endsWith(".sudoku"))
+                        .map(File::getName)
                         .toList();
             }
         }
-
         return List.of();
     }
 

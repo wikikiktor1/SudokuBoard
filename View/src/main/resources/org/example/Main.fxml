@@ -3,26 +3,35 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<BorderPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.view.MainController">
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.view.MainController">
 
-<top>
+    <top>
         <HBox alignment="CENTER" spacing="10" style="-fx-padding: 10;">
-         <children>
-            <Button fx:id="languageButton" onAction="#onLanguageChange" text="Change language" />
-         </children>
+            <children>
+                <Button fx:id="languageButton" onAction="#onLanguageChange" text="Change language"/>
+            </children>
         </HBox>
     </top>
-   <bottom>
-        <Label fx:id="infoLabel" style="-fx-font-size: 16;" text="%selectDifficulty" BorderPane.alignment="CENTER" />
-   </bottom>
-   <center>
-      <HBox alignment="CENTER">
-         <children>
-               <Button fx:id="easyButton" onAction="#onEasySelected" text="%easy" />
-               <Button fx:id="mediumButton" onAction="#onMediumSelected" text="%medium" />
-               <Button fx:id="hardButton" onAction="#onHardSelected" text="%hard" />
-               <Button fx:id="startGameButton" onAction="#onStartGame" text="%startGame" />
-         </children>
-      </HBox>
-   </center>
+
+    <bottom>
+        <Label fx:id="infoLabel" style="-fx-font-size: 16;" text="%selectDifficulty" BorderPane.alignment="CENTER"/>
+    </bottom>
+
+    <center>
+        <VBox alignment="CENTER" spacing="10">
+            <children>
+                <HBox alignment="CENTER" spacing="10">
+                    <children>
+                        <Button fx:id="easyButton" onAction="#onEasySelected" text="%easy"/>
+                        <Button fx:id="mediumButton" onAction="#onMediumSelected" text="%medium"/>
+                        <Button fx:id="hardButton" onAction="#onHardSelected" text="%hard"/>
+                        <Button fx:id="startGameButton" onAction="#onStartGame" text="%startGame"/>
+                    </children>
+                </HBox>
+                <Label fx:id="authorsLabel" style="-fx-font-size: 14; -fx-padding: 5;"/>
+            </children>
+        </VBox>
+    </center>
+
 </BorderPane>

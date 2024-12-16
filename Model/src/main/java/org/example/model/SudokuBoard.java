@@ -101,7 +101,7 @@ public class SudokuBoard implements Serializable, Cloneable {
         return true;
     }
 
-    public SudokuField getField(int x, int y){
+    public SudokuField getField(int x, int y) {
         return board[x][y];
     }
 
