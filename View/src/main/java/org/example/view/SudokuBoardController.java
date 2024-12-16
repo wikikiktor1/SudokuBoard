@@ -28,7 +28,6 @@ public class SudokuBoardController {
 
     private TextField[][] fields = new TextField[9][9];
     private SudokuBoard sudokuBoard;
-    private MainController mainController;
     private ResourceBundle bundle;
 
     public static void showSudokuBoard(SudokuBoard board, Stage stage, ResourceBundle bundle) {
