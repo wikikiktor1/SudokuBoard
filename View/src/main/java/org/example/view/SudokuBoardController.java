@@ -31,13 +31,15 @@ public class SudokuBoardController {
 
     private TextField[][] fields = new TextField[9][9];
     private SudokuBoard sudokuBoard;
-    private MainController mainController;
-    private ResourceBundle bundle;
+    private static SudokuBoard sudokuBoardCopy;
 
     public static void showSudokuBoard(SudokuBoard board, Stage stage, ResourceBundle bundle) {
         try {
+
             FXMLLoader loader = new FXMLLoader(SudokuBoardController.class.getResource("/org/example/SudokuBoard.fxml"));
             Parent root = loader.load();
+
+            sudokuBoardCopy = (SudokuBoard) board.clone();
 
             SudokuBoardController controller = loader.getController();
             controller.initializeBoard(board, bundle);
@@ -81,7 +83,6 @@ public class SudokuBoardController {
     }
 
     public void initializeBoard(SudokuBoard board, ResourceBundle bundle) {
-        this.bundle = bundle;
         saveButton.setText(bundle.getString("save"));
         loadButton.setText(bundle.getString("load"));
 
@@ -107,8 +108,10 @@ public class SudokuBoardController {
         File file = fileChooser.showSaveDialog(null);
         if (file != null) {
             String fullPath = file.getAbsolutePath();
+            String fullPath2 = file.getAbsolutePath() + "copy";
             try (Dao<SudokuBoard> dao = new FileSudokuBoardDao(fullPath)) {
                 dao.write(fullPath, sudokuBoard);
+                dao.write(fullPath2, sudokuBoardCopy);
                 System.out.println("Zapisano planszę do pliku: " + fullPath);
             } catch (IOException e) {
                 System.err.println("Błąd podczas zapisu: " + e.getMessage());
@@ -125,10 +128,12 @@ public class SudokuBoardController {
         File file = fileChooser.showOpenDialog(null);
         if (file != null) {
             String fullPath = file.getAbsolutePath();
+            String fullPath2 = file.getAbsolutePath() + "copy";
             try (Dao<SudokuBoard> dao = new FileSudokuBoardDao(fullPath)) {
                 SudokuBoard loadedBoard = dao.read(fullPath);
+                SudokuBoard loadedBoardCopy = dao.read(fullPath2);
                 if (loadedBoard != null) {
-                    updateBoard(loadedBoard);
+                    updateBoard(loadedBoardCopy, loadedBoard);
                     System.out.println("Załadowano planszę z pliku: " + fullPath);
                 } else {
                     System.err.println("Błąd: załadowany obiekt SudokuBoard jest pusty.");
@@ -139,15 +144,24 @@ public class SudokuBoardController {
         }
     }
 
-    private void updateBoard(SudokuBoard loadedBoard) {
+    private void updateBoard(SudokuBoard loadedBoardCopy, SudokuBoard loadedBoard) {
+        this.sudokuBoardCopy = loadedBoardCopy;
         this.sudokuBoard = loadedBoard;
+        for (int i = 0; i < 9; i++) {
+            for (int j = 0; j < 9; j++) {
+                SudokuField field = sudokuBoardCopy.getField(i, j);
+                TextField textField = fields[i][j];
+
+                textField.setText(field.getFieldValue() == 0 ? "" : String.valueOf(field.getFieldValue()));
+                textField.setEditable(field.getFieldValue() == 0);
+            }
+        }
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
                 SudokuField field = sudokuBoard.getField(i, j);
                 TextField textField = fields[i][j];
 
                 textField.setText(field.getFieldValue() == 0 ? "" : String.valueOf(field.getFieldValue()));
-                textField.setEditable(field.getFieldValue() == 0);
             }
         }
     }
