@@ -2,6 +2,7 @@ package org.example.view;
 
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.geometry.Pos;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -15,6 +16,7 @@ import org.example.model.FileSudokuBoardDao;
 import org.example.model.SudokuBoard;
 import org.example.model.SudokuField;
 
+import java.awt.*;
 import java.io.*;
 import java.util.ResourceBundle;
 
@@ -28,6 +30,8 @@ public class SudokuBoardController {
     private Button saveButton;
     @FXML
     private Button loadButton;
+    @FXML
+    private Button checkButton;
 
     private TextField[][] fields = new TextField[9][9];
     private SudokuBoard sudokuBoard;
@@ -85,6 +89,7 @@ public class SudokuBoardController {
     public void initializeBoard(SudokuBoard board, ResourceBundle bundle) {
         saveButton.setText(bundle.getString("save"));
         loadButton.setText(bundle.getString("load"));
+        checkButton.setText(bundle.getString("check"));
 
         this.sudokuBoard = board;
         for (int i = 0; i < 9; i++) {
@@ -93,8 +98,14 @@ public class SudokuBoardController {
                 SudokuField field = board.getField(i, j);
                 TextField textField = fields[i][j];
                 field.bindToTextField(textField);
-                fields[i][j].setText(value == 0 ? "" : String.valueOf(value));
+                if(value == 0){
+                    fields[i][j].setText("");
+                } else {
+                    fields[i][j].setText(String.valueOf(value));
+                    fields[i][j].setStyle("-fx-background-color: lightgray");
+                }
                 fields[i][j].setEditable(value == 0);
+                fields[i][j].setAlignment(Pos.CENTER);
             }
         }
     }
@@ -149,10 +160,26 @@ public class SudokuBoardController {
         this.sudokuBoard = loadedBoard;
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
+                TextField textField = fields[i][j];
+                textField.setStyle("-fx-background-color: white");
+                textField.setStyle("-fx-border-color: lightgray");
+                fields[i][j].setAlignment(Pos.CENTER);
+            }
+        }
+
+        for (int i = 0; i < 9; i++) {
+            for (int j = 0; j < 9; j++) {
+                int value = loadedBoardCopy.getCoordinate(i, j);
                 SudokuField field = sudokuBoardCopy.getField(i, j);
                 TextField textField = fields[i][j];
+                field.bindToTextField(textField);
 
-                textField.setText(field.getFieldValue() == 0 ? "" : String.valueOf(field.getFieldValue()));
+                if( value == 0){
+                    textField.setText("");
+                } else {
+                    textField.setText(String.valueOf(value));
+                    textField.setStyle("-fx-background-color: lightgray");
+                }
                 textField.setEditable(field.getFieldValue() == 0);
             }
         }
@@ -160,9 +187,17 @@ public class SudokuBoardController {
             for (int j = 0; j < 9; j++) {
                 SudokuField field = sudokuBoard.getField(i, j);
                 TextField textField = fields[i][j];
-
+                field.bindToTextField(textField);
                 textField.setText(field.getFieldValue() == 0 ? "" : String.valueOf(field.getFieldValue()));
             }
+        }
+    }
+
+    public void checkBoard(){
+        if(sudokuBoard.checkBoard()) {
+            System.out.println("Jestes mistrzem Sudoku!!!");
+        } else {
+            System.out.println("Źle, spróbuj jeszcze raz");
         }
     }
 }
