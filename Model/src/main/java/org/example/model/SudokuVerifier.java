@@ -15,6 +15,11 @@ public class SudokuVerifier implements Serializable {
                 tab[value - 1] = true;
             }
         }
+        for (int i = 0; i < 9; i++) {
+            if (!tab[i]) {
+                return false;
+            }
+        }
         return true;
     }
 

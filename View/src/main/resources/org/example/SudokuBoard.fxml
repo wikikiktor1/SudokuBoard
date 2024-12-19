@@ -7,19 +7,17 @@
     <children>
       <SplitPane dividerPositions="0.5" maxHeight="600.0" maxWidth="600.0" minHeight="600.0" minWidth="600.0" orientation="VERTICAL" prefHeight="600.0" prefWidth="600.0">
         <items>
-          <AnchorPane maxHeight="100.0" maxWidth="100.0" minHeight="100.0" minWidth="100.0" prefHeight="100.0" prefWidth="100.0">
+          <AnchorPane maxHeight="100.0" maxWidth="300.0" minHeight="95.0" minWidth="300.0" prefHeight="95.0" prefWidth="152.0">
                <children>
-                    <HBox spacing="10">
-                     <children>
-                        <Button fx:id="saveButton" mnemonicParsing="false" onAction="#handleSavetoFile" text="Zapisz" />
-                        <Button fx:id="loadButton" mnemonicParsing="false" onAction="#handleLoadFromFile" text="Wczytaj" />
-                     </children>
-                  </HBox>
+                    <HBox minWidth="300.0" spacing="10" />
+                  <Button fx:id="saveButton" layoutX="50.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleSavetoFile" text="Zapisz" />
+                  <Button fx:id="loadButton" layoutX="200.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleLoadFromFile" text="Wczytaj" />
+                  <Button fx:id="checkButton" layoutX="120.0" layoutY="32.0" mnemonicParsing="false" onAction="#checkBoard" text="Sprawdź" />
                </children></AnchorPane>
           <AnchorPane fx:id="sudokuPane" maxHeight="500.0" maxWidth="500.0" minHeight="500.0" minWidth="500.0" prefHeight="500.0" prefWidth="500.0">
                <children>
                     <!-- 9x9 Grid -->
-                    <TextField fx:id="field00" style="-fx-pref-width: 50; -fx-pref-height: 50;" />
+                    <TextField fx:id="field00" alignment="CENTER" style="-fx-pref-width: 50; -fx-pref-height: 50;" />
                </children></AnchorPane>
         </items>
       </SplitPane>
