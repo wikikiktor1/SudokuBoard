@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class CloneTest {
+
     @Test
     @DisplayName("clone board test")
     public void cloneTesterV1() throws CloneNotSupportedException {
@@ -15,8 +16,8 @@ class CloneTest {
         SudokuBoard cloned = (SudokuBoard) original.clone();
 
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
-        System.out.println(bs.printBoard(original));
-        System.out.println(bs.printBoard(cloned));
+        bs.printBoard(original);
+        bs.printBoard(cloned);
 
         assertNotSame(original, cloned);
         assertTrue(original.equals(cloned));

@@ -2,10 +2,13 @@ package org.example.model;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 class SudokuColumnTest {
+    private static final Logger logger = LoggerFactory.getLogger(SudokuColumnTest.class);
     @Test
     @DisplayName("test sudoku column verification")
     void verify() {
@@ -98,7 +101,7 @@ class SudokuColumnTest {
         SudokuColumn col1 = new SudokuColumn(test1);
         SudokuColumn col2 = new SudokuColumn(test2);
 
-        System.out.println(col1.toString());
-        System.out.println(col2.toString());
+        logger.info("Col1 toString: {}", col1);
+        logger.info("Col2 toString: {}", col2);
     }
 }

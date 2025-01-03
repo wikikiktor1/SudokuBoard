@@ -6,10 +6,12 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.Arrays;
 import java.util.List;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 public class FileSudokuBoardDao implements Dao<SudokuBoard> {
-    //  private String fileName;
     private String filePath;
+    private static final Logger logger = LoggerFactory.getLogger(FileSudokuBoardDao.class);
 
     public FileSudokuBoardDao(String filePath) {
         if (!filePath.endsWith(".sudoku")) {
@@ -26,7 +28,7 @@ public class FileSudokuBoardDao implements Dao<SudokuBoard> {
              ObjectInputStream ois = new ObjectInputStream(fis)) {
             return (SudokuBoard) ois.readObject();
         } catch (IOException | ClassNotFoundException e) {
-            System.err.println("Błąd podczas odczytu pliku: " + e.getMessage());
+            logger.error("IOException or ClassNotFoundException error: ", e);
             return null;
         }
     }
@@ -39,7 +41,7 @@ public class FileSudokuBoardDao implements Dao<SudokuBoard> {
              ObjectOutputStream oos = new ObjectOutputStream(fos)) {
             oos.writeObject(obj);
         } catch (IOException e) {
-            System.err.println("Błąd podczas zapisu do pliku: " + e.getMessage());
+            logger.error("IOException error: ", e);
         }
     }
 

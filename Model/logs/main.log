@@ -1,0 +1,1200 @@
+Board looks like that right now:
+1 4 3 7 8 2 5 9 6 
+5 8 9 3 1 6 7 4 2 
+7 6 2 5 4 9 8 3 1 
+9 5 7 6 2 4 1 8 3 
+4 3 8 1 7 5 6 2 9 
+2 1 6 8 9 3 4 5 7 
+6 9 1 2 5 8 3 7 4 
+3 2 5 4 6 7 9 1 8 
+8 7 4 9 3 1 2 6 5 
+
+Board looks like that right now:
+6 5 2 8 9 7 3 1 4 
+9 3 1 5 2 4 8 6 7 
+4 8 7 1 3 6 2 5 9 
+7 9 5 3 6 2 4 8 1 
+3 6 4 9 8 1 5 7 2 
+1 2 8 4 7 5 6 9 3 
+8 1 3 2 5 9 7 4 6 
+5 7 9 6 4 3 1 2 8 
+2 4 6 7 1 8 9 3 5 
+
+Board looks like that right now:
+6 8 4 5 9 1 2 7 3 
+3 5 1 2 8 7 6 9 4 
+7 2 9 4 3 6 1 8 5 
+4 6 7 8 5 9 3 1 2 
+8 9 3 6 1 2 4 5 7 
+5 1 2 7 4 3 8 6 9 
+9 3 5 1 6 4 7 2 8 
+2 4 6 9 7 8 5 3 1 
+1 7 8 3 2 5 9 4 6 
+
+Board looks like that right now:
+3 1 6 8 5 4 9 2 7 
+4 9 7 1 6 2 8 3 5 
+8 2 5 7 9 3 1 6 4 
+2 8 9 3 7 6 4 5 1 
+5 4 1 9 2 8 6 7 3 
+6 7 3 5 4 1 2 8 9 
+7 6 2 4 1 5 3 9 8 
+1 5 8 2 3 9 7 4 6 
+9 3 4 6 8 7 5 1 2 
+
+Board looks like that right now:
+1 9 4 6 8 3 5 7 2 
+2 7 6 5 1 4 3 9 8 
+3 8 5 7 2 9 6 1 4 
+8 2 3 1 7 5 9 4 6 
+9 4 7 3 6 8 1 2 5 
+6 5 1 4 9 2 8 3 7 
+7 1 8 9 4 6 2 5 3 
+4 3 2 8 5 1 7 6 9 
+5 6 9 2 3 7 4 8 1 
+
+Board looks like that right now:
+1 8 9 5 3 2 6 4 7 
+2 5 3 7 6 4 1 8 9 
+4 7 6 1 9 8 2 5 3 
+3 4 5 9 8 1 7 2 6 
+9 6 1 4 2 7 5 3 8 
+7 2 8 3 5 6 9 1 4 
+8 1 4 2 7 9 3 6 5 
+6 3 7 8 1 5 4 9 2 
+5 9 2 6 4 3 8 7 1 
+
+{
+  "instant" : {
+    "epochSecond" : 1735930909,
+    "nanoOfSecond" : 256025000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 3 9 4 6 2 5 7 8 \n6 8 4 1 7 5 9 3 2 \n5 2 7 3 9 8 1 4 6 \n7 6 5 9 3 4 2 8 1 \n3 1 8 7 2 6 4 9 5 \n4 9 2 8 5 1 3 6 7 \n9 7 6 2 1 3 8 5 4 \n8 5 1 6 4 9 7 2 3 \n2 4 3 5 8 7 6 1 9 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735930909,
+    "nanoOfSecond" : 358074100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n5 2 3 6 9 7 1 8 4 \n8 9 6 1 4 2 5 3 7 \n7 1 4 8 3 5 2 9 6 \n6 7 8 2 5 1 9 4 3 \n2 3 5 9 7 4 6 1 8 \n9 4 1 3 6 8 7 2 5 \n3 8 9 5 1 6 4 7 2 \n1 5 7 4 2 3 8 6 9 \n4 6 2 7 8 9 3 5 1 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931106,
+    "nanoOfSecond" : 161620700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 5 7 9 6 3 2 1 4 \n1 3 2 5 4 8 9 7 6 \n4 6 9 1 2 7 5 3 8 \n5 4 8 7 3 6 1 9 2 \n9 2 3 4 1 5 8 6 7 \n7 1 6 2 8 9 4 5 3 \n2 8 5 6 7 1 3 4 9 \n6 9 4 3 5 2 7 8 1 \n3 7 1 8 9 4 6 2 5 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931106,
+    "nanoOfSecond" : 243977500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 5 7 9 6 3 2 1 4 \n1 3 2 5 4 8 9 7 6 \n4 6 9 1 2 7 5 3 8 \n5 4 8 7 3 6 1 9 2 \n9 2 3 4 1 5 8 6 7 \n7 1 6 2 8 9 4 5 3 \n2 8 5 6 7 1 3 4 9 \n6 9 4 3 5 2 7 8 1 \n3 7 1 8 9 4 6 2 5 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931106,
+    "nanoOfSecond" : 243977500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n4 1 5 7 3 8 9 2 6 \n8 2 3 1 6 9 5 4 7 \n9 6 7 2 5 4 1 3 8 \n5 9 1 3 4 6 7 8 2 \n6 4 8 5 2 7 3 1 9 \n7 3 2 8 9 1 6 5 4 \n3 7 9 4 8 5 2 6 1 \n1 5 4 6 7 2 8 9 3 \n2 8 6 9 1 3 4 7 5 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 496528400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 7 6 9 5 2 1 4 3 \n9 1 4 8 7 3 6 2 5 \n3 2 5 6 4 1 8 9 7 \n6 5 9 1 2 8 3 7 4 \n2 3 8 4 6 7 9 5 1 \n7 4 1 3 9 5 2 8 6 \n4 6 7 2 1 9 5 3 8 \n1 8 2 5 3 4 7 6 9 \n5 9 3 7 8 6 4 1 2 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 661683700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n9 1 3 4 2 7 6 5 8 \n6 5 2 9 1 8 3 4 7 \n8 4 7 6 3 5 9 1 2 \n5 7 8 2 4 3 1 9 6 \n3 6 9 8 5 1 2 7 4 \n1 2 4 7 9 6 8 3 5 \n4 9 1 5 6 2 7 8 3 \n2 8 5 3 7 9 4 6 1 \n7 3 6 1 8 4 5 2 9 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 710891600
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 7 3 6 4 1 9 2 5 \n2 6 4 9 7 5 1 3 8 \n1 9 5 2 8 3 4 6 7 \n4 5 7 3 2 8 6 9 1 \n9 1 6 4 5 7 2 8 3 \n3 2 8 1 9 6 7 5 4 \n6 3 9 5 1 4 8 7 2 \n5 8 1 7 6 2 3 4 9 \n7 4 2 8 3 9 5 1 6 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 711845300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 7 3 6 4 1 9 2 5 \n2 6 4 9 7 5 1 3 8 \n1 9 5 2 8 3 4 6 7 \n4 5 7 3 2 8 6 9 1 \n9 1 6 4 5 7 2 8 3 \n3 2 8 1 9 6 7 5 4 \n6 3 9 5 1 4 8 7 2 \n5 8 1 7 6 2 3 4 9 \n7 4 2 8 3 9 5 1 6 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 882020600
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n9 6 1 5 2 3 8 7 4 \n4 3 7 8 1 9 6 5 2 \n2 5 8 6 4 7 1 3 9 \n8 2 9 4 5 6 7 1 3 \n6 1 5 3 7 2 4 9 8 \n3 7 4 1 9 8 2 6 5 \n1 4 3 7 8 5 9 2 6 \n7 9 6 2 3 4 5 8 1 \n5 8 2 9 6 1 3 4 7 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 882964000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n9 6 1 5 2 3 8 7 4 \n4 3 7 8 1 9 6 5 2 \n2 5 8 6 4 7 1 3 9 \n8 2 9 4 5 6 7 1 3 \n6 1 5 3 7 2 4 9 8 \n3 7 4 1 9 8 2 6 5 \n1 4 3 7 8 5 9 2 6 \n7 9 6 2 3 4 5 8 1 \n5 8 2 9 6 1 3 4 7 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 894362200
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 4 5 6 7 8 9 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 895362100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 4 5 6 7 8 9 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 899360800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 900359900
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 955801500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 5 8 4 2 7 3 6 9 \n7 9 6 8 3 5 2 4 1 \n3 2 4 1 6 9 8 7 5 \n9 4 5 3 7 2 6 1 8 \n8 7 2 5 1 6 9 3 4 \n6 1 3 9 4 8 7 5 2 \n2 8 7 6 5 1 4 9 3 \n4 6 1 2 9 3 5 8 7 \n5 3 9 7 8 4 1 2 6 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 958771600
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 958771600
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 965301500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 0 0 0 0 0 0 0 0 \n2 0 0 0 0 0 0 0 0 \n3 0 0 0 0 0 0 0 0 \n4 0 0 0 0 0 0 0 0 \n5 0 0 0 0 0 0 0 0 \n6 0 0 0 0 0 0 0 0 \n7 0 0 0 0 0 0 0 0 \n8 0 0 0 0 0 0 0 0 \n9 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931154,
+    "nanoOfSecond" : 966302000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 0 0 0 0 0 0 0 0 \n2 0 0 0 0 0 0 0 0 \n3 0 0 0 0 0 0 0 0 \n4 0 0 0 0 0 0 0 0 \n5 0 0 0 0 0 0 0 0 \n6 0 0 0 0 0 0 0 0 \n7 0 0 0 0 0 0 0 0 \n8 0 0 0 0 0 0 0 0 \n9 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 479327000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n7 9 8 3 4 5 2 1 6 \n2 3 6 8 7 1 9 5 4 \n1 4 5 6 9 2 7 3 8 \n8 6 3 9 5 7 1 4 2 \n5 2 9 1 6 4 3 8 7 \n4 1 7 2 3 8 5 6 9 \n3 5 2 7 8 6 4 9 1 \n6 7 4 5 1 9 8 2 3 \n9 8 1 4 2 3 6 7 5 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 645913100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n5 6 2 9 1 8 7 3 4 \n4 9 3 7 5 6 1 2 8 \n8 1 7 3 2 4 6 9 5 \n1 4 8 2 7 9 3 5 6 \n2 5 9 1 6 3 8 4 7 \n3 7 6 8 4 5 2 1 9 \n6 2 5 4 3 7 9 8 1 \n9 3 4 6 8 1 5 7 2 \n7 8 1 5 9 2 4 6 3 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 692430000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n2 7 3 1 5 9 6 8 4 \n5 4 8 2 7 6 9 1 3 \n9 1 6 8 4 3 7 2 5 \n1 6 5 4 3 2 8 9 7 \n3 9 7 6 1 8 4 5 2 \n8 2 4 5 9 7 1 3 6 \n7 5 1 3 8 4 2 6 9 \n4 3 2 9 6 1 5 7 8 \n6 8 9 7 2 5 3 4 1 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 694431700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n2 7 3 1 5 9 6 8 4 \n5 4 8 2 7 6 9 1 3 \n9 1 6 8 4 3 7 2 5 \n1 6 5 4 3 2 8 9 7 \n3 9 7 6 1 8 4 5 2 \n8 2 4 5 9 7 1 3 6 \n7 5 1 3 8 4 2 6 9 \n4 3 2 9 6 1 5 7 8 \n6 8 9 7 2 5 3 4 1 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 842715500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n6 9 7 5 4 3 1 2 8 \n8 1 2 6 9 7 4 3 5 \n3 4 5 8 1 2 9 7 6 \n1 5 3 2 6 4 7 8 9 \n2 6 9 7 8 1 5 4 3 \n7 8 4 3 5 9 2 6 1 \n4 2 6 9 3 5 8 1 7 \n5 3 1 4 7 8 6 9 2 \n9 7 8 1 2 6 3 5 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 843725500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n6 9 7 5 4 3 1 2 8 \n8 1 2 6 9 7 4 3 5 \n3 4 5 8 1 2 9 7 6 \n1 5 3 2 6 4 7 8 9 \n2 6 9 7 8 1 5 4 3 \n7 8 4 3 5 9 2 6 1 \n4 2 6 9 3 5 8 1 7 \n5 3 1 4 7 8 6 9 2 \n9 7 8 1 2 6 3 5 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 854168100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 4 5 6 7 8 9 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 856612800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 4 5 6 7 8 9 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 860618000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 861614900
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 904619400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n9 1 3 7 4 2 5 6 8 \n2 8 6 3 9 5 4 1 7 \n4 5 7 6 1 8 3 9 2 \n7 3 8 1 5 6 2 4 9 \n6 2 4 9 7 3 8 5 1 \n5 9 1 2 8 4 7 3 6 \n1 7 2 4 3 9 6 8 5 \n8 4 9 5 6 7 1 2 3 \n3 6 5 8 2 1 9 7 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 909636300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 909636300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 916636300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 0 0 0 0 0 0 0 0 \n2 0 0 0 0 0 0 0 0 \n3 0 0 0 0 0 0 0 0 \n4 0 0 0 0 0 0 0 0 \n5 0 0 0 0 0 0 0 0 \n6 0 0 0 0 0 0 0 0 \n7 0 0 0 0 0 0 0 0 \n8 0 0 0 0 0 0 0 0 \n9 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931257,
+    "nanoOfSecond" : 916636300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 0 0 0 0 0 0 0 0 \n2 0 0 0 0 0 0 0 0 \n3 0 0 0 0 0 0 0 0 \n4 0 0 0 0 0 0 0 0 \n5 0 0 0 0 0 0 0 0 \n6 0 0 0 0 0 0 0 0 \n7 0 0 0 0 0 0 0 0 \n8 0 0 0 0 0 0 0 0 \n9 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931278,
+    "nanoOfSecond" : 138399200
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n6 2 3 7 5 8 1 9 4 \n7 1 5 3 4 9 2 8 6 \n4 9 8 6 1 2 3 7 5 \n1 6 9 4 3 7 8 5 2 \n2 8 4 5 9 1 7 6 3 \n3 5 7 8 2 6 4 1 9 \n9 3 2 1 7 5 6 4 8 \n5 7 6 2 8 4 9 3 1 \n8 4 1 9 6 3 5 2 7 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931278,
+    "nanoOfSecond" : 225754400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n7 5 3 6 4 9 1 8 2 \n6 9 8 1 5 2 7 4 3 \n1 2 4 8 7 3 5 9 6 \n3 4 9 2 8 5 6 7 1 \n5 6 1 7 9 4 3 2 8 \n8 7 2 3 1 6 9 5 4 \n2 1 7 5 6 8 4 3 9 \n4 3 6 9 2 7 8 1 5 \n9 8 5 4 3 1 2 6 7 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931654,
+    "nanoOfSecond" : 100579100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n9 3 5 4 8 1 7 6 2 \n7 2 6 5 9 3 8 4 1 \n8 1 4 7 6 2 5 9 3 \n2 8 9 1 5 7 4 3 6 \n6 4 1 2 3 8 9 5 7 \n5 7 3 9 4 6 2 1 8 \n3 9 8 6 2 5 1 7 4 \n4 6 7 8 1 9 3 2 5 \n1 5 2 3 7 4 6 8 9 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931654,
+    "nanoOfSecond" : 195051900
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n9 3 5 4 8 1 7 6 2 \n7 2 6 5 9 3 8 4 1 \n8 1 4 7 6 2 5 9 3 \n2 8 9 1 5 7 4 3 6 \n6 4 1 2 3 8 9 5 7 \n5 7 3 9 4 6 2 1 8 \n3 9 8 6 2 5 1 7 4 \n4 6 7 8 1 9 3 2 5 \n1 5 2 3 7 4 6 8 9 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931879,
+    "nanoOfSecond" : 51788000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n7 1 5 4 2 3 6 8 9 \n8 4 6 1 9 7 5 2 3 \n3 9 2 5 6 8 4 7 1 \n1 5 7 9 4 2 3 6 8 \n4 3 8 6 7 1 2 9 5 \n2 6 9 3 8 5 1 4 7 \n9 8 3 2 5 4 7 1 6 \n5 7 4 8 1 6 9 3 2 \n6 2 1 7 3 9 8 5 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931879,
+    "nanoOfSecond" : 141352000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n7 1 5 4 2 3 6 8 9 \n8 4 6 1 9 7 5 2 3 \n3 9 2 5 6 8 4 7 1 \n1 5 7 9 4 2 3 6 8 \n4 3 8 6 7 1 2 9 5 \n2 6 9 3 8 5 1 4 7 \n9 8 3 2 5 4 7 1 6 \n5 7 4 8 1 6 9 3 2 \n6 2 1 7 3 9 8 5 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931966,
+    "nanoOfSecond" : 41606500
+  },
+  "thread" : "main",
+  "level" : "ERROR",
+  "loggerName" : "org.example.model.FileSudokuBoardDao",
+  "message" : "Folder nie istnieje: testy",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931966,
+    "nanoOfSecond" : 184495000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 6 5 8 7 2 4 3 9 \n4 8 2 6 9 3 7 5 1 \n3 9 7 1 4 5 8 2 6 \n6 7 1 3 2 4 5 9 8 \n9 5 3 7 8 1 2 6 4 \n2 4 8 5 6 9 1 7 3 \n7 2 4 9 1 6 3 8 5 \n5 1 9 2 3 8 6 4 7 \n8 3 6 4 5 7 9 1 2 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735931966,
+    "nanoOfSecond" : 185495400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 6 5 8 7 2 4 3 9 \n4 8 2 6 9 3 7 5 1 \n3 9 7 1 4 5 8 2 6 \n6 7 1 3 2 4 5 9 8 \n9 5 3 7 8 1 2 6 4 \n2 4 8 5 6 9 1 7 3 \n7 2 4 9 1 6 3 8 5 \n5 1 9 2 3 8 6 4 7 \n8 3 6 4 5 7 9 1 2 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932071,
+    "nanoOfSecond" : 192509200
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 4 5 3 2 7 6 9 8 \n7 9 8 6 5 1 4 3 2 \n2 6 3 4 8 9 7 5 1 \n9 5 7 1 4 6 8 2 3 \n6 1 4 2 3 8 5 7 9 \n8 3 2 9 7 5 1 6 4 \n3 2 6 7 1 4 9 8 5 \n4 8 9 5 6 2 3 1 7 \n5 7 1 8 9 3 2 4 6 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932071,
+    "nanoOfSecond" : 289185600
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 4 5 3 2 7 6 9 8 \n7 9 8 6 5 1 4 3 2 \n2 6 3 4 8 9 7 5 1 \n9 5 7 1 4 6 8 2 3 \n6 1 4 2 3 8 5 7 9 \n8 3 2 9 7 5 1 6 4 \n3 2 6 7 1 4 9 8 5 \n4 8 9 5 6 2 3 1 7 \n5 7 1 8 9 3 2 4 6 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932214,
+    "nanoOfSecond" : 141321000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n9 5 4 2 8 1 6 3 7 \n7 8 6 9 4 3 5 2 1 \n3 1 2 5 7 6 4 9 8 \n4 7 8 1 2 9 3 5 6 \n2 6 5 4 3 7 8 1 9 \n1 3 9 6 5 8 7 4 2 \n8 9 1 3 6 4 2 7 5 \n6 2 3 7 9 5 1 8 4 \n5 4 7 8 1 2 9 6 3 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932214,
+    "nanoOfSecond" : 232489100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n9 5 4 2 8 1 6 3 7 \n7 8 6 9 4 3 5 2 1 \n3 1 2 5 7 6 4 9 8 \n4 7 8 1 2 9 3 5 6 \n2 6 5 4 3 7 8 1 9 \n1 3 9 6 5 8 7 4 2 \n8 9 1 3 6 4 2 7 5 \n6 2 3 7 9 5 1 8 4 \n5 4 7 8 1 2 9 6 3 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932317,
+    "nanoOfSecond" : 114255000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 1 5 3 4 9 2 6 7 \n2 6 4 7 8 1 3 5 9 \n3 7 9 6 5 2 8 1 4 \n9 4 8 5 2 3 1 7 6 \n7 5 1 4 6 8 9 2 3 \n6 3 2 9 1 7 5 4 8 \n5 2 3 8 7 4 6 9 1 \n4 8 6 1 9 5 7 3 2 \n1 9 7 2 3 6 4 8 5 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932317,
+    "nanoOfSecond" : 204877500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 1 5 3 4 9 2 6 7 \n2 6 4 7 8 1 3 5 9 \n3 7 9 6 5 2 8 1 4 \n9 4 8 5 2 3 1 7 6 \n7 5 1 4 6 8 9 2 3 \n6 3 2 9 1 7 5 4 8 \n5 2 3 8 7 4 6 9 1 \n4 8 6 1 9 5 7 3 2 \n1 9 7 2 3 6 4 8 5 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932330,
+    "nanoOfSecond" : 727872800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n4 2 6 8 5 1 3 7 9 \n1 8 5 7 9 3 4 6 2 \n7 3 9 4 6 2 8 1 5 \n2 1 4 9 8 7 6 5 3 \n8 6 3 2 1 5 9 4 7 \n9 5 7 6 3 4 2 8 1 \n6 7 1 3 4 9 5 2 8 \n3 4 2 5 7 8 1 9 6 \n5 9 8 1 2 6 7 3 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932330,
+    "nanoOfSecond" : 817935800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n4 2 6 8 5 1 3 7 9 \n1 8 5 7 9 3 4 6 2 \n7 3 9 4 6 2 8 1 5 \n2 1 4 9 8 7 6 5 3 \n8 6 3 2 1 5 9 4 7 \n9 5 7 6 3 4 2 8 1 \n6 7 1 3 4 9 5 2 8 \n3 4 2 5 7 8 1 9 6 \n5 9 8 1 2 6 7 3 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932352,
+    "nanoOfSecond" : 296415800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n5 3 6 1 9 2 4 7 8 \n4 8 9 6 3 7 2 1 5 \n7 2 1 5 8 4 3 6 9 \n8 7 5 3 1 6 9 4 2 \n3 9 2 4 7 5 6 8 1 \n6 1 4 8 2 9 7 5 3 \n9 5 7 2 6 8 1 3 4 \n1 6 8 9 4 3 5 2 7 \n2 4 3 7 5 1 8 9 6 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932352,
+    "nanoOfSecond" : 477616500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n5 3 6 1 9 2 4 7 8 \n4 8 9 6 3 7 2 1 5 \n7 2 1 5 8 4 3 6 9 \n8 7 5 3 1 6 9 4 2 \n3 9 2 4 7 5 6 8 1 \n6 1 4 8 2 9 7 5 3 \n9 5 7 2 6 8 1 3 4 \n1 6 8 9 4 3 5 2 7 \n2 4 3 7 5 1 8 9 6 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932354,
+    "nanoOfSecond" : 621678900
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 1 5 6 3 7 4 9 2 \n9 2 6 1 4 8 3 7 5 \n3 4 7 9 2 5 8 1 6 \n2 6 4 7 9 3 5 8 1 \n1 8 9 2 5 4 7 6 3 \n5 7 3 8 1 6 9 2 4 \n4 9 1 5 8 2 6 3 7 \n7 3 8 4 6 1 2 5 9 \n6 5 2 3 7 9 1 4 8 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932354,
+    "nanoOfSecond" : 713944600
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 1 5 6 3 7 4 9 2 \n9 2 6 1 4 8 3 7 5 \n3 4 7 9 2 5 8 1 6 \n2 6 4 7 9 3 5 8 1 \n1 8 9 2 5 4 7 6 3 \n5 7 3 8 1 6 9 2 4 \n4 9 1 5 8 2 6 3 7 \n7 3 8 4 6 1 2 5 9 \n6 5 2 3 7 9 1 4 8 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932482,
+    "nanoOfSecond" : 250472700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 9 7 3 6 2 1 4 5 \n1 4 2 8 9 5 3 7 6 \n6 3 5 1 4 7 9 2 8 \n5 8 3 4 7 6 2 1 9 \n2 1 6 5 3 9 7 8 4 \n4 7 9 2 1 8 5 6 3 \n3 5 1 6 2 4 8 9 7 \n7 6 8 9 5 1 4 3 2 \n9 2 4 7 8 3 6 5 1 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932482,
+    "nanoOfSecond" : 343254600
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 9 7 3 6 2 1 4 5 \n1 4 2 8 9 5 3 7 6 \n6 3 5 1 4 7 9 2 8 \n5 8 3 4 7 6 2 1 9 \n2 1 6 5 3 9 7 8 4 \n4 7 9 2 1 8 5 6 3 \n3 5 1 6 2 4 8 9 7 \n7 6 8 9 5 1 4 3 2 \n9 2 4 7 8 3 6 5 1 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932564,
+    "nanoOfSecond" : 963465700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n7 8 9 2 4 3 6 5 1 \n4 2 3 6 5 1 8 7 9 \n1 6 5 8 7 9 3 2 4 \n8 7 2 9 3 6 4 1 5 \n9 1 4 5 8 7 2 3 6 \n5 3 6 4 1 2 7 9 8 \n3 4 8 1 2 5 9 6 7 \n2 9 1 7 6 4 5 8 3 \n6 5 7 3 9 8 1 4 2 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932565,
+    "nanoOfSecond" : 50149600
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n7 8 9 2 4 3 6 5 1 \n4 2 3 6 5 1 8 7 9 \n1 6 5 8 7 9 3 2 4 \n8 7 2 9 3 6 4 1 5 \n9 1 4 5 8 7 2 3 6 \n5 3 6 4 1 2 7 9 8 \n3 4 8 1 2 5 9 6 7 \n2 9 1 7 6 4 5 8 3 \n6 5 7 3 9 8 1 4 2 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 158238300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 4 5 6 7 8 9 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 246641800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 4 5 6 7 8 9 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 258189400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 259187300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoardTest",
+  "message" : "Board1:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 259187300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 260185300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoardTest",
+  "message" : "Board2:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 280185900
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoardTest",
+  "message" : "Board1 toString: org.example.model.SudokuBoard@5f78de22[board={{org.example.model.SudokuField@4d8539de[value=1],org.example.model.SudokuField@a619c2[value=2],org.example.model.SudokuField@648ee871[value=3],org.example.model.SudokuField@375b5b7f[value=0],org.example.model.SudokuField@1813f3e9[value=0],org.example.model.SudokuField@28cb9120[value=0],org.example.model.SudokuField@3b152928[value=0],org.example.model.SudokuField@56781d96[value=0],org.example.model.SudokuField@5173200b[value=0]},{org.example.model.SudokuField@378bd86d[value=4],org.example.model.SudokuField@2189e7a7[value=5],org.example.model.SudokuField@69b2f8e5[value=6],org.example.model.SudokuField@6331250e[value=0],org.example.model.SudokuField@a10c1b5[value=0],org.example.model.SudokuField@644abb8f[value=0],org.example.model.SudokuField@1a411233[value=0],org.example.model.SudokuField@70325d20[value=0],org.example.model.SudokuField@7c2327fa[value=0]},{org.example.model.SudokuField@5f462e3b[value=7],org.example.model.SudokuField@3d7fa3ae[value=8],org.example.model.SudokuField@58065f0c[value=9],org.example.model.SudokuField@3605c4d3[value=0],org.example.model.SudokuField@585c13de[value=0],org.example.model.SudokuField@187eb9a8[value=0],org.example.model.SudokuField@726a6b94[value=0],org.example.model.SudokuField@6ad11a56[value=0],org.example.model.SudokuField@522b2631[value=0]},{org.example.model.SudokuField@1ee29c84[value=0],org.example.model.SudokuField@7c8326a4[value=0],org.example.model.SudokuField@77128dab[value=0],org.example.model.SudokuField@63429932[value=0],org.example.model.SudokuField@69ce2f62[value=0],org.example.model.SudokuField@c9d82f9[value=0],org.example.model.SudokuField@6f012914[value=0],org.example.model.SudokuField@18fdb6cf[value=0],org.example.model.SudokuField@d02f8d[value=0]},{org.example.model.SudokuField@61533ae[value=0],org.example.model.SudokuField@732bb66d[value=0],org.example.model.SudokuField@720653c2[value=0],org.example.model.SudokuField@45f24169[value=0],org.example.model.SudokuField@6ad5923a[value=0],org.example.model.SudokuField@4463d9d3[value=0],org.example.model.SudokuField@43b0ade[value=0],org.example.model.SudokuField@5395ea39[value=0],org.example.model.SudokuField@1517f633[value=0]},{org.example.model.SudokuField@13d186db[value=0],org.example.model.SudokuField@6f6962ba[value=0],org.example.model.SudokuField@4565a70a[value=0],org.example.model.SudokuField@a0a9fa5[value=0],org.example.model.SudokuField@15723761[value=0],org.example.model.SudokuField@312afbc7[value=0],org.example.model.SudokuField@599f571f[value=0],org.example.model.SudokuField@7b60c3e[value=0],org.example.model.SudokuField@3fbfa96[value=0]},{org.example.model.SudokuField@466d49f0[value=0],org.example.model.SudokuField@710d7aff[value=0],org.example.model.SudokuField@2d7e1102[value=0],org.example.model.SudokuField@65327f5[value=0],org.example.model.SudokuField@2adddc06[value=0],org.example.model.SudokuField@301d8120[value=0],org.example.model.SudokuField@6d367020[value=0],org.example.model.SudokuField@72458efc[value=0],org.example.model.SudokuField@36bc415e[value=0]},{org.example.model.SudokuField@349d0836[value=0],org.example.model.SudokuField@6a714237[value=0],org.example.model.SudokuField@3e134896[value=0],org.example.model.SudokuField@72ba28ee[value=0],org.example.model.SudokuField@2e3a5237[value=0],org.example.model.SudokuField@4ebadd3d[value=0],org.example.model.SudokuField@6ac97b84[value=0],org.example.model.SudokuField@4917d36b[value=0],org.example.model.SudokuField@35c09b94[value=0]},{org.example.model.SudokuField@c3fa05a[value=0],org.example.model.SudokuField@7b44b63d[value=0],org.example.model.SudokuField@4a699efa[value=0],org.example.model.SudokuField@38499e48[value=0],org.example.model.SudokuField@4905c46b[value=0],org.example.model.SudokuField@17ae7628[value=0],org.example.model.SudokuField@1136b469[value=0],org.example.model.SudokuField@6579c3d9[value=0],org.example.model.SudokuField@2b87581[value=0]}},rows=[org.example.model.SudokuRow@66434cc8[row={org.example.model.SudokuField@4d8539de[value=1],org.example.model.SudokuField@a619c2[value=2],org.example.model.SudokuField@648ee871[value=3],org.example.model.SudokuField@375b5b7f[value=0],org.example.model.SudokuField@1813f3e9[value=0],org.example.model.SudokuField@28cb9120[value=0],org.example.model.SudokuField@3b152928[value=0],org.example.model.SudokuField@56781d96[value=0],org.example.model.SudokuField@5173200b[value=0]}], org.example.model.SudokuRow@42f22995[row={org.example.model.SudokuField@378bd86d[value=4],org.example.model.SudokuField@2189e7a7[value=5],org.example.model.SudokuField@69b2f8e5[value=6],org.example.model.SudokuField@6331250e[value=0],org.example.model.SudokuField@a10c1b5[value=0],org.example.model.SudokuField@644abb8f[value=0],org.example.model.SudokuField@1a411233[value=0],org.example.model.SudokuField@70325d20[value=0],org.example.model.SudokuField@7c2327fa[value=0]}], org.example.model.SudokuRow@693e4d19[row={org.example.model.SudokuField@5f462e3b[value=7],org.example.model.SudokuField@3d7fa3ae[value=8],org.example.model.SudokuField@58065f0c[value=9],org.example.model.SudokuField@3605c4d3[value=0],org.example.model.SudokuField@585c13de[value=0],org.example.model.SudokuField@187eb9a8[value=0],org.example.model.SudokuField@726a6b94[value=0],org.example.model.SudokuField@6ad11a56[value=0],org.example.model.SudokuField@522b2631[value=0]}], org.example.model.SudokuRow@286b39c2[row={org.example.model.SudokuField@1ee29c84[value=0],org.example.model.SudokuField@7c8326a4[value=0],org.example.model.SudokuField@77128dab[value=0],org.example.model.SudokuField@63429932[value=0],org.example.model.SudokuField@69ce2f62[value=0],org.example.model.SudokuField@c9d82f9[value=0],org.example.model.SudokuField@6f012914[value=0],org.example.model.SudokuField@18fdb6cf[value=0],org.example.model.SudokuField@d02f8d[value=0]}], org.example.model.SudokuRow@5432050b[row={org.example.model.SudokuField@61533ae[value=0],org.example.model.SudokuField@732bb66d[value=0],org.example.model.SudokuField@720653c2[value=0],org.example.model.SudokuField@45f24169[value=0],org.example.model.SudokuField@6ad5923a[value=0],org.example.model.SudokuField@4463d9d3[value=0],org.example.model.SudokuField@43b0ade[value=0],org.example.model.SudokuField@5395ea39[value=0],org.example.model.SudokuField@1517f633[value=0]}], org.example.model.SudokuRow@75f2099[row={org.example.model.SudokuField@13d186db[value=0],org.example.model.SudokuField@6f6962ba[value=0],org.example.model.SudokuField@4565a70a[value=0],org.example.model.SudokuField@a0a9fa5[value=0],org.example.model.SudokuField@15723761[value=0],org.example.model.SudokuField@312afbc7[value=0],org.example.model.SudokuField@599f571f[value=0],org.example.model.SudokuField@7b60c3e[value=0],org.example.model.SudokuField@3fbfa96[value=0]}], org.example.model.SudokuRow@1c12f3ee[row={org.example.model.SudokuField@466d49f0[value=0],org.example.model.SudokuField@710d7aff[value=0],org.example.model.SudokuField@2d7e1102[value=0],org.example.model.SudokuField@65327f5[value=0],org.example.model.SudokuField@2adddc06[value=0],org.example.model.SudokuField@301d8120[value=0],org.example.model.SudokuField@6d367020[value=0],org.example.model.SudokuField@72458efc[value=0],org.example.model.SudokuField@36bc415e[value=0]}], org.example.model.SudokuRow@6d467c87[row={org.example.model.SudokuField@349d0836[value=0],org.example.model.SudokuField@6a714237[value=0],org.example.model.SudokuField@3e134896[value=0],org.example.model.SudokuField@72ba28ee[value=0],org.example.model.SudokuField@2e3a5237[value=0],org.example.model.SudokuField@4ebadd3d[value=0],org.example.model.SudokuField@6ac97b84[value=0],org.example.model.SudokuField@4917d36b[value=0],org.example.model.SudokuField@35c09b94[value=0]}], org.example.model.SudokuRow@29182679[row={org.example.model.SudokuField@c3fa05a[value=0],org.example.model.SudokuField@7b44b63d[value=0],org.example.model.SudokuField@4a699efa[value=0],org.example.model.SudokuField@38499e48[value=0],org.example.model.SudokuField@4905c46b[value=0],org.example.model.SudokuField@17ae7628[value=0],org.example.model.SudokuField@1136b469[value=0],org.example.model.SudokuField@6579c3d9[value=0],org.example.model.SudokuField@2b87581[value=0]}]],columns=[org.example.model.SudokuColumn@57bd802b[column={org.example.model.SudokuField@4d8539de[value=1],org.example.model.SudokuField@378bd86d[value=4],org.example.model.SudokuField@5f462e3b[value=7],org.example.model.SudokuField@1ee29c84[value=0],org.example.model.SudokuField@61533ae[value=0],org.example.model.SudokuField@13d186db[value=0],org.example.model.SudokuField@466d49f0[value=0],org.example.model.SudokuField@349d0836[value=0],org.example.model.SudokuField@c3fa05a[value=0]}], org.example.model.SudokuColumn@5cbb84b1[column={org.example.model.SudokuField@a619c2[value=2],org.example.model.SudokuField@2189e7a7[value=5],org.example.model.SudokuField@3d7fa3ae[value=8],org.example.model.SudokuField@7c8326a4[value=0],org.example.model.SudokuField@732bb66d[value=0],org.example.model.SudokuField@6f6962ba[value=0],org.example.model.SudokuField@710d7aff[value=0],org.example.model.SudokuField@6a714237[value=0],org.example.model.SudokuField@7b44b63d[value=0]}], org.example.model.SudokuColumn@2c779e5[column={org.example.model.SudokuField@648ee871[value=3],org.example.model.SudokuField@69b2f8e5[value=6],org.example.model.SudokuField@58065f0c[value=9],org.example.model.SudokuField@77128dab[value=0],org.example.model.SudokuField@720653c2[value=0],org.example.model.SudokuField@4565a70a[value=0],org.example.model.SudokuField@2d7e1102[value=0],org.example.model.SudokuField@3e134896[value=0],org.example.model.SudokuField@4a699efa[value=0]}], org.example.model.SudokuColumn@6a84bc2a[column={org.example.model.SudokuField@375b5b7f[value=0],org.example.model.SudokuField@6331250e[value=0],org.example.model.SudokuField@3605c4d3[value=0],org.example.model.SudokuField@63429932[value=0],org.example.model.SudokuField@45f24169[value=0],org.example.model.SudokuField@a0a9fa5[value=0],org.example.model.SudokuField@65327f5[value=0],org.example.model.SudokuField@72ba28ee[value=0],org.example.model.SudokuField@38499e48[value=0]}], org.example.model.SudokuColumn@5183d589[column={org.example.model.SudokuField@1813f3e9[value=0],org.example.model.SudokuField@a10c1b5[value=0],org.example.model.SudokuField@585c13de[value=0],org.example.model.SudokuField@69ce2f62[value=0],org.example.model.SudokuField@6ad5923a[value=0],org.example.model.SudokuField@15723761[value=0],org.example.model.SudokuField@2adddc06[value=0],org.example.model.SudokuField@2e3a5237[value=0],org.example.model.SudokuField@4905c46b[value=0]}], org.example.model.SudokuColumn@511d5d04[column={org.example.model.SudokuField@28cb9120[value=0],org.example.model.SudokuField@644abb8f[value=0],org.example.model.SudokuField@187eb9a8[value=0],org.example.model.SudokuField@c9d82f9[value=0],org.example.model.SudokuField@4463d9d3[value=0],org.example.model.SudokuField@312afbc7[value=0],org.example.model.SudokuField@301d8120[value=0],org.example.model.SudokuField@4ebadd3d[value=0],org.example.model.SudokuField@17ae7628[value=0]}], org.example.model.SudokuColumn@682c1e93[column={org.example.model.SudokuField@3b152928[value=0],org.example.model.SudokuField@1a411233[value=0],org.example.model.SudokuField@726a6b94[value=0],org.example.model.SudokuField@6f012914[value=0],org.example.model.SudokuField@43b0ade[value=0],org.example.model.SudokuField@599f571f[value=0],org.example.model.SudokuField@6d367020[value=0],org.example.model.SudokuField@6ac97b84[value=0],org.example.model.SudokuField@1136b469[value=0]}], org.example.model.SudokuColumn@27068a50[column={org.example.model.SudokuField@56781d96[value=0],org.example.model.SudokuField@70325d20[value=0],org.example.model.SudokuField@6ad11a56[value=0],org.example.model.SudokuField@18fdb6cf[value=0],org.example.model.SudokuField@5395ea39[value=0],org.example.model.SudokuField@7b60c3e[value=0],org.example.model.SudokuField@72458efc[value=0],org.example.model.SudokuField@4917d36b[value=0],org.example.model.SudokuField@6579c3d9[value=0]}], org.example.model.SudokuColumn@68e62ca4[column={org.example.model.SudokuField@5173200b[value=0],org.example.model.SudokuField@7c2327fa[value=0],org.example.model.SudokuField@522b2631[value=0],org.example.model.SudokuField@d02f8d[value=0],org.example.model.SudokuField@1517f633[value=0],org.example.model.SudokuField@3fbfa96[value=0],org.example.model.SudokuField@36bc415e[value=0],org.example.model.SudokuField@35c09b94[value=0],org.example.model.SudokuField@2b87581[value=0]}]],boxes=[org.example.model.SudokuBox@5328a9c1[box={org.example.model.SudokuField@4d8539de[value=1],org.example.model.SudokuField@a619c2[value=2],org.example.model.SudokuField@648ee871[value=3],org.example.model.SudokuField@378bd86d[value=4],org.example.model.SudokuField@2189e7a7[value=5],org.example.model.SudokuField@69b2f8e5[value=6],org.example.model.SudokuField@5f462e3b[value=7],org.example.model.SudokuField@3d7fa3ae[value=8],org.example.model.SudokuField@58065f0c[value=9]}], org.example.model.SudokuBox@5b78fdb1[box={org.example.model.SudokuField@375b5b7f[value=0],org.example.model.SudokuField@1813f3e9[value=0],org.example.model.SudokuField@28cb9120[value=0],org.example.model.SudokuField@6331250e[value=0],org.example.model.SudokuField@a10c1b5[value=0],org.example.model.SudokuField@644abb8f[value=0],org.example.model.SudokuField@3605c4d3[value=0],org.example.model.SudokuField@585c13de[value=0],org.example.model.SudokuField@187eb9a8[value=0]}], org.example.model.SudokuBox@48bfb884[box={org.example.model.SudokuField@3b152928[value=0],org.example.model.SudokuField@56781d96[value=0],org.example.model.SudokuField@5173200b[value=0],org.example.model.SudokuField@1a411233[value=0],org.example.model.SudokuField@70325d20[value=0],org.example.model.SudokuField@7c2327fa[value=0],org.example.model.SudokuField@726a6b94[value=0],org.example.model.SudokuField@6ad11a56[value=0],org.example.model.SudokuField@522b2631[value=0]}], org.example.model.SudokuBox@11653e3b[box={org.example.model.SudokuField@1ee29c84[value=0],org.example.model.SudokuField@7c8326a4[value=0],org.example.model.SudokuField@77128dab[value=0],org.example.model.SudokuField@61533ae[value=0],org.example.model.SudokuField@732bb66d[value=0],org.example.model.SudokuField@720653c2[value=0],org.example.model.SudokuField@13d186db[value=0],org.example.model.SudokuField@6f6962ba[value=0],org.example.model.SudokuField@4565a70a[value=0]}], org.example.model.SudokuBox@715fb77[box={org.example.model.SudokuField@63429932[value=0],org.example.model.SudokuField@69ce2f62[value=0],org.example.model.SudokuField@c9d82f9[value=0],org.example.model.SudokuField@45f24169[value=0],org.example.model.SudokuField@6ad5923a[value=0],org.example.model.SudokuField@4463d9d3[value=0],org.example.model.SudokuField@a0a9fa5[value=0],org.example.model.SudokuField@15723761[value=0],org.example.model.SudokuField@312afbc7[value=0]}], org.example.model.SudokuBox@1b9c1b51[box={org.example.model.SudokuField@6f012914[value=0],org.example.model.SudokuField@18fdb6cf[value=0],org.example.model.SudokuField@d02f8d[value=0],org.example.model.SudokuField@43b0ade[value=0],org.example.model.SudokuField@5395ea39[value=0],org.example.model.SudokuField@1517f633[value=0],org.example.model.SudokuField@599f571f[value=0],org.example.model.SudokuField@7b60c3e[value=0],org.example.model.SudokuField@3fbfa96[value=0]}], org.example.model.SudokuBox@2e52fb3e[box={org.example.model.SudokuField@466d49f0[value=0],org.example.model.SudokuField@710d7aff[value=0],org.example.model.SudokuField@2d7e1102[value=0],org.example.model.SudokuField@349d0836[value=0],org.example.model.SudokuField@6a714237[value=0],org.example.model.SudokuField@3e134896[value=0],org.example.model.SudokuField@c3fa05a[value=0],org.example.model.SudokuField@7b44b63d[value=0],org.example.model.SudokuField@4a699efa[value=0]}], org.example.model.SudokuBox@16fe9c29[box={org.example.model.SudokuField@65327f5[value=0],org.example.model.SudokuField@2adddc06[value=0],org.example.model.SudokuField@301d8120[value=0],org.example.model.SudokuField@72ba28ee[value=0],org.example.model.SudokuField@2e3a5237[value=0],org.example.model.SudokuField@4ebadd3d[value=0],org.example.model.SudokuField@38499e48[value=0],org.example.model.SudokuField@4905c46b[value=0],org.example.model.SudokuField@17ae7628[value=0]}], org.example.model.SudokuBox@3e9803c2[box={org.example.model.SudokuField@6d367020[value=0],org.example.model.SudokuField@72458efc[value=0],org.example.model.SudokuField@36bc415e[value=0],org.example.model.SudokuField@6ac97b84[value=0],org.example.model.SudokuField@4917d36b[value=0],org.example.model.SudokuField@35c09b94[value=0],org.example.model.SudokuField@1136b469[value=0],org.example.model.SudokuField@6579c3d9[value=0],org.example.model.SudokuField@2b87581[value=0]}]]]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 284186500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoardTest",
+  "message" : "Board2 toString: org.example.model.SudokuBoard@5f78de22[board={{org.example.model.SudokuField@4d8539de[value=1],org.example.model.SudokuField@a619c2[value=2],org.example.model.SudokuField@648ee871[value=3],org.example.model.SudokuField@375b5b7f[value=0],org.example.model.SudokuField@1813f3e9[value=0],org.example.model.SudokuField@28cb9120[value=0],org.example.model.SudokuField@3b152928[value=0],org.example.model.SudokuField@56781d96[value=0],org.example.model.SudokuField@5173200b[value=0]},{org.example.model.SudokuField@378bd86d[value=4],org.example.model.SudokuField@2189e7a7[value=5],org.example.model.SudokuField@69b2f8e5[value=6],org.example.model.SudokuField@6331250e[value=0],org.example.model.SudokuField@a10c1b5[value=0],org.example.model.SudokuField@644abb8f[value=0],org.example.model.SudokuField@1a411233[value=0],org.example.model.SudokuField@70325d20[value=0],org.example.model.SudokuField@7c2327fa[value=0]},{org.example.model.SudokuField@5f462e3b[value=7],org.example.model.SudokuField@3d7fa3ae[value=8],org.example.model.SudokuField@58065f0c[value=9],org.example.model.SudokuField@3605c4d3[value=0],org.example.model.SudokuField@585c13de[value=0],org.example.model.SudokuField@187eb9a8[value=0],org.example.model.SudokuField@726a6b94[value=0],org.example.model.SudokuField@6ad11a56[value=0],org.example.model.SudokuField@522b2631[value=0]},{org.example.model.SudokuField@1ee29c84[value=0],org.example.model.SudokuField@7c8326a4[value=0],org.example.model.SudokuField@77128dab[value=0],org.example.model.SudokuField@63429932[value=0],org.example.model.SudokuField@69ce2f62[value=0],org.example.model.SudokuField@c9d82f9[value=0],org.example.model.SudokuField@6f012914[value=0],org.example.model.SudokuField@18fdb6cf[value=0],org.example.model.SudokuField@d02f8d[value=0]},{org.example.model.SudokuField@61533ae[value=0],org.example.model.SudokuField@732bb66d[value=0],org.example.model.SudokuField@720653c2[value=0],org.example.model.SudokuField@45f24169[value=0],org.example.model.SudokuField@6ad5923a[value=0],org.example.model.SudokuField@4463d9d3[value=0],org.example.model.SudokuField@43b0ade[value=0],org.example.model.SudokuField@5395ea39[value=0],org.example.model.SudokuField@1517f633[value=0]},{org.example.model.SudokuField@13d186db[value=0],org.example.model.SudokuField@6f6962ba[value=0],org.example.model.SudokuField@4565a70a[value=0],org.example.model.SudokuField@a0a9fa5[value=0],org.example.model.SudokuField@15723761[value=0],org.example.model.SudokuField@312afbc7[value=0],org.example.model.SudokuField@599f571f[value=0],org.example.model.SudokuField@7b60c3e[value=0],org.example.model.SudokuField@3fbfa96[value=0]},{org.example.model.SudokuField@466d49f0[value=0],org.example.model.SudokuField@710d7aff[value=0],org.example.model.SudokuField@2d7e1102[value=0],org.example.model.SudokuField@65327f5[value=0],org.example.model.SudokuField@2adddc06[value=0],org.example.model.SudokuField@301d8120[value=0],org.example.model.SudokuField@6d367020[value=0],org.example.model.SudokuField@72458efc[value=0],org.example.model.SudokuField@36bc415e[value=0]},{org.example.model.SudokuField@349d0836[value=0],org.example.model.SudokuField@6a714237[value=0],org.example.model.SudokuField@3e134896[value=0],org.example.model.SudokuField@72ba28ee[value=0],org.example.model.SudokuField@2e3a5237[value=0],org.example.model.SudokuField@4ebadd3d[value=0],org.example.model.SudokuField@6ac97b84[value=0],org.example.model.SudokuField@4917d36b[value=0],org.example.model.SudokuField@35c09b94[value=0]},{org.example.model.SudokuField@c3fa05a[value=0],org.example.model.SudokuField@7b44b63d[value=0],org.example.model.SudokuField@4a699efa[value=0],org.example.model.SudokuField@38499e48[value=0],org.example.model.SudokuField@4905c46b[value=0],org.example.model.SudokuField@17ae7628[value=0],org.example.model.SudokuField@1136b469[value=0],org.example.model.SudokuField@6579c3d9[value=0],org.example.model.SudokuField@2b87581[value=0]}},rows=[org.example.model.SudokuRow@66434cc8[row={org.example.model.SudokuField@4d8539de[value=1],org.example.model.SudokuField@a619c2[value=2],org.example.model.SudokuField@648ee871[value=3],org.example.model.SudokuField@375b5b7f[value=0],org.example.model.SudokuField@1813f3e9[value=0],org.example.model.SudokuField@28cb9120[value=0],org.example.model.SudokuField@3b152928[value=0],org.example.model.SudokuField@56781d96[value=0],org.example.model.SudokuField@5173200b[value=0]}], org.example.model.SudokuRow@42f22995[row={org.example.model.SudokuField@378bd86d[value=4],org.example.model.SudokuField@2189e7a7[value=5],org.example.model.SudokuField@69b2f8e5[value=6],org.example.model.SudokuField@6331250e[value=0],org.example.model.SudokuField@a10c1b5[value=0],org.example.model.SudokuField@644abb8f[value=0],org.example.model.SudokuField@1a411233[value=0],org.example.model.SudokuField@70325d20[value=0],org.example.model.SudokuField@7c2327fa[value=0]}], org.example.model.SudokuRow@693e4d19[row={org.example.model.SudokuField@5f462e3b[value=7],org.example.model.SudokuField@3d7fa3ae[value=8],org.example.model.SudokuField@58065f0c[value=9],org.example.model.SudokuField@3605c4d3[value=0],org.example.model.SudokuField@585c13de[value=0],org.example.model.SudokuField@187eb9a8[value=0],org.example.model.SudokuField@726a6b94[value=0],org.example.model.SudokuField@6ad11a56[value=0],org.example.model.SudokuField@522b2631[value=0]}], org.example.model.SudokuRow@286b39c2[row={org.example.model.SudokuField@1ee29c84[value=0],org.example.model.SudokuField@7c8326a4[value=0],org.example.model.SudokuField@77128dab[value=0],org.example.model.SudokuField@63429932[value=0],org.example.model.SudokuField@69ce2f62[value=0],org.example.model.SudokuField@c9d82f9[value=0],org.example.model.SudokuField@6f012914[value=0],org.example.model.SudokuField@18fdb6cf[value=0],org.example.model.SudokuField@d02f8d[value=0]}], org.example.model.SudokuRow@5432050b[row={org.example.model.SudokuField@61533ae[value=0],org.example.model.SudokuField@732bb66d[value=0],org.example.model.SudokuField@720653c2[value=0],org.example.model.SudokuField@45f24169[value=0],org.example.model.SudokuField@6ad5923a[value=0],org.example.model.SudokuField@4463d9d3[value=0],org.example.model.SudokuField@43b0ade[value=0],org.example.model.SudokuField@5395ea39[value=0],org.example.model.SudokuField@1517f633[value=0]}], org.example.model.SudokuRow@75f2099[row={org.example.model.SudokuField@13d186db[value=0],org.example.model.SudokuField@6f6962ba[value=0],org.example.model.SudokuField@4565a70a[value=0],org.example.model.SudokuField@a0a9fa5[value=0],org.example.model.SudokuField@15723761[value=0],org.example.model.SudokuField@312afbc7[value=0],org.example.model.SudokuField@599f571f[value=0],org.example.model.SudokuField@7b60c3e[value=0],org.example.model.SudokuField@3fbfa96[value=0]}], org.example.model.SudokuRow@1c12f3ee[row={org.example.model.SudokuField@466d49f0[value=0],org.example.model.SudokuField@710d7aff[value=0],org.example.model.SudokuField@2d7e1102[value=0],org.example.model.SudokuField@65327f5[value=0],org.example.model.SudokuField@2adddc06[value=0],org.example.model.SudokuField@301d8120[value=0],org.example.model.SudokuField@6d367020[value=0],org.example.model.SudokuField@72458efc[value=0],org.example.model.SudokuField@36bc415e[value=0]}], org.example.model.SudokuRow@6d467c87[row={org.example.model.SudokuField@349d0836[value=0],org.example.model.SudokuField@6a714237[value=0],org.example.model.SudokuField@3e134896[value=0],org.example.model.SudokuField@72ba28ee[value=0],org.example.model.SudokuField@2e3a5237[value=0],org.example.model.SudokuField@4ebadd3d[value=0],org.example.model.SudokuField@6ac97b84[value=0],org.example.model.SudokuField@4917d36b[value=0],org.example.model.SudokuField@35c09b94[value=0]}], org.example.model.SudokuRow@29182679[row={org.example.model.SudokuField@c3fa05a[value=0],org.example.model.SudokuField@7b44b63d[value=0],org.example.model.SudokuField@4a699efa[value=0],org.example.model.SudokuField@38499e48[value=0],org.example.model.SudokuField@4905c46b[value=0],org.example.model.SudokuField@17ae7628[value=0],org.example.model.SudokuField@1136b469[value=0],org.example.model.SudokuField@6579c3d9[value=0],org.example.model.SudokuField@2b87581[value=0]}]],columns=[org.example.model.SudokuColumn@57bd802b[column={org.example.model.SudokuField@4d8539de[value=1],org.example.model.SudokuField@378bd86d[value=4],org.example.model.SudokuField@5f462e3b[value=7],org.example.model.SudokuField@1ee29c84[value=0],org.example.model.SudokuField@61533ae[value=0],org.example.model.SudokuField@13d186db[value=0],org.example.model.SudokuField@466d49f0[value=0],org.example.model.SudokuField@349d0836[value=0],org.example.model.SudokuField@c3fa05a[value=0]}], org.example.model.SudokuColumn@5cbb84b1[column={org.example.model.SudokuField@a619c2[value=2],org.example.model.SudokuField@2189e7a7[value=5],org.example.model.SudokuField@3d7fa3ae[value=8],org.example.model.SudokuField@7c8326a4[value=0],org.example.model.SudokuField@732bb66d[value=0],org.example.model.SudokuField@6f6962ba[value=0],org.example.model.SudokuField@710d7aff[value=0],org.example.model.SudokuField@6a714237[value=0],org.example.model.SudokuField@7b44b63d[value=0]}], org.example.model.SudokuColumn@2c779e5[column={org.example.model.SudokuField@648ee871[value=3],org.example.model.SudokuField@69b2f8e5[value=6],org.example.model.SudokuField@58065f0c[value=9],org.example.model.SudokuField@77128dab[value=0],org.example.model.SudokuField@720653c2[value=0],org.example.model.SudokuField@4565a70a[value=0],org.example.model.SudokuField@2d7e1102[value=0],org.example.model.SudokuField@3e134896[value=0],org.example.model.SudokuField@4a699efa[value=0]}], org.example.model.SudokuColumn@6a84bc2a[column={org.example.model.SudokuField@375b5b7f[value=0],org.example.model.SudokuField@6331250e[value=0],org.example.model.SudokuField@3605c4d3[value=0],org.example.model.SudokuField@63429932[value=0],org.example.model.SudokuField@45f24169[value=0],org.example.model.SudokuField@a0a9fa5[value=0],org.example.model.SudokuField@65327f5[value=0],org.example.model.SudokuField@72ba28ee[value=0],org.example.model.SudokuField@38499e48[value=0]}], org.example.model.SudokuColumn@5183d589[column={org.example.model.SudokuField@1813f3e9[value=0],org.example.model.SudokuField@a10c1b5[value=0],org.example.model.SudokuField@585c13de[value=0],org.example.model.SudokuField@69ce2f62[value=0],org.example.model.SudokuField@6ad5923a[value=0],org.example.model.SudokuField@15723761[value=0],org.example.model.SudokuField@2adddc06[value=0],org.example.model.SudokuField@2e3a5237[value=0],org.example.model.SudokuField@4905c46b[value=0]}], org.example.model.SudokuColumn@511d5d04[column={org.example.model.SudokuField@28cb9120[value=0],org.example.model.SudokuField@644abb8f[value=0],org.example.model.SudokuField@187eb9a8[value=0],org.example.model.SudokuField@c9d82f9[value=0],org.example.model.SudokuField@4463d9d3[value=0],org.example.model.SudokuField@312afbc7[value=0],org.example.model.SudokuField@301d8120[value=0],org.example.model.SudokuField@4ebadd3d[value=0],org.example.model.SudokuField@17ae7628[value=0]}], org.example.model.SudokuColumn@682c1e93[column={org.example.model.SudokuField@3b152928[value=0],org.example.model.SudokuField@1a411233[value=0],org.example.model.SudokuField@726a6b94[value=0],org.example.model.SudokuField@6f012914[value=0],org.example.model.SudokuField@43b0ade[value=0],org.example.model.SudokuField@599f571f[value=0],org.example.model.SudokuField@6d367020[value=0],org.example.model.SudokuField@6ac97b84[value=0],org.example.model.SudokuField@1136b469[value=0]}], org.example.model.SudokuColumn@27068a50[column={org.example.model.SudokuField@56781d96[value=0],org.example.model.SudokuField@70325d20[value=0],org.example.model.SudokuField@6ad11a56[value=0],org.example.model.SudokuField@18fdb6cf[value=0],org.example.model.SudokuField@5395ea39[value=0],org.example.model.SudokuField@7b60c3e[value=0],org.example.model.SudokuField@72458efc[value=0],org.example.model.SudokuField@4917d36b[value=0],org.example.model.SudokuField@6579c3d9[value=0]}], org.example.model.SudokuColumn@68e62ca4[column={org.example.model.SudokuField@5173200b[value=0],org.example.model.SudokuField@7c2327fa[value=0],org.example.model.SudokuField@522b2631[value=0],org.example.model.SudokuField@d02f8d[value=0],org.example.model.SudokuField@1517f633[value=0],org.example.model.SudokuField@3fbfa96[value=0],org.example.model.SudokuField@36bc415e[value=0],org.example.model.SudokuField@35c09b94[value=0],org.example.model.SudokuField@2b87581[value=0]}]],boxes=[org.example.model.SudokuBox@5328a9c1[box={org.example.model.SudokuField@4d8539de[value=1],org.example.model.SudokuField@a619c2[value=2],org.example.model.SudokuField@648ee871[value=3],org.example.model.SudokuField@378bd86d[value=4],org.example.model.SudokuField@2189e7a7[value=5],org.example.model.SudokuField@69b2f8e5[value=6],org.example.model.SudokuField@5f462e3b[value=7],org.example.model.SudokuField@3d7fa3ae[value=8],org.example.model.SudokuField@58065f0c[value=9]}], org.example.model.SudokuBox@5b78fdb1[box={org.example.model.SudokuField@375b5b7f[value=0],org.example.model.SudokuField@1813f3e9[value=0],org.example.model.SudokuField@28cb9120[value=0],org.example.model.SudokuField@6331250e[value=0],org.example.model.SudokuField@a10c1b5[value=0],org.example.model.SudokuField@644abb8f[value=0],org.example.model.SudokuField@3605c4d3[value=0],org.example.model.SudokuField@585c13de[value=0],org.example.model.SudokuField@187eb9a8[value=0]}], org.example.model.SudokuBox@48bfb884[box={org.example.model.SudokuField@3b152928[value=0],org.example.model.SudokuField@56781d96[value=0],org.example.model.SudokuField@5173200b[value=0],org.example.model.SudokuField@1a411233[value=0],org.example.model.SudokuField@70325d20[value=0],org.example.model.SudokuField@7c2327fa[value=0],org.example.model.SudokuField@726a6b94[value=0],org.example.model.SudokuField@6ad11a56[value=0],org.example.model.SudokuField@522b2631[value=0]}], org.example.model.SudokuBox@11653e3b[box={org.example.model.SudokuField@1ee29c84[value=0],org.example.model.SudokuField@7c8326a4[value=0],org.example.model.SudokuField@77128dab[value=0],org.example.model.SudokuField@61533ae[value=0],org.example.model.SudokuField@732bb66d[value=0],org.example.model.SudokuField@720653c2[value=0],org.example.model.SudokuField@13d186db[value=0],org.example.model.SudokuField@6f6962ba[value=0],org.example.model.SudokuField@4565a70a[value=0]}], org.example.model.SudokuBox@715fb77[box={org.example.model.SudokuField@63429932[value=0],org.example.model.SudokuField@69ce2f62[value=0],org.example.model.SudokuField@c9d82f9[value=0],org.example.model.SudokuField@45f24169[value=0],org.example.model.SudokuField@6ad5923a[value=0],org.example.model.SudokuField@4463d9d3[value=0],org.example.model.SudokuField@a0a9fa5[value=0],org.example.model.SudokuField@15723761[value=0],org.example.model.SudokuField@312afbc7[value=0]}], org.example.model.SudokuBox@1b9c1b51[box={org.example.model.SudokuField@6f012914[value=0],org.example.model.SudokuField@18fdb6cf[value=0],org.example.model.SudokuField@d02f8d[value=0],org.example.model.SudokuField@43b0ade[value=0],org.example.model.SudokuField@5395ea39[value=0],org.example.model.SudokuField@1517f633[value=0],org.example.model.SudokuField@599f571f[value=0],org.example.model.SudokuField@7b60c3e[value=0],org.example.model.SudokuField@3fbfa96[value=0]}], org.example.model.SudokuBox@2e52fb3e[box={org.example.model.SudokuField@466d49f0[value=0],org.example.model.SudokuField@710d7aff[value=0],org.example.model.SudokuField@2d7e1102[value=0],org.example.model.SudokuField@349d0836[value=0],org.example.model.SudokuField@6a714237[value=0],org.example.model.SudokuField@3e134896[value=0],org.example.model.SudokuField@c3fa05a[value=0],org.example.model.SudokuField@7b44b63d[value=0],org.example.model.SudokuField@4a699efa[value=0]}], org.example.model.SudokuBox@16fe9c29[box={org.example.model.SudokuField@65327f5[value=0],org.example.model.SudokuField@2adddc06[value=0],org.example.model.SudokuField@301d8120[value=0],org.example.model.SudokuField@72ba28ee[value=0],org.example.model.SudokuField@2e3a5237[value=0],org.example.model.SudokuField@4ebadd3d[value=0],org.example.model.SudokuField@38499e48[value=0],org.example.model.SudokuField@4905c46b[value=0],org.example.model.SudokuField@17ae7628[value=0]}], org.example.model.SudokuBox@3e9803c2[box={org.example.model.SudokuField@6d367020[value=0],org.example.model.SudokuField@72458efc[value=0],org.example.model.SudokuField@36bc415e[value=0],org.example.model.SudokuField@6ac97b84[value=0],org.example.model.SudokuField@4917d36b[value=0],org.example.model.SudokuField@35c09b94[value=0],org.example.model.SudokuField@1136b469[value=0],org.example.model.SudokuField@6579c3d9[value=0],org.example.model.SudokuField@2b87581[value=0]}]]]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 307185700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 2 6 9 4 7 5 3 1 \n3 9 7 8 1 5 2 4 6 \n4 5 1 3 2 6 7 8 9 \n7 3 9 2 6 8 1 5 4 \n6 8 2 4 5 1 9 7 3 \n1 4 5 7 9 3 6 2 8 \n5 7 4 1 3 9 8 6 2 \n9 6 3 5 8 2 4 1 7 \n2 1 8 6 7 4 3 9 5 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 311189000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 312188900
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 318707200
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 0 0 0 0 0 0 0 0 \n2 0 0 0 0 0 0 0 0 \n3 0 0 0 0 0 0 0 0 \n4 0 0 0 0 0 0 0 0 \n5 0 0 0 0 0 0 0 0 \n6 0 0 0 0 0 0 0 0 \n7 0 0 0 0 0 0 0 0 \n8 0 0 0 0 0 0 0 0 \n9 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932790,
+    "nanoOfSecond" : 319709400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 0 0 0 0 0 0 0 0 \n2 0 0 0 0 0 0 0 0 \n3 0 0 0 0 0 0 0 0 \n4 0 0 0 0 0 0 0 0 \n5 0 0 0 0 0 0 0 0 \n6 0 0 0 0 0 0 0 0 \n7 0 0 0 0 0 0 0 0 \n8 0 0 0 0 0 0 0 0 \n9 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932890,
+    "nanoOfSecond" : 265686500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoxTest",
+  "message" : "Box1 toString: org.example.model.SudokuBox@4943defe[box={org.example.model.SudokuField@5eefa415[value=1],org.example.model.SudokuField@344b8190[value=2],org.example.model.SudokuField@6a078481[value=3],org.example.model.SudokuField@79c5636f[value=4],org.example.model.SudokuField@1929425f[value=5],org.example.model.SudokuField@718607eb[value=6],org.example.model.SudokuField@27f3b6d6[value=7],org.example.model.SudokuField@757f675c[value=8],org.example.model.SudokuField@2617f816[value=9]}]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735932890,
+    "nanoOfSecond" : 355861400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoxTest",
+  "message" : "Box2 toString: org.example.model.SudokuBox@6d64b553[box={org.example.model.SudokuField@53667cbe[value=1],org.example.model.SudokuField@1d3e6d34[value=2],org.example.model.SudokuField@6eafb10e[value=3],org.example.model.SudokuField@26a94fa5[value=4],org.example.model.SudokuField@464a4442[value=5],org.example.model.SudokuField@2873d672[value=6],org.example.model.SudokuField@3bc735b3[value=7],org.example.model.SudokuField@577f9109[value=8],org.example.model.SudokuField@4303b7f0[value=9]}]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735933048,
+    "nanoOfSecond" : 580745000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Test1 toString: org.example.model.SudokuField@3b809711[value=1]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735933048,
+    "nanoOfSecond" : 674696800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Test2 toString: org.example.model.SudokuField@1f12e153[value=1]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735933080,
+    "nanoOfSecond" : 477172000
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Test1 toString: org.example.model.SudokuField@3b809711[value=1]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735933080,
+    "nanoOfSecond" : 575771700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Test2 toString: org.example.model.SudokuField@1f12e153[value=1]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735933080,
+    "nanoOfSecond" : 599755800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Listener: java.beans.PropertyChangeEvent[propertyName=fieldValue; oldValue=0; newValue=1; propagationId=null; source=org.example.model.SudokuField@2a037324[value=1]]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1735933080,
+    "nanoOfSecond" : 600754500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Listener: java.beans.PropertyChangeEvent[propertyName=fieldValue; oldValue=1; newValue=2; propagationId=null; source=org.example.model.SudokuField@2a037324[value=2]]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}

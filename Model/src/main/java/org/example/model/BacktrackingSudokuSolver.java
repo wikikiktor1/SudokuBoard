@@ -1,11 +1,16 @@
 package org.example.model;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
 public class BacktrackingSudokuSolver implements SudokuSolver, Serializable {
+    private static final Logger logger = LoggerFactory.getLogger(BacktrackingSudokuSolver.class);
+
     @Override
     public boolean solve(SudokuBoard board) {
         for (int i = 0; i < 9; i++) {
@@ -78,7 +83,6 @@ public class BacktrackingSudokuSolver implements SudokuSolver, Serializable {
     }
 
     public static String printBoard(SudokuBoard board) {
-        String table = "";
         StringBuilder builder = new StringBuilder();
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
@@ -87,7 +91,8 @@ public class BacktrackingSudokuSolver implements SudokuSolver, Serializable {
             builder.append("\n");
         }
 
-        table = builder.toString();
+        String table = builder.toString();
+        logger.info("Board looks like that right now:\n{}", table);
         return table;
     }
 
@@ -102,8 +107,8 @@ public class BacktrackingSudokuSolver implements SudokuSolver, Serializable {
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
                 if (!isNumberInRow(wholeBoard, i, wholeNumbers, j)
-                    || !isNumberInColumn(wholeBoard, i, wholeNumbers, j)
-                    || !isNumberInBox(wholeBoard,i - i % 3, j - j % 3, wholeNumbers, j)) {
+                        || !isNumberInColumn(wholeBoard, i, wholeNumbers, j)
+                        || !isNumberInBox(wholeBoard, i - i % 3, j - j % 3, wholeNumbers, j)) {
                     return false;
                 }
             }

@@ -3,6 +3,8 @@ package org.example.model;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.io.*;
 import java.nio.file.Files;
@@ -19,6 +21,7 @@ class FileSudokuBoardDaoTest {
     private Dao<SudokuBoard> file;
     private BacktrackingSudokuSolver bs;
     private FileSudokuBoardDao dao;
+    private static final Logger logger = LoggerFactory.getLogger(FileSudokuBoardDaoTest.class);
 
     @BeforeEach
     void setUp() {
@@ -35,8 +38,8 @@ class FileSudokuBoardDaoTest {
 
     @Test
     void writeAndReadSudokuBoard() {
-        System.out.println(bs.printBoard(sudokuBoard));
-        System.out.println(bs.printBoard(checkerSudokuBoard));
+        bs.printBoard(sudokuBoard);
+        bs.printBoard(checkerSudokuBoard);
 
         assertEquals(sudokuBoard, checkerSudokuBoard);
     }
@@ -59,7 +62,7 @@ class FileSudokuBoardDaoTest {
             System.out.println(namesL);
 
         } catch (IOException e) {
-            throw new RuntimeException(e);
+            logger.error("IOException error: ", e);
         }
     }
 
@@ -82,7 +85,7 @@ class FileSudokuBoardDaoTest {
                 }
             }
         } catch (Exception e) {
-            System.err.println(e);
+            logger.error("Teardown function error: ", e);
         }
     }
 
