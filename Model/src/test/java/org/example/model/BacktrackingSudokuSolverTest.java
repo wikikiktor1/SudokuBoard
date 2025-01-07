@@ -17,7 +17,6 @@ class BacktrackingSudokuSolverTest {
         sudokuBoard.solveGame();
         sudokuBoard2.solveGame();
 
-        //System.out.println(BacktrackingSudokuSolver.printBoard(sudokuBoard));
         BacktrackingSudokuSolver.printBoard(sudokuBoard);
         BacktrackingSudokuSolver.printBoard(sudokuBoard2);
 

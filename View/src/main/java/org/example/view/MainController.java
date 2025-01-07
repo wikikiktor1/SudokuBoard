@@ -26,6 +26,7 @@ public class MainController {
     private Label authorsLabel;
 
     private ResourceBundle bundle;
+    private ResourceBundle bundleEx;
     private Locale locale;
 
     private Difficulty selectedDifficulty;
@@ -36,7 +37,8 @@ public class MainController {
         startGameButton.setDisable(true);
 
         locale = new Locale("en");
-        bundle = ResourceBundle.getBundle("org.example.Language", locale);
+        loadBundles(locale);
+
         updateTexts();
 
         selectedDifficulty = null; // Default: no difficulty selected
@@ -100,12 +102,18 @@ public class MainController {
         } else {
             locale = new Locale("en");
         }
-        bundle = ResourceBundle.getBundle("org.example.Language", locale);
+        loadBundles(locale);
+
         updateTexts();
         showAuthors();
     }
 
     public Locale getLocale() {
         return locale;
+    }
+
+    private void loadBundles(Locale locale) {
+        bundle = ResourceBundle.getBundle("org.example.Language", locale);
+        bundleEx = ResourceBundle.getBundle("org.example.exceptionInfo", locale);
     }
 }

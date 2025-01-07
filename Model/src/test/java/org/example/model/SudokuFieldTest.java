@@ -100,4 +100,10 @@ class SudokuFieldTest {
         logger.info("Test1 toString: {}", test1[0].toString());
         logger.info("Test2 toString: {}", test2[0].toString());
     }
+
+    @Test
+    public void comparetester() {
+        SudokuField field = new SudokuField();
+        assertThrows(NullPointerException.class, () -> field.compareTo(null), "NULL POINTER EXCEPTION!!!!");
+    }
 }

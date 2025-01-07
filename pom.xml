@@ -12,7 +12,6 @@
     <modules>
         <module>Model</module>
         <module>View</module>
-        <module>Exceptions</module>
     </modules>
 
     <developers>

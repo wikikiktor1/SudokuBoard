@@ -1,4 +1,4 @@
-package pl.comp;
+package org.example.model;
 
 import java.util.ResourceBundle;
 

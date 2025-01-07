@@ -8,6 +8,7 @@ import org.slf4j.LoggerFactory;
 
 import java.io.*;
 import java.nio.file.Files;
+import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.List;
 
@@ -32,8 +33,17 @@ class FileSudokuBoardDaoTest {
         bs = new BacktrackingSudokuSolver();
 
         file = factory.getFileDao("test1");
-        file.write("test1", sudokuBoard);
-        checkerSudokuBoard = file.read("test1");
+        try {
+            file.write("test1", sudokuBoard);
+        } catch (WrongInputException e) {
+            throw new RuntimeException(e);
+        }
+        try {
+            checkerSudokuBoard = file.read("test1");
+        } catch (WrongInputException e) {
+            throw new RuntimeException(e);
+        }
+
     }
 
     @Test
@@ -45,24 +55,53 @@ class FileSudokuBoardDaoTest {
     }
 
     @Test
-    void names() {
+    void namesv1() {
+        File folder = new File("boards");
+        dao = new FileSudokuBoardDao("boards");
+        assertTrue(dao.names().isEmpty());
+    }
+
+    @Test
+    void namesv2() throws IOException {
+        File folder = new File("boards");
+
+        dao = new FileSudokuBoardDao("boards");
+
+        File testFile = new File(folder, "board1.sudoku");
+        File testFilev2 = new File(folder, "board2.sudoku");
+
+        if (!testFile.exists()) {
+            testFile.createNewFile();
+        }
+        if (!testFilev2.exists()) {
+            testFilev2.createNewFile();
+        }
+
+        List<String> names = dao.names();
+
+        logger.info("Zawartość listy: " + names);
+
+        assertTrue(names.contains("board1.sudoku"));
+        assertTrue(names.contains("board2.sudoku"));
+        assertEquals(names.size(), 2);
+    }
+
+    @Test
+    void resttestv1() {
+        Path notExisting = Paths.get("abcd");
         try {
-            Files.createFile(Paths.get("boards", "file1.txt"));
-            Files.createFile(Paths.get("boards", "file2.txt"));
-            Files.createFile(Paths.get("boards", "file3.txt"));
-            dao = new FileSudokuBoardDao("testy");
+            Files.createFile(notExisting);
+            dao = new FileSudokuBoardDao("boards");
+            SudokuBoard test = dao.read(notExisting.toString());
+            assertNull(test);
+            Files.deleteIfExists(notExisting);
+        } catch (IOException | WrongInputException e) {
+            try {
+                Files.deleteIfExists(notExisting);
+            } catch (IOException ex) {
+                logger.info(ex.getMessage());
+            }
 
-            List<String> namesL = dao.names();
-            assertEquals(4, namesL.size());
-            assertTrue(namesL.contains("file1"));
-            assertTrue(namesL.contains("file2"));
-            assertTrue(namesL.contains("file3"));
-            assertTrue(namesL.contains("test1"));
-
-            System.out.println(namesL);
-
-        } catch (IOException e) {
-            logger.error("IOException error: ", e);
         }
     }
 

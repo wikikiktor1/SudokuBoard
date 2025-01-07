@@ -1,4 +1,4 @@
-package pl.comp;
+package org.example.model;
 
 public class DataAccessExceptions extends Exceptions {
     public DataAccessExceptions(String message) {
