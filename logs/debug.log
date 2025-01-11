@@ -27,3 +27,42 @@
 2025-01-07 01:42:00,975 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Zapisano plansze do pliku: C:\Users\pawel\Downloads\dadasfsd.sudoku
 2025-01-07 01:42:06,357 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Wczytano plansze z pliku: C:\Users\pawel\Downloads\dadasfsd.sudoku
 2025-01-07 01:42:11,950 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Wczytano plansze z pliku: C:\Users\pawel\Downloads\dadasfsd.sudoku
+2025-01-07 13:08:55,536 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Zapisano plansze do pliku: C:\Users\pawel\Downloads\abc.sudoku
+2025-01-07 13:09:51,856 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-07 13:10:02,465 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Wczytano plansze z pliku: C:\Users\pawel\Downloads\abc.sudoku
+2025-01-11 23:31:03,304 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:31:11,973 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:31:12,581 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:31:12,752 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:31:12,931 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:31:13,124 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:31:13,289 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:31:41,474 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Zapisano plansze do pliku: C:\Users\pawel\Downloads\adasadadasdfasfsdefsed.sudoku
+2025-01-11 23:32:43,749 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:32:44,697 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:32:44,905 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:32:45,124 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:32:45,285 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:34:06,930 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:34:08,006 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:34:08,193 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:34:08,359 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:34:18,081 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Zapisano plansze do pliku: C:\Users\pawel\Downloads\dasdasdas.sudoku
+2025-01-11 23:35:59,262 [JavaFX Application Thread] WARN org.example.view.SudokuBoardController - Blad na planszy, jeszcze nie rozwiazano sudoku.
+2025-01-11 23:36:08,130 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:20,353 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Zapisano plansze do pliku: C:\Users\pawel\Downloads\rozwiazane.sudoku
+2025-01-11 23:36:25,741 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:25,900 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:26,079 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:26,249 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:26,419 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:26,583 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:26,715 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:26,902 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:27,064 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:27,238 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:27,386 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:27,573 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:27,736 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:27,876 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!
+2025-01-11 23:36:28,017 [JavaFX Application Thread] INFO org.example.view.SudokuBoardController - Gratulacje! Rozwiazales sudoku!!!

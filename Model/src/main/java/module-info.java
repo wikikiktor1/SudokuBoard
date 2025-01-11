@@ -3,6 +3,7 @@ module org.example.model {
     requires java.desktop;
     requires javafx.controls;
     requires org.slf4j;
+    requires java.sql;
 
     exports org.example.model;
 }
