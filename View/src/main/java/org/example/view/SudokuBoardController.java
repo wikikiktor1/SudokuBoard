@@ -6,6 +6,7 @@ import javafx.geometry.Pos;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
+import javafx.scene.control.ComboBox;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.GridPane;
@@ -17,6 +18,7 @@ import org.example.model.*;
 
 import java.io.*;
 import java.sql.SQLException;
+import java.util.List;
 import java.util.Locale;
 import java.util.ResourceBundle;
 
@@ -32,6 +34,11 @@ public class SudokuBoardController {
     private Button loadButton;
     @FXML
     private Button checkButton;
+    @FXML
+    private ComboBox<String> boardComboBox;
+    @FXML
+    private TextField boardNameField;
+
 
     private TextField[][] fields = new TextField[9][9];
     private SudokuBoard sudokuBoard;
@@ -62,7 +69,6 @@ public class SudokuBoardController {
     @FXML
     public void initialize() {
         sudokuPane.getChildren().clear();
-
         GridPane sudokuGrid = new GridPane();
         sudokuGrid.setHgap(5);
         sudokuGrid.setVgap(5);
@@ -87,6 +93,8 @@ public class SudokuBoardController {
         AnchorPane.setRightAnchor(sudokuGrid, 10.0);
         AnchorPane.setBottomAnchor(sudokuGrid, 10.0);
         sudokuPane.getChildren().add(sudokuGrid);
+
+        loadBoardNames();
     }
 
     public void initializeBoard(SudokuBoard board, ResourceBundle bundle) {
@@ -113,6 +121,20 @@ public class SudokuBoardController {
         }
     }
 
+    @FXML
+    public void loadBoardNames() {
+        try {
+            try (Dao<SudokuBoard> dao = new JdbcSudokuBoardDao("sudokuDatabase")) {
+                List<String> boardNames = dao.names();  // Pobierz nazwy plansz
+                boardComboBox.getItems().addAll(boardNames);  // Dodaj do ComboBox
+            }
+        } catch (SQLException e) {
+            logger.error("Błąd podczas pobierania nazw plansz", e);
+        } catch (Exception e) {
+            String message = e.getMessage();
+            logger.error(message, e);
+        }
+    }
 
     public void handleSavetoFile() throws Exception {
         FileChooser fileChooser = new FileChooser();
@@ -140,12 +162,57 @@ public class SudokuBoardController {
 
     @FXML
     public void handleSaveToDatabase() {
+        String boardName = boardNameField.getText();
+        String boardNameCopy = boardNameField.getText() + "copy";
 
+        if (boardName != null && !boardName.trim().isEmpty()) {
+            try {
+                try (Dao<SudokuBoard> dao = new JdbcSudokuBoardDao("sudokuDatabase")) {
+                    dao.write(boardName, sudokuBoard);
+                    dao.write(boardNameCopy, sudokuBoardCopy);
+
+                    loadBoardNames();
+
+                    String message = exceptions.getString("save");
+                    logger.info(message);
+                }
+            } catch (SQLException e) {
+                String message = e.getMessage();
+                logger.error(message, e);
+            } catch (Exception e) {
+                String message = e.getMessage();
+                logger.error(message, e);
+            }
+        } else {
+            logger.warn("Nie podano nazwy planszy");
+        }
     }
+
 
     @FXML
     public void handleLoadFromDatabase() {
-
+        String selectedBoardName = boardComboBox.getSelectionModel().getSelectedItem();
+        if (selectedBoardName != null) {
+            try {
+                try (Dao<SudokuBoard> dao = new JdbcSudokuBoardDao("sudokuDatabase")) {
+                    SudokuBoard loadedBoard = dao.read(selectedBoardName);
+                    SudokuBoard loadedBoardCopy = dao.read(selectedBoardName + "copy");
+                    if (loadedBoard != null) {
+                        updateBoard(loadedBoardCopy, loadedBoard);
+                        String message = exceptions.getString("load");
+                        logger.info(message);
+                    } else {
+                        String message = exceptions.getString("wfError");
+                        logger.warn(message);
+                    }
+                }
+            } catch (Exception e) {
+                String message = e.getMessage();
+                logger.error(message, e);
+            }
+        } else {
+            logger.warn("Nie wybrano planszy");
+        }
     }
 
     public void handleLoadFromFile() throws Exception {

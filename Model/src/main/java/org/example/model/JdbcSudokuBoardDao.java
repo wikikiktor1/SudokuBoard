@@ -14,23 +14,21 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
         this.fileName = fileName;
     }
 
-    private Connection makeConnection(String URL) throws DataBaseExceptions {
-        Connection connection;
+    private Connection makeConnection(String url) throws DataBaseExceptions {
         try {
-            connection = DriverManager.getConnection(URL);
+            return DriverManager.getConnection(url, DB_USER, DB_PASSWORD);
         } catch (SQLException e) {
             throw new DataBaseExceptions(e);
         }
-        return connection;
     }
 
     @Override
     public SudokuBoard read(String name) throws WrongInputException {
         SudokuBoard sudokuBoard;
-        String URL = DB_URL + "/" + fileName;
+        String url = DB_URL;
         Connection connection = null;
         try {
-            connection = makeConnection(URL);
+            connection = makeConnection(url);
         } catch (DataBaseExceptions e) {
             throw new RuntimeException(e);
         }
@@ -69,10 +67,10 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
 
     @Override
     public void write(String name, SudokuBoard board) throws WrongInputException {
-        String URL = DB_URL + "/" + fileName;
+        String url = DB_URL;
         Connection connection = null;
         try {
-            connection = makeConnection(URL);
+            connection = makeConnection(url);
         } catch (DataBaseExceptions e) {
             throw new RuntimeException(e);
         }
@@ -127,9 +125,39 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
     }
 
     @Override
-    public List<String> names() {
-        return List.of();
+    public List<String> names() throws WrongInputException {
+        String url = DB_URL;
+        Connection connection = null;
+        List<String> boardNames = new ArrayList<>();
+
+        try {
+            try {
+                connection = makeConnection(url);
+            } catch (DataBaseExceptions e) {
+                throw new RuntimeException(e);
+            }
+            String query = "SELECT name FROM sudokuBoards";
+            try (PreparedStatement stmt = connection.prepareStatement(query);
+                 ResultSet resultSet = stmt.executeQuery()) {
+
+                while (resultSet.next()) {
+                    boardNames.add(resultSet.getString("name"));
+                }
+            }
+        } catch (SQLException e) {
+            throw new WrongInputException("Błąd podczas pobierania nazw plansz: ", e);
+        } finally {
+            try {
+                if (connection != null) {
+                    connection.close();
+                }
+            } catch (SQLException e) {
+                e.printStackTrace();
+            }
+        }
+        return boardNames;
     }
+
 
     @Override
     public void close() throws SQLException {

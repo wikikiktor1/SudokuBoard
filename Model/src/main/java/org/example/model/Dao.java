@@ -7,5 +7,5 @@ public interface Dao<T> extends AutoCloseable {
 
     void write(String name, T obj) throws WrongInputException;
 
-    List<String> names();
+    List<String> names() throws WrongInputException;
 }

@@ -13,12 +13,16 @@
                   <Button fx:id="saveButton" layoutX="50.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleSaveToDatabase" text="Zapisz" />
                   <Button fx:id="loadButton" layoutX="200.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleLoadFromDatabase" text="Wczytaj" />
                   <Button fx:id="checkButton" layoutX="120.0" layoutY="32.0" mnemonicParsing="false" onAction="#checkBoard" text="Sprawdź" />
-               </children></AnchorPane>
+                   <ComboBox fx:id="boardComboBox" layoutX="75.0" layoutY="69.0" prefWidth="150.0" />
+                    <TextField fx:id="boardNameField" layoutX="76.0" layoutY="2.0" promptText="Wprowadź nazwę planszy" />
+               </children>
+          </AnchorPane>
           <AnchorPane fx:id="sudokuPane" maxHeight="500.0" maxWidth="500.0" minHeight="500.0" minWidth="500.0" prefHeight="500.0" prefWidth="500.0">
                <children>
                     <!-- 9x9 Grid -->
                     <TextField fx:id="field00" alignment="CENTER" style="-fx-pref-width: 50; -fx-pref-height: 50;" />
-               </children></AnchorPane>
+               </children>
+          </AnchorPane>
         </items>
       </SplitPane>
         <!-- Repeat for all fields with fx:id="fieldXY" for X=row, Y=column -->

@@ -8,7 +8,7 @@ public class SudokuBoardDaoFactory {
         return new FileSudokuBoardDao(fileName);
     }
 
-    public Dao<SudokuBoard> getDBDao(String filename) {
+    public Dao<SudokuBoard> getDbDao(String filename) {
         try {
             return new JdbcSudokuBoardDao(filename);
         } catch (SQLException e) {
