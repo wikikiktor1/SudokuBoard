@@ -10,8 +10,8 @@
           <AnchorPane maxHeight="100.0" maxWidth="300.0" minHeight="95.0" minWidth="300.0" prefHeight="95.0" prefWidth="152.0">
                <children>
                     <HBox minWidth="300.0" spacing="10" />
-                  <Button fx:id="saveButton" layoutX="50.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleSavetoFile" text="Zapisz" />
-                  <Button fx:id="loadButton" layoutX="200.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleLoadFromFile" text="Wczytaj" />
+                  <Button fx:id="saveButton" layoutX="50.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleSaveToDatabase" text="Zapisz" />
+                  <Button fx:id="loadButton" layoutX="200.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleLoadFromDatabase" text="Wczytaj" />
                   <Button fx:id="checkButton" layoutX="120.0" layoutY="32.0" mnemonicParsing="false" onAction="#checkBoard" text="Sprawdź" />
                </children></AnchorPane>
           <AnchorPane fx:id="sudokuPane" maxHeight="500.0" maxWidth="500.0" minHeight="500.0" minWidth="500.0" prefHeight="500.0" prefWidth="500.0">

@@ -12,4 +12,8 @@ public class Exceptions extends Exception {
     public Exceptions(String message, Throwable cause) {
         super(exceptionInfo.getString(message), cause);
     }
+
+    public Exceptions() {
+
+    }
 }

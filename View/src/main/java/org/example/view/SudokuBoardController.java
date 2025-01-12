@@ -16,6 +16,7 @@ import org.apache.logging.log4j.Logger;
 import org.example.model.*;
 
 import java.io.*;
+import java.sql.SQLException;
 import java.util.Locale;
 import java.util.ResourceBundle;
 
@@ -112,6 +113,7 @@ public class SudokuBoardController {
         }
     }
 
+
     public void handleSavetoFile() throws Exception {
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Zapisz Sudoku");
@@ -134,6 +136,16 @@ public class SudokuBoardController {
         } else {
             logger.warn("Nie udało się zapisać planszy.");
         }
+    }
+
+    @FXML
+    public void handleSaveToDatabase() {
+
+    }
+
+    @FXML
+    public void handleLoadFromDatabase() {
+
     }
 
     public void handleLoadFromFile() throws Exception {

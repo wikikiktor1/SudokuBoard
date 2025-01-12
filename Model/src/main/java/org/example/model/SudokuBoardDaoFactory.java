@@ -8,9 +8,9 @@ public class SudokuBoardDaoFactory {
         return new FileSudokuBoardDao(fileName);
     }
 
-    public Dao<SudokuBoard> getDBDao(String fileName) {
+    public Dao<SudokuBoard> getDBDao(String filename) {
         try {
-            return new DBSudokuBoardDao(fileName);
+            return new JdbcSudokuBoardDao(filename);
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }

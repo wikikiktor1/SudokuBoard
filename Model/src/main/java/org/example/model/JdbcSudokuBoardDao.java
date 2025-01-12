@@ -4,21 +4,36 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class DBSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
+public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
     private static final String DB_URL = "jdbc:postgresql://localhost:5432/admindb";
     private static final String DB_USER = "admin";
     private static final String DB_PASSWORD = "admin";
-    private Connection connection;
     private String fileName;
 
-    public DBSudokuBoardDao(String fileName) throws SQLException {
+    public JdbcSudokuBoardDao(String fileName) throws SQLException {
         this.fileName = fileName;
-        this.connection = DriverManager.getConnection(DB_URL, DB_USER, DB_PASSWORD);
+    }
+
+    private Connection makeConnection(String URL) throws DataBaseExceptions {
+        Connection connection;
+        try {
+            connection = DriverManager.getConnection(URL);
+        } catch (SQLException e) {
+            throw new DataBaseExceptions(e);
+        }
+        return connection;
     }
 
     @Override
     public SudokuBoard read(String name) throws WrongInputException {
         SudokuBoard sudokuBoard;
+        String URL = DB_URL + "/" + fileName;
+        Connection connection = null;
+        try {
+            connection = makeConnection(URL);
+        } catch (DataBaseExceptions e) {
+            throw new RuntimeException(e);
+        }
         String loadBoard = "SELECT id FROM sudokuBoards WHERE name = ?";
         String loadFields = "SELECT row, col, value FROM sudokuFields WHERE boardNum = ? ORDER BY row, col";
 
@@ -54,6 +69,13 @@ public class DBSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
 
     @Override
     public void write(String name, SudokuBoard board) throws WrongInputException {
+        String URL = DB_URL + "/" + fileName;
+        Connection connection = null;
+        try {
+            connection = makeConnection(URL);
+        } catch (DataBaseExceptions e) {
+            throw new RuntimeException(e);
+        }
         String insertBoard = "INSERT INTO sudokuBoards (name) VALUES (?) RETURNING id";
         String insertField = "INSERT INTO sudokuFields (boardNum, row, col, value) VALUES (?, ?, ?, ?)";
 
@@ -106,23 +128,11 @@ public class DBSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
 
     @Override
     public List<String> names() {
-        List<String> names = new ArrayList<>();
-        String query = "SELECT name FROM sudokuBoards";
-        try (Statement stmt = connection.createStatement();
-             ResultSet rs = stmt.executeQuery(query)) {
-            while (rs.next()) {
-                names.add(rs.getString("name"));
-            }
-        } catch (SQLException e) {
-            e.printStackTrace();
-        }
-        return names;
+        return List.of();
     }
 
     @Override
     public void close() throws SQLException {
-        if (connection != null && !connection.isClosed()) {
-            connection.close();
-        }
+
     }
 }
