@@ -11,13 +11,13 @@ import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.GridPane;
 import javafx.stage.FileChooser;
 import javafx.stage.Stage;
-import org.example.model.Dao;
-import org.example.model.FileSudokuBoardDao;
-import org.example.model.SudokuBoard;
-import org.example.model.SudokuField;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import org.example.model.*;
 
-import java.awt.*;
 import java.io.*;
+import java.sql.SQLException;
+import java.util.Locale;
 import java.util.ResourceBundle;
 
 public class SudokuBoardController {
@@ -36,6 +36,9 @@ public class SudokuBoardController {
     private TextField[][] fields = new TextField[9][9];
     private SudokuBoard sudokuBoard;
     private static SudokuBoard sudokuBoardCopy;
+    private static final Logger logger = LogManager.getLogger(SudokuBoardController.class);
+    Locale locale = new Locale("pl");
+    private ResourceBundle exceptions = ResourceBundle.getBundle("org.example.exceptionInfo", locale);
 
     public static void showSudokuBoard(SudokuBoard board, Stage stage, ResourceBundle bundle) {
         try {
@@ -98,7 +101,7 @@ public class SudokuBoardController {
                 SudokuField field = board.getField(i, j);
                 TextField textField = fields[i][j];
                 field.bindToTextField(textField);
-                if(value == 0){
+                if (value == 0) {
                     fields[i][j].setText("");
                 } else {
                     fields[i][j].setText(String.valueOf(value));
@@ -109,6 +112,7 @@ public class SudokuBoardController {
             }
         }
     }
+
 
     public void handleSavetoFile() throws Exception {
         FileChooser fileChooser = new FileChooser();
@@ -123,11 +127,25 @@ public class SudokuBoardController {
             try (Dao<SudokuBoard> dao = new FileSudokuBoardDao(fullPath)) {
                 dao.write(fullPath, sudokuBoard);
                 dao.write(fullPath2, sudokuBoardCopy);
-                System.out.println("Zapisano planszę do pliku: " + fullPath);
+                String message = exceptions.getString("save") + " " + fullPath;
+                logger.info(message);
             } catch (IOException e) {
-                System.err.println("Błąd podczas zapisu: " + e.getMessage());
+                throw new DataAccessExceptions("daWrite", e);
             }
+
+        } else {
+            logger.warn("Nie udało się zapisać planszy.");
         }
+    }
+
+    @FXML
+    public void handleSaveToDatabase() {
+
+    }
+
+    @FXML
+    public void handleLoadFromDatabase() {
+
     }
 
     public void handleLoadFromFile() throws Exception {
@@ -145,12 +163,14 @@ public class SudokuBoardController {
                 SudokuBoard loadedBoardCopy = dao.read(fullPath2);
                 if (loadedBoard != null) {
                     updateBoard(loadedBoardCopy, loadedBoard);
-                    System.out.println("Załadowano planszę z pliku: " + fullPath);
+                    String message = exceptions.getString("load") + " " + fullPath;
+                    logger.info(message);
                 } else {
-                    System.err.println("Błąd: załadowany obiekt SudokuBoard jest pusty.");
+                    String message = exceptions.getString("wfError");
+                    logger.warn(message);
                 }
             } catch (IOException e) {
-                System.err.println("Błąd podczas odczytu: " + e.getMessage());
+                throw new DataAccessExceptions("daOpen", e);
             }
         }
     }
@@ -174,7 +194,7 @@ public class SudokuBoardController {
                 TextField textField = fields[i][j];
                 field.bindToTextField(textField);
 
-                if( value == 0){
+                if (value == 0) {
                     textField.setText("");
                 } else {
                     textField.setText(String.valueOf(value));
@@ -193,11 +213,15 @@ public class SudokuBoardController {
         }
     }
 
-    public void checkBoard(){
-        if(sudokuBoard.checkBoard()) {
-            System.out.println("Jestes mistrzem Sudoku!!!");
+    public void checkBoard() {
+        if (sudokuBoard.checkBoard()) {
+            String message = exceptions.getString("win");
+            logger.info(message);
         } else {
-            System.out.println("Źle, spróbuj jeszcze raz");
+            String message = exceptions.getString("notYetWin");
+            logger.warn(message);
         }
     }
+
+
 }

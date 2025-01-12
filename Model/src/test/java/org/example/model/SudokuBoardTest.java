@@ -2,10 +2,13 @@ package org.example.model;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 class SudokuBoardTest {
+    private static final Logger logger = LoggerFactory.getLogger(SudokuBoardTest.class);
     @Test
     @DisplayName("equals override test v1 - comparing the same object")
     public void equalsTest1() {
@@ -56,8 +59,8 @@ class SudokuBoardTest {
             board2.setCoordinate(0, i, i + 1);
         }
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
-        System.out.println(bs.printBoard(board1));
-        System.out.println(bs.printBoard(board2));
+        bs.printBoard(board1);
+        bs.printBoard(board2);
         SudokuRow row1 = board1.getRow(0);
         SudokuRow row2 = board2.getRow(0);
 
@@ -77,8 +80,8 @@ class SudokuBoardTest {
             board2.setCoordinate(i, 0, i + 1);
         }
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
-        System.out.println(bs.printBoard(board1));
-        System.out.println(bs.printBoard(board2));
+        bs.printBoard(board1);
+        bs.printBoard(board2);
 
         SudokuColumn column1 = board1.getColumn(0);
         SudokuColumn column2 = board2.getColumn(0);
@@ -105,8 +108,8 @@ class SudokuBoardTest {
         }
 
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
-        System.out.println(bs.printBoard(board1));
-        System.out.println(bs.printBoard(board2));
+        bs.printBoard(board1);
+        bs.printBoard(board2);
 
         SudokuBox box1 = board1.getBox(0, 0);
         SudokuBox box2 = board2.getBox(0, 0);
@@ -122,7 +125,7 @@ class SudokuBoardTest {
         sudokuBoard.solveGame();
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
 
-        System.out.println(bs.printBoard(sudokuBoard));
+        bs.printBoard(sudokuBoard);
 
         boolean result = true;
         if (!sudokuBoard.checkBoard()) {
@@ -208,10 +211,10 @@ class SudokuBoardTest {
         }
 
         BacktrackingSudokuSolver bs = new BacktrackingSudokuSolver();
-        System.out.println(bs.printBoard(board1));
-        System.out.println(bs.printBoard(board2));
+        logger.info("Board1:\n{}", bs.printBoard(board1));
+        logger.info("Board2:\n{}", bs.printBoard(board2));
 
-        System.out.println(board1.toString());
-        System.out.println(board2.toString());
+        logger.info("Board1 toString: {}", board1);
+        logger.info("Board2 toString: {}", board1);
     }
 }

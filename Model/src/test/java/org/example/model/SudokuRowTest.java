@@ -2,10 +2,13 @@ package org.example.model;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 class SudokuRowTest {
+    private static final Logger logger = LoggerFactory.getLogger(SudokuRowTest.class);
 
     @Test
     @DisplayName("test sudoku row verification")
@@ -13,7 +16,7 @@ class SudokuRowTest {
         SudokuField[] test = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
             test[i] = new SudokuField();
-            test[i].setFieldValue(i+1);
+            test[i].setFieldValue(i + 1);
         }
         SudokuRow row = new SudokuRow(test);
         assertTrue(row.verify());
@@ -30,6 +33,7 @@ class SudokuRowTest {
         SudokuRow row = new SudokuRow(test);
         assertFalse(row.verify());
     }
+
     @Test
     @DisplayName("test sudoku row verification (expected false)")
     public void expectedWrongVerifyV2() {
@@ -41,6 +45,7 @@ class SudokuRowTest {
         SudokuRow row = new SudokuRow(test);
         assertFalse(row.verify());
     }
+
     @Test
     @DisplayName("equals override test v1 - comparing the same object")
     public void equalsTest1() {
@@ -92,15 +97,15 @@ class SudokuRowTest {
         SudokuField[] test2 = new SudokuField[9];
         for (int i = 0; i < 9; i++) {
             test1[i] = new SudokuField();
-            test1[i].setFieldValue(i+1);
+            test1[i].setFieldValue(i + 1);
             test2[i] = new SudokuField();
-            test2[i].setFieldValue(i+1);
+            test2[i].setFieldValue(i + 1);
         }
         SudokuRow row1 = new SudokuRow(test1);
         SudokuRow row2 = new SudokuRow(test2);
 
-        System.out.println(row1.toString());
-        System.out.println(row2.toString());
+        logger.info("Row 1 toString: {}", row1.toString());
+        logger.info("Row 2 toString: {}", row2.toString());
 
     }
 }

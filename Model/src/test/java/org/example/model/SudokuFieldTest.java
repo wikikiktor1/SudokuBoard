@@ -2,6 +2,8 @@ package org.example.model;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
@@ -10,7 +12,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import static org.junit.jupiter.api.Assertions.*;
 
 class SudokuFieldTest {
-
+    private static final Logger logger = LoggerFactory.getLogger(SudokuFieldTest.class);
     @Test
     @DisplayName("check if field getter works")
     void getFieldValue() {
@@ -36,7 +38,7 @@ class SudokuFieldTest {
         AtomicBoolean listenerSignal = new AtomicBoolean(false);
 
         PropertyChangeListener listener = (PropertyChangeEvent evt) -> {
-            System.out.println(evt);
+            logger.info("Listener: {}", evt);
             listenerSignal.set(true);
         };
 
@@ -95,7 +97,13 @@ class SudokuFieldTest {
         test1[0].setFieldValue(1);
         test2[0].setFieldValue(1);
 
-        System.out.println(test1[0].toString());
-        System.out.println(test2[0].toString());
+        logger.info("Test1 toString: {}", test1[0].toString());
+        logger.info("Test2 toString: {}", test2[0].toString());
+    }
+
+    @Test
+    public void comparetester() {
+        SudokuField field = new SudokuField();
+        assertThrows(NullPointerException.class, () -> field.compareTo(null), "NULL POINTER EXCEPTION!!!!");
     }
 }
