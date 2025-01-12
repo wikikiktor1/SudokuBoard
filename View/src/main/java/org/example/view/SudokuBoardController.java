@@ -2,6 +2,7 @@ package org.example.view;
 
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.geometry.Pos;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -15,6 +16,7 @@ import org.example.model.FileSudokuBoardDao;
 import org.example.model.SudokuBoard;
 import org.example.model.SudokuField;
 
+import java.awt.*;
 import java.io.*;
 import java.util.ResourceBundle;
 
@@ -28,16 +30,20 @@ public class SudokuBoardController {
     private Button saveButton;
     @FXML
     private Button loadButton;
+    @FXML
+    private Button checkButton;
 
     private TextField[][] fields = new TextField[9][9];
     private SudokuBoard sudokuBoard;
-    private MainController mainController;
-    private ResourceBundle bundle;
+    private static SudokuBoard sudokuBoardCopy;
 
     public static void showSudokuBoard(SudokuBoard board, Stage stage, ResourceBundle bundle) {
         try {
+
             FXMLLoader loader = new FXMLLoader(SudokuBoardController.class.getResource("/org/example/SudokuBoard.fxml"));
             Parent root = loader.load();
+
+            sudokuBoardCopy = (SudokuBoard) board.clone();
 
             SudokuBoardController controller = loader.getController();
             controller.initializeBoard(board, bundle);
@@ -81,9 +87,9 @@ public class SudokuBoardController {
     }
 
     public void initializeBoard(SudokuBoard board, ResourceBundle bundle) {
-        this.bundle = bundle;
         saveButton.setText(bundle.getString("save"));
         loadButton.setText(bundle.getString("load"));
+        checkButton.setText(bundle.getString("check"));
 
         this.sudokuBoard = board;
         for (int i = 0; i < 9; i++) {
@@ -92,8 +98,14 @@ public class SudokuBoardController {
                 SudokuField field = board.getField(i, j);
                 TextField textField = fields[i][j];
                 field.bindToTextField(textField);
-                fields[i][j].setText(value == 0 ? "" : String.valueOf(value));
+                if(value == 0){
+                    fields[i][j].setText("");
+                } else {
+                    fields[i][j].setText(String.valueOf(value));
+                    fields[i][j].setStyle("-fx-background-color: lightgray");
+                }
                 fields[i][j].setEditable(value == 0);
+                fields[i][j].setAlignment(Pos.CENTER);
             }
         }
     }
@@ -107,8 +119,10 @@ public class SudokuBoardController {
         File file = fileChooser.showSaveDialog(null);
         if (file != null) {
             String fullPath = file.getAbsolutePath();
+            String fullPath2 = file.getAbsolutePath() + "copy";
             try (Dao<SudokuBoard> dao = new FileSudokuBoardDao(fullPath)) {
                 dao.write(fullPath, sudokuBoard);
+                dao.write(fullPath2, sudokuBoardCopy);
                 System.out.println("Zapisano planszę do pliku: " + fullPath);
             } catch (IOException e) {
                 System.err.println("Błąd podczas zapisu: " + e.getMessage());
@@ -125,10 +139,12 @@ public class SudokuBoardController {
         File file = fileChooser.showOpenDialog(null);
         if (file != null) {
             String fullPath = file.getAbsolutePath();
+            String fullPath2 = file.getAbsolutePath() + "copy";
             try (Dao<SudokuBoard> dao = new FileSudokuBoardDao(fullPath)) {
                 SudokuBoard loadedBoard = dao.read(fullPath);
+                SudokuBoard loadedBoardCopy = dao.read(fullPath2);
                 if (loadedBoard != null) {
-                    updateBoard(loadedBoard);
+                    updateBoard(loadedBoardCopy, loadedBoard);
                     System.out.println("Załadowano planszę z pliku: " + fullPath);
                 } else {
                     System.err.println("Błąd: załadowany obiekt SudokuBoard jest pusty.");
@@ -139,16 +155,49 @@ public class SudokuBoardController {
         }
     }
 
-    private void updateBoard(SudokuBoard loadedBoard) {
+    private void updateBoard(SudokuBoard loadedBoardCopy, SudokuBoard loadedBoard) {
+        this.sudokuBoardCopy = loadedBoardCopy;
         this.sudokuBoard = loadedBoard;
+        for (int i = 0; i < 9; i++) {
+            for (int j = 0; j < 9; j++) {
+                TextField textField = fields[i][j];
+                textField.setStyle("-fx-background-color: white");
+                textField.setStyle("-fx-border-color: lightgray");
+                fields[i][j].setAlignment(Pos.CENTER);
+            }
+        }
+
+        for (int i = 0; i < 9; i++) {
+            for (int j = 0; j < 9; j++) {
+                int value = loadedBoardCopy.getCoordinate(i, j);
+                SudokuField field = sudokuBoardCopy.getField(i, j);
+                TextField textField = fields[i][j];
+                field.bindToTextField(textField);
+
+                if( value == 0){
+                    textField.setText("");
+                } else {
+                    textField.setText(String.valueOf(value));
+                    textField.setStyle("-fx-background-color: lightgray");
+                }
+                textField.setEditable(field.getFieldValue() == 0);
+            }
+        }
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
                 SudokuField field = sudokuBoard.getField(i, j);
                 TextField textField = fields[i][j];
-
+                field.bindToTextField(textField);
                 textField.setText(field.getFieldValue() == 0 ? "" : String.valueOf(field.getFieldValue()));
-                textField.setEditable(field.getFieldValue() == 0);
             }
+        }
+    }
+
+    public void checkBoard(){
+        if(sudokuBoard.checkBoard()) {
+            System.out.println("Jestes mistrzem Sudoku!!!");
+        } else {
+            System.out.println("Źle, spróbuj jeszcze raz");
         }
     }
 }

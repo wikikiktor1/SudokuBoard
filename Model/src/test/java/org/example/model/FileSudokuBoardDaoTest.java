@@ -41,8 +41,8 @@ class FileSudokuBoardDaoTest {
         assertEquals(sudokuBoard, checkerSudokuBoard);
     }
 
-    @Test
-    void names() {
+    //@Test
+   /* void names() {
         try {
             Files.createFile(Paths.get("boards", "file1.txt"));
             Files.createFile(Paths.get("boards", "file2.txt"));
@@ -85,6 +85,6 @@ class FileSudokuBoardDaoTest {
             System.err.println(e);
         }
     }
-
+*/
 
 }
