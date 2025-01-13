@@ -7,7 +7,11 @@ public class DataBaseExceptions extends Exceptions {
         super(message);
     }
 
-    public DataBaseExceptions(SQLException e) {
-        super();
+    public DataBaseExceptions(SQLException ex) {
+        super(ex.getMessage());
+    }
+
+    public DataBaseExceptions(String message, Throwable cause) {
+        super(message, cause);
     }
 }

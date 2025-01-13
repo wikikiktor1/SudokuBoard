@@ -9,7 +9,6 @@
             <PatternLayout pattern="%p - %m%n"/>
         </Console>
         <File name="MAIN" fileName="logs/main.log">
-            <JsonLayout />
         </File>
         <File name="DEBUG_LOG" fileName="logs/debug.log">
             <PatternLayout pattern="%d [%t] %p %c - %m%n"/>
