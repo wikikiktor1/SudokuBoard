@@ -125,11 +125,15 @@ public class SudokuBoardController {
     public void loadBoardNames() {
         try {
             try (Dao<SudokuBoard> dao = new JdbcSudokuBoardDao("sudokuDatabase")) {
-                List<String> boardNames = dao.names();  // Pobierz nazwy plansz
-                boardComboBox.getItems().addAll(boardNames);  // Dodaj do ComboBox
+                List<String> boardNames = dao.names();
+                boardComboBox.getItems().addAll(boardNames);
             }
         } catch (SQLException e) {
-            logger.error("Błąd podczas pobierania nazw plansz", e);
+            try {
+                throw new DataBaseExceptions("dbNames");
+            } catch (DataBaseExceptions ex) {
+                throw new RuntimeException(ex);
+            }
         } catch (Exception e) {
             String message = e.getMessage();
             logger.error(message, e);
@@ -173,18 +177,21 @@ public class SudokuBoardController {
 
                     loadBoardNames();
 
-                    String message = exceptions.getString("save");
+                    String message = exceptions.getString("dbSave");
                     logger.info(message);
                 }
             } catch (SQLException e) {
-                String message = e.getMessage();
-                logger.error(message, e);
+                try {
+                    throw new DataBaseExceptions("dbError");
+                } catch (DataBaseExceptions ex) {
+                    throw new RuntimeException(ex);
+                }
             } catch (Exception e) {
                 String message = e.getMessage();
                 logger.error(message, e);
             }
         } else {
-            logger.warn("Nie podano nazwy planszy");
+            logger.warn("Nie podano nazwy planszy.");
         }
     }
 
@@ -199,7 +206,7 @@ public class SudokuBoardController {
                     SudokuBoard loadedBoardCopy = dao.read(selectedBoardName + "copy");
                     if (loadedBoard != null) {
                         updateBoard(loadedBoardCopy, loadedBoard);
-                        String message = exceptions.getString("load");
+                        String message = exceptions.getString("dbLoad");
                         logger.info(message);
                     } else {
                         String message = exceptions.getString("wfError");

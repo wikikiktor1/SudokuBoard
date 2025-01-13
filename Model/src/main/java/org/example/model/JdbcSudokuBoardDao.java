@@ -1,5 +1,8 @@
 package org.example.model;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
@@ -8,7 +11,8 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
     private static final String DB_URL = "jdbc:postgresql://localhost:5432/admindb";
     private static final String DB_USER = "admin";
     private static final String DB_PASSWORD = "admin";
-    private String fileName;
+    protected String fileName;
+    private static final Logger logger = LoggerFactory.getLogger(JdbcSudokuBoardDao.class);
 
     public JdbcSudokuBoardDao(String fileName) throws SQLException {
         this.fileName = fileName;
@@ -23,7 +27,7 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
     }
 
     @Override
-    public SudokuBoard read(String name) throws WrongInputException {
+    public SudokuBoard read(String name) {
         SudokuBoard sudokuBoard;
         String url = DB_URL;
         Connection connection = null;
@@ -56,17 +60,25 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
                         }
                     }
                 } else {
-                    throw new WrongInputException("Board: " + name + " not found.");
+                    try {
+                        throw new DataBaseExceptions("Board: " + name + " not found.");
+                    } catch (DataBaseExceptions e) {
+                        throw new RuntimeException(e);
+                    }
                 }
             }
         } catch (SQLException e) {
-            throw new WrongInputException("Read error:", e);
+            try {
+                throw new DataBaseExceptions("Read error: ", e);
+            } catch (DataBaseExceptions ex) {
+                throw new RuntimeException(ex);
+            }
         }
         return sudokuBoard;
     }
 
     @Override
-    public void write(String name, SudokuBoard board) throws WrongInputException {
+    public void write(String name, SudokuBoard board) {
         String url = DB_URL;
         Connection connection = null;
         try {
@@ -88,7 +100,11 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
                     if (key.next()) {
                         boardId = key.getInt(1);
                     } else {
-                        throw new WrongInputException("Board not created");
+                        try {
+                            throw new DataBaseExceptions("Board not created.");
+                        } catch (DataBaseExceptions e) {
+                            throw new RuntimeException(e);
+                        }
                     }
                 }
             }
@@ -106,26 +122,18 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
                     }
                 }
             }
-
             connection.commit();
         } catch (SQLException e) {
             try {
-                connection.rollback();
-            } catch (SQLException rollbackEx) {
-                rollbackEx.printStackTrace();
-            }
-            throw new WrongInputException("Board not created: ", e);
-        } finally {
-            try {
-                connection.setAutoCommit(true);
-            } catch (SQLException autoCommitEx) {
-                autoCommitEx.printStackTrace();
+                throw new DataBaseExceptions("Board not created: ", e);
+            } catch (DataBaseExceptions ex) {
+                throw new RuntimeException(ex);
             }
         }
     }
 
     @Override
-    public List<String> names() throws WrongInputException {
+    public List<String> names() {
         String url = DB_URL;
         Connection connection = null;
         List<String> boardNames = new ArrayList<>();
@@ -136,7 +144,7 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
             } catch (DataBaseExceptions e) {
                 throw new RuntimeException(e);
             }
-            String query = "SELECT name FROM sudokuBoards";
+            String query = "SELECT name FROM sudokuBoards WHERE name not like '%copy'";
             try (PreparedStatement stmt = connection.prepareStatement(query);
                  ResultSet resultSet = stmt.executeQuery()) {
 
@@ -145,7 +153,7 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
                 }
             }
         } catch (SQLException e) {
-            throw new WrongInputException("Błąd podczas pobierania nazw plansz: ", e);
+            logger.error("Blad podczas wypisywania dostępnych plansz.");
         } finally {
             try {
                 if (connection != null) {
@@ -157,7 +165,6 @@ public class JdbcSudokuBoardDao implements Dao<SudokuBoard>, AutoCloseable {
         }
         return boardNames;
     }
-
 
     @Override
     public void close() throws SQLException {
