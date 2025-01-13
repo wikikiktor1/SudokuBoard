@@ -180,3 +180,423 @@
   "threadId" : 1,
   "threadPriority" : 5
 }
+{
+  "instant" : {
+    "epochSecond" : 1736714271,
+    "nanoOfSecond" : 524171500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n7 2 8 1 6 5 9 4 3 \n6 1 5 9 3 4 2 8 7 \n3 9 4 7 8 2 1 5 6 \n8 5 6 2 7 3 4 9 1 \n9 7 3 4 5 1 8 6 2 \n2 4 1 8 9 6 3 7 5 \n4 3 7 6 2 8 5 1 9 \n1 6 2 5 4 9 7 3 8 \n5 8 9 3 1 7 6 2 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714271,
+    "nanoOfSecond" : 815420400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n8 1 2 9 4 7 6 5 3 \n4 5 9 8 6 3 7 1 2 \n3 7 6 1 2 5 4 8 9 \n1 9 4 2 5 6 3 7 8 \n2 3 7 4 1 8 9 6 5 \n5 6 8 7 3 9 2 4 1 \n9 8 3 5 7 4 1 2 6 \n6 4 1 3 8 2 5 9 7 \n7 2 5 6 9 1 8 3 4 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714271,
+    "nanoOfSecond" : 874460800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n5 8 7 6 9 4 3 1 2 \n6 9 3 1 2 7 8 5 4 \n1 2 4 5 3 8 9 6 7 \n7 4 9 3 6 1 5 2 8 \n8 5 6 4 7 2 1 3 9 \n2 3 1 8 5 9 7 4 6 \n4 7 5 9 1 6 2 8 3 \n9 1 8 2 4 3 6 7 5 \n3 6 2 7 8 5 4 9 1 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714271,
+    "nanoOfSecond" : 875471300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n5 8 7 6 9 4 3 1 2 \n6 9 3 1 2 7 8 5 4 \n1 2 4 5 3 8 9 6 7 \n7 4 9 3 6 1 5 2 8 \n8 5 6 4 7 2 1 3 9 \n2 3 1 8 5 9 7 4 6 \n4 7 5 9 1 6 2 8 3 \n9 1 8 2 4 3 6 7 5 \n3 6 2 7 8 5 4 9 1 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 89935800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n5 6 3 7 4 1 2 9 8 \n7 2 8 3 6 9 1 4 5 \n1 4 9 2 8 5 7 6 3 \n6 8 2 4 1 3 5 7 9 \n9 3 1 8 5 7 4 2 6 \n4 7 5 9 2 6 8 3 1 \n3 9 4 1 7 8 6 5 2 \n8 5 7 6 3 2 9 1 4 \n2 1 6 5 9 4 3 8 7 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 90936900
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n5 6 3 7 4 1 2 9 8 \n7 2 8 3 6 9 1 4 5 \n1 4 9 2 8 5 7 6 3 \n6 8 2 4 1 3 5 7 9 \n9 3 1 8 5 7 4 2 6 \n4 7 5 9 2 6 8 3 1 \n3 9 4 1 7 8 6 5 2 \n8 5 7 6 3 2 9 1 4 \n2 1 6 5 9 4 3 8 7 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 156016200
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.FileSudokuBoardDaoTest",
+  "message" : "Zawartość listy: [board1.sudoku, board2.sudoku]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 169064700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 4 5 6 7 8 9 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 170060500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 4 5 6 7 8 9 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 173585700
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 175592800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoardTest",
+  "message" : "Board1:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 176583900
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 177587400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoardTest",
+  "message" : "Board2:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 217271800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoardTest",
+  "message" : "Board1 toString: org.example.model.SudokuBoard@338a4c61[board={{org.example.model.SudokuField@71d99732[value=1],org.example.model.SudokuField@4eac65db[value=2],org.example.model.SudokuField@dde6f87[value=3],org.example.model.SudokuField@7884f722[value=0],org.example.model.SudokuField@16029e2f[value=0],org.example.model.SudokuField@3b2db389[value=0],org.example.model.SudokuField@45f1413c[value=0],org.example.model.SudokuField@1a139347[value=0],org.example.model.SudokuField@186295cc[value=0]},{org.example.model.SudokuField@1b28cff[value=4],org.example.model.SudokuField@73dbe25[value=5],org.example.model.SudokuField@bfd97fb[value=6],org.example.model.SudokuField@6bfdaa7a[value=0],org.example.model.SudokuField@7e3d168e[value=0],org.example.model.SudokuField@149b53fa[value=0],org.example.model.SudokuField@73be4cdd[value=0],org.example.model.SudokuField@751686aa[value=0],org.example.model.SudokuField@638977e0[value=0]},{org.example.model.SudokuField@2c1a8529[value=7],org.example.model.SudokuField@6d7865d6[value=8],org.example.model.SudokuField@45e639ee[value=9],org.example.model.SudokuField@77f03916[value=0],org.example.model.SudokuField@fbbd90c[value=0],org.example.model.SudokuField@21c34bf8[value=0],org.example.model.SudokuField@559e3f67[value=0],org.example.model.SudokuField@23d0944b[value=0],org.example.model.SudokuField@72f24a84[value=0]},{org.example.model.SudokuField@6d9428f3[value=0],org.example.model.SudokuField@4ac19bc6[value=0],org.example.model.SudokuField@2a075e70[value=0],org.example.model.SudokuField@492c9892[value=0],org.example.model.SudokuField@533e2f4[value=0],org.example.model.SudokuField@436a563f[value=0],org.example.model.SudokuField@538e74fc[value=0],org.example.model.SudokuField@7ecb9e17[value=0],org.example.model.SudokuField@6475e778[value=0]},{org.example.model.SudokuField@55b62db8[value=0],org.example.model.SudokuField@772f3a3f[value=0],org.example.model.SudokuField@3caa4d85[value=0],org.example.model.SudokuField@356fa0d1[value=0],org.example.model.SudokuField@51508029[value=0],org.example.model.SudokuField@5f20b6fe[value=0],org.example.model.SudokuField@31880efa[value=0],org.example.model.SudokuField@79295932[value=0],org.example.model.SudokuField@2cadcff6[value=0]},{org.example.model.SudokuField@7ee2423[value=0],org.example.model.SudokuField@343d1d25[value=0],org.example.model.SudokuField@762da62b[value=0],org.example.model.SudokuField@e5c5e6[value=0],org.example.model.SudokuField@76dc36e5[value=0],org.example.model.SudokuField@2a54c92e[value=0],org.example.model.SudokuField@31533eb1[value=0],org.example.model.SudokuField@1fb71788[value=0],org.example.model.SudokuField@8cb7185[value=0]},{org.example.model.SudokuField@2c54c497[value=0],org.example.model.SudokuField@b788dc2[value=0],org.example.model.SudokuField@58ec8271[value=0],org.example.model.SudokuField@a44effb[value=0],org.example.model.SudokuField@3ee258[value=0],org.example.model.SudokuField@4f676900[value=0],org.example.model.SudokuField@73a49597[value=0],org.example.model.SudokuField@5eb2972f[value=0],org.example.model.SudokuField@29699283[value=0]},{org.example.model.SudokuField@a6dffdb[value=0],org.example.model.SudokuField@40ac0a56[value=0],org.example.model.SudokuField@25b4754a[value=0],org.example.model.SudokuField@6ec3a4c2[value=0],org.example.model.SudokuField@bb50de6[value=0],org.example.model.SudokuField@2b6b487c[value=0],org.example.model.SudokuField@2d73767e[value=0],org.example.model.SudokuField@5e6522a6[value=0],org.example.model.SudokuField@7d1cdeb1[value=0]},{org.example.model.SudokuField@3a3316b6[value=0],org.example.model.SudokuField@4db46344[value=0],org.example.model.SudokuField@56c6d515[value=0],org.example.model.SudokuField@702b656a[value=0],org.example.model.SudokuField@528f5b7f[value=0],org.example.model.SudokuField@3ccfac29[value=0],org.example.model.SudokuField@5c41b8d8[value=0],org.example.model.SudokuField@77ea960f[value=0],org.example.model.SudokuField@5f166f2e[value=0]}},rows=[org.example.model.SudokuRow@1ef93e01[row={org.example.model.SudokuField@71d99732[value=1],org.example.model.SudokuField@4eac65db[value=2],org.example.model.SudokuField@dde6f87[value=3],org.example.model.SudokuField@7884f722[value=0],org.example.model.SudokuField@16029e2f[value=0],org.example.model.SudokuField@3b2db389[value=0],org.example.model.SudokuField@45f1413c[value=0],org.example.model.SudokuField@1a139347[value=0],org.example.model.SudokuField@186295cc[value=0]}], org.example.model.SudokuRow@4fafd27e[row={org.example.model.SudokuField@1b28cff[value=4],org.example.model.SudokuField@73dbe25[value=5],org.example.model.SudokuField@bfd97fb[value=6],org.example.model.SudokuField@6bfdaa7a[value=0],org.example.model.SudokuField@7e3d168e[value=0],org.example.model.SudokuField@149b53fa[value=0],org.example.model.SudokuField@73be4cdd[value=0],org.example.model.SudokuField@751686aa[value=0],org.example.model.SudokuField@638977e0[value=0]}], org.example.model.SudokuRow@6cd66f6a[row={org.example.model.SudokuField@2c1a8529[value=7],org.example.model.SudokuField@6d7865d6[value=8],org.example.model.SudokuField@45e639ee[value=9],org.example.model.SudokuField@77f03916[value=0],org.example.model.SudokuField@fbbd90c[value=0],org.example.model.SudokuField@21c34bf8[value=0],org.example.model.SudokuField@559e3f67[value=0],org.example.model.SudokuField@23d0944b[value=0],org.example.model.SudokuField@72f24a84[value=0]}], org.example.model.SudokuRow@d512c1[row={org.example.model.SudokuField@6d9428f3[value=0],org.example.model.SudokuField@4ac19bc6[value=0],org.example.model.SudokuField@2a075e70[value=0],org.example.model.SudokuField@492c9892[value=0],org.example.model.SudokuField@533e2f4[value=0],org.example.model.SudokuField@436a563f[value=0],org.example.model.SudokuField@538e74fc[value=0],org.example.model.SudokuField@7ecb9e17[value=0],org.example.model.SudokuField@6475e778[value=0]}], org.example.model.SudokuRow@578b2dec[row={org.example.model.SudokuField@55b62db8[value=0],org.example.model.SudokuField@772f3a3f[value=0],org.example.model.SudokuField@3caa4d85[value=0],org.example.model.SudokuField@356fa0d1[value=0],org.example.model.SudokuField@51508029[value=0],org.example.model.SudokuField@5f20b6fe[value=0],org.example.model.SudokuField@31880efa[value=0],org.example.model.SudokuField@79295932[value=0],org.example.model.SudokuField@2cadcff6[value=0]}], org.example.model.SudokuRow@66863941[row={org.example.model.SudokuField@7ee2423[value=0],org.example.model.SudokuField@343d1d25[value=0],org.example.model.SudokuField@762da62b[value=0],org.example.model.SudokuField@e5c5e6[value=0],org.example.model.SudokuField@76dc36e5[value=0],org.example.model.SudokuField@2a54c92e[value=0],org.example.model.SudokuField@31533eb1[value=0],org.example.model.SudokuField@1fb71788[value=0],org.example.model.SudokuField@8cb7185[value=0]}], org.example.model.SudokuRow@39f4a7c4[row={org.example.model.SudokuField@2c54c497[value=0],org.example.model.SudokuField@b788dc2[value=0],org.example.model.SudokuField@58ec8271[value=0],org.example.model.SudokuField@a44effb[value=0],org.example.model.SudokuField@3ee258[value=0],org.example.model.SudokuField@4f676900[value=0],org.example.model.SudokuField@73a49597[value=0],org.example.model.SudokuField@5eb2972f[value=0],org.example.model.SudokuField@29699283[value=0]}], org.example.model.SudokuRow@111fe921[row={org.example.model.SudokuField@a6dffdb[value=0],org.example.model.SudokuField@40ac0a56[value=0],org.example.model.SudokuField@25b4754a[value=0],org.example.model.SudokuField@6ec3a4c2[value=0],org.example.model.SudokuField@bb50de6[value=0],org.example.model.SudokuField@2b6b487c[value=0],org.example.model.SudokuField@2d73767e[value=0],org.example.model.SudokuField@5e6522a6[value=0],org.example.model.SudokuField@7d1cdeb1[value=0]}], org.example.model.SudokuRow@1ff542a3[row={org.example.model.SudokuField@3a3316b6[value=0],org.example.model.SudokuField@4db46344[value=0],org.example.model.SudokuField@56c6d515[value=0],org.example.model.SudokuField@702b656a[value=0],org.example.model.SudokuField@528f5b7f[value=0],org.example.model.SudokuField@3ccfac29[value=0],org.example.model.SudokuField@5c41b8d8[value=0],org.example.model.SudokuField@77ea960f[value=0],org.example.model.SudokuField@5f166f2e[value=0]}]],columns=[org.example.model.SudokuColumn@48ee3c2d[column={org.example.model.SudokuField@71d99732[value=1],org.example.model.SudokuField@1b28cff[value=4],org.example.model.SudokuField@2c1a8529[value=7],org.example.model.SudokuField@6d9428f3[value=0],org.example.model.SudokuField@55b62db8[value=0],org.example.model.SudokuField@7ee2423[value=0],org.example.model.SudokuField@2c54c497[value=0],org.example.model.SudokuField@a6dffdb[value=0],org.example.model.SudokuField@3a3316b6[value=0]}], org.example.model.SudokuColumn@54387873[column={org.example.model.SudokuField@4eac65db[value=2],org.example.model.SudokuField@73dbe25[value=5],org.example.model.SudokuField@6d7865d6[value=8],org.example.model.SudokuField@4ac19bc6[value=0],org.example.model.SudokuField@772f3a3f[value=0],org.example.model.SudokuField@343d1d25[value=0],org.example.model.SudokuField@b788dc2[value=0],org.example.model.SudokuField@40ac0a56[value=0],org.example.model.SudokuField@4db46344[value=0]}], org.example.model.SudokuColumn@3a80c534[column={org.example.model.SudokuField@dde6f87[value=3],org.example.model.SudokuField@bfd97fb[value=6],org.example.model.SudokuField@45e639ee[value=9],org.example.model.SudokuField@2a075e70[value=0],org.example.model.SudokuField@3caa4d85[value=0],org.example.model.SudokuField@762da62b[value=0],org.example.model.SudokuField@58ec8271[value=0],org.example.model.SudokuField@25b4754a[value=0],org.example.model.SudokuField@56c6d515[value=0]}], org.example.model.SudokuColumn@fd5689d[column={org.example.model.SudokuField@7884f722[value=0],org.example.model.SudokuField@6bfdaa7a[value=0],org.example.model.SudokuField@77f03916[value=0],org.example.model.SudokuField@492c9892[value=0],org.example.model.SudokuField@356fa0d1[value=0],org.example.model.SudokuField@e5c5e6[value=0],org.example.model.SudokuField@a44effb[value=0],org.example.model.SudokuField@6ec3a4c2[value=0],org.example.model.SudokuField@702b656a[value=0]}], org.example.model.SudokuColumn@36e3321e[column={org.example.model.SudokuField@16029e2f[value=0],org.example.model.SudokuField@7e3d168e[value=0],org.example.model.SudokuField@fbbd90c[value=0],org.example.model.SudokuField@533e2f4[value=0],org.example.model.SudokuField@51508029[value=0],org.example.model.SudokuField@76dc36e5[value=0],org.example.model.SudokuField@3ee258[value=0],org.example.model.SudokuField@bb50de6[value=0],org.example.model.SudokuField@528f5b7f[value=0]}], org.example.model.SudokuColumn@218f2f51[column={org.example.model.SudokuField@3b2db389[value=0],org.example.model.SudokuField@149b53fa[value=0],org.example.model.SudokuField@21c34bf8[value=0],org.example.model.SudokuField@436a563f[value=0],org.example.model.SudokuField@5f20b6fe[value=0],org.example.model.SudokuField@2a54c92e[value=0],org.example.model.SudokuField@4f676900[value=0],org.example.model.SudokuField@2b6b487c[value=0],org.example.model.SudokuField@3ccfac29[value=0]}], org.example.model.SudokuColumn@1d9af731[column={org.example.model.SudokuField@45f1413c[value=0],org.example.model.SudokuField@73be4cdd[value=0],org.example.model.SudokuField@559e3f67[value=0],org.example.model.SudokuField@538e74fc[value=0],org.example.model.SudokuField@31880efa[value=0],org.example.model.SudokuField@31533eb1[value=0],org.example.model.SudokuField@73a49597[value=0],org.example.model.SudokuField@2d73767e[value=0],org.example.model.SudokuField@5c41b8d8[value=0]}], org.example.model.SudokuColumn@39afe59f[column={org.example.model.SudokuField@1a139347[value=0],org.example.model.SudokuField@751686aa[value=0],org.example.model.SudokuField@23d0944b[value=0],org.example.model.SudokuField@7ecb9e17[value=0],org.example.model.SudokuField@79295932[value=0],org.example.model.SudokuField@1fb71788[value=0],org.example.model.SudokuField@5eb2972f[value=0],org.example.model.SudokuField@5e6522a6[value=0],org.example.model.SudokuField@77ea960f[value=0]}], org.example.model.SudokuColumn@16f34376[column={org.example.model.SudokuField@186295cc[value=0],org.example.model.SudokuField@638977e0[value=0],org.example.model.SudokuField@72f24a84[value=0],org.example.model.SudokuField@6475e778[value=0],org.example.model.SudokuField@2cadcff6[value=0],org.example.model.SudokuField@8cb7185[value=0],org.example.model.SudokuField@29699283[value=0],org.example.model.SudokuField@7d1cdeb1[value=0],org.example.model.SudokuField@5f166f2e[value=0]}]],boxes=[org.example.model.SudokuBox@4ede035e[box={org.example.model.SudokuField@71d99732[value=1],org.example.model.SudokuField@4eac65db[value=2],org.example.model.SudokuField@dde6f87[value=3],org.example.model.SudokuField@1b28cff[value=4],org.example.model.SudokuField@73dbe25[value=5],org.example.model.SudokuField@bfd97fb[value=6],org.example.model.SudokuField@2c1a8529[value=7],org.example.model.SudokuField@6d7865d6[value=8],org.example.model.SudokuField@45e639ee[value=9]}], org.example.model.SudokuBox@43756cb[box={org.example.model.SudokuField@7884f722[value=0],org.example.model.SudokuField@16029e2f[value=0],org.example.model.SudokuField@3b2db389[value=0],org.example.model.SudokuField@6bfdaa7a[value=0],org.example.model.SudokuField@7e3d168e[value=0],org.example.model.SudokuField@149b53fa[value=0],org.example.model.SudokuField@77f03916[value=0],org.example.model.SudokuField@fbbd90c[value=0],org.example.model.SudokuField@21c34bf8[value=0]}], org.example.model.SudokuBox@4272d8cf[box={org.example.model.SudokuField@45f1413c[value=0],org.example.model.SudokuField@1a139347[value=0],org.example.model.SudokuField@186295cc[value=0],org.example.model.SudokuField@73be4cdd[value=0],org.example.model.SudokuField@751686aa[value=0],org.example.model.SudokuField@638977e0[value=0],org.example.model.SudokuField@559e3f67[value=0],org.example.model.SudokuField@23d0944b[value=0],org.example.model.SudokuField@72f24a84[value=0]}], org.example.model.SudokuBox@4e96cb04[box={org.example.model.SudokuField@6d9428f3[value=0],org.example.model.SudokuField@4ac19bc6[value=0],org.example.model.SudokuField@2a075e70[value=0],org.example.model.SudokuField@55b62db8[value=0],org.example.model.SudokuField@772f3a3f[value=0],org.example.model.SudokuField@3caa4d85[value=0],org.example.model.SudokuField@7ee2423[value=0],org.example.model.SudokuField@343d1d25[value=0],org.example.model.SudokuField@762da62b[value=0]}], org.example.model.SudokuBox@70ecf57b[box={org.example.model.SudokuField@492c9892[value=0],org.example.model.SudokuField@533e2f4[value=0],org.example.model.SudokuField@436a563f[value=0],org.example.model.SudokuField@356fa0d1[value=0],org.example.model.SudokuField@51508029[value=0],org.example.model.SudokuField@5f20b6fe[value=0],org.example.model.SudokuField@e5c5e6[value=0],org.example.model.SudokuField@76dc36e5[value=0],org.example.model.SudokuField@2a54c92e[value=0]}], org.example.model.SudokuBox@4e5364a3[box={org.example.model.SudokuField@538e74fc[value=0],org.example.model.SudokuField@7ecb9e17[value=0],org.example.model.SudokuField@6475e778[value=0],org.example.model.SudokuField@31880efa[value=0],org.example.model.SudokuField@79295932[value=0],org.example.model.SudokuField@2cadcff6[value=0],org.example.model.SudokuField@31533eb1[value=0],org.example.model.SudokuField@1fb71788[value=0],org.example.model.SudokuField@8cb7185[value=0]}], org.example.model.SudokuBox@1a336906[box={org.example.model.SudokuField@2c54c497[value=0],org.example.model.SudokuField@b788dc2[value=0],org.example.model.SudokuField@58ec8271[value=0],org.example.model.SudokuField@a6dffdb[value=0],org.example.model.SudokuField@40ac0a56[value=0],org.example.model.SudokuField@25b4754a[value=0],org.example.model.SudokuField@3a3316b6[value=0],org.example.model.SudokuField@4db46344[value=0],org.example.model.SudokuField@56c6d515[value=0]}], org.example.model.SudokuBox@62054faf[box={org.example.model.SudokuField@a44effb[value=0],org.example.model.SudokuField@3ee258[value=0],org.example.model.SudokuField@4f676900[value=0],org.example.model.SudokuField@6ec3a4c2[value=0],org.example.model.SudokuField@bb50de6[value=0],org.example.model.SudokuField@2b6b487c[value=0],org.example.model.SudokuField@702b656a[value=0],org.example.model.SudokuField@528f5b7f[value=0],org.example.model.SudokuField@3ccfac29[value=0]}], org.example.model.SudokuBox@75d539b9[box={org.example.model.SudokuField@73a49597[value=0],org.example.model.SudokuField@5eb2972f[value=0],org.example.model.SudokuField@29699283[value=0],org.example.model.SudokuField@2d73767e[value=0],org.example.model.SudokuField@5e6522a6[value=0],org.example.model.SudokuField@7d1cdeb1[value=0],org.example.model.SudokuField@5c41b8d8[value=0],org.example.model.SudokuField@77ea960f[value=0],org.example.model.SudokuField@5f166f2e[value=0]}]]]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 228781400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoardTest",
+  "message" : "Board2 toString: org.example.model.SudokuBoard@338a4c61[board={{org.example.model.SudokuField@71d99732[value=1],org.example.model.SudokuField@4eac65db[value=2],org.example.model.SudokuField@dde6f87[value=3],org.example.model.SudokuField@7884f722[value=0],org.example.model.SudokuField@16029e2f[value=0],org.example.model.SudokuField@3b2db389[value=0],org.example.model.SudokuField@45f1413c[value=0],org.example.model.SudokuField@1a139347[value=0],org.example.model.SudokuField@186295cc[value=0]},{org.example.model.SudokuField@1b28cff[value=4],org.example.model.SudokuField@73dbe25[value=5],org.example.model.SudokuField@bfd97fb[value=6],org.example.model.SudokuField@6bfdaa7a[value=0],org.example.model.SudokuField@7e3d168e[value=0],org.example.model.SudokuField@149b53fa[value=0],org.example.model.SudokuField@73be4cdd[value=0],org.example.model.SudokuField@751686aa[value=0],org.example.model.SudokuField@638977e0[value=0]},{org.example.model.SudokuField@2c1a8529[value=7],org.example.model.SudokuField@6d7865d6[value=8],org.example.model.SudokuField@45e639ee[value=9],org.example.model.SudokuField@77f03916[value=0],org.example.model.SudokuField@fbbd90c[value=0],org.example.model.SudokuField@21c34bf8[value=0],org.example.model.SudokuField@559e3f67[value=0],org.example.model.SudokuField@23d0944b[value=0],org.example.model.SudokuField@72f24a84[value=0]},{org.example.model.SudokuField@6d9428f3[value=0],org.example.model.SudokuField@4ac19bc6[value=0],org.example.model.SudokuField@2a075e70[value=0],org.example.model.SudokuField@492c9892[value=0],org.example.model.SudokuField@533e2f4[value=0],org.example.model.SudokuField@436a563f[value=0],org.example.model.SudokuField@538e74fc[value=0],org.example.model.SudokuField@7ecb9e17[value=0],org.example.model.SudokuField@6475e778[value=0]},{org.example.model.SudokuField@55b62db8[value=0],org.example.model.SudokuField@772f3a3f[value=0],org.example.model.SudokuField@3caa4d85[value=0],org.example.model.SudokuField@356fa0d1[value=0],org.example.model.SudokuField@51508029[value=0],org.example.model.SudokuField@5f20b6fe[value=0],org.example.model.SudokuField@31880efa[value=0],org.example.model.SudokuField@79295932[value=0],org.example.model.SudokuField@2cadcff6[value=0]},{org.example.model.SudokuField@7ee2423[value=0],org.example.model.SudokuField@343d1d25[value=0],org.example.model.SudokuField@762da62b[value=0],org.example.model.SudokuField@e5c5e6[value=0],org.example.model.SudokuField@76dc36e5[value=0],org.example.model.SudokuField@2a54c92e[value=0],org.example.model.SudokuField@31533eb1[value=0],org.example.model.SudokuField@1fb71788[value=0],org.example.model.SudokuField@8cb7185[value=0]},{org.example.model.SudokuField@2c54c497[value=0],org.example.model.SudokuField@b788dc2[value=0],org.example.model.SudokuField@58ec8271[value=0],org.example.model.SudokuField@a44effb[value=0],org.example.model.SudokuField@3ee258[value=0],org.example.model.SudokuField@4f676900[value=0],org.example.model.SudokuField@73a49597[value=0],org.example.model.SudokuField@5eb2972f[value=0],org.example.model.SudokuField@29699283[value=0]},{org.example.model.SudokuField@a6dffdb[value=0],org.example.model.SudokuField@40ac0a56[value=0],org.example.model.SudokuField@25b4754a[value=0],org.example.model.SudokuField@6ec3a4c2[value=0],org.example.model.SudokuField@bb50de6[value=0],org.example.model.SudokuField@2b6b487c[value=0],org.example.model.SudokuField@2d73767e[value=0],org.example.model.SudokuField@5e6522a6[value=0],org.example.model.SudokuField@7d1cdeb1[value=0]},{org.example.model.SudokuField@3a3316b6[value=0],org.example.model.SudokuField@4db46344[value=0],org.example.model.SudokuField@56c6d515[value=0],org.example.model.SudokuField@702b656a[value=0],org.example.model.SudokuField@528f5b7f[value=0],org.example.model.SudokuField@3ccfac29[value=0],org.example.model.SudokuField@5c41b8d8[value=0],org.example.model.SudokuField@77ea960f[value=0],org.example.model.SudokuField@5f166f2e[value=0]}},rows=[org.example.model.SudokuRow@1ef93e01[row={org.example.model.SudokuField@71d99732[value=1],org.example.model.SudokuField@4eac65db[value=2],org.example.model.SudokuField@dde6f87[value=3],org.example.model.SudokuField@7884f722[value=0],org.example.model.SudokuField@16029e2f[value=0],org.example.model.SudokuField@3b2db389[value=0],org.example.model.SudokuField@45f1413c[value=0],org.example.model.SudokuField@1a139347[value=0],org.example.model.SudokuField@186295cc[value=0]}], org.example.model.SudokuRow@4fafd27e[row={org.example.model.SudokuField@1b28cff[value=4],org.example.model.SudokuField@73dbe25[value=5],org.example.model.SudokuField@bfd97fb[value=6],org.example.model.SudokuField@6bfdaa7a[value=0],org.example.model.SudokuField@7e3d168e[value=0],org.example.model.SudokuField@149b53fa[value=0],org.example.model.SudokuField@73be4cdd[value=0],org.example.model.SudokuField@751686aa[value=0],org.example.model.SudokuField@638977e0[value=0]}], org.example.model.SudokuRow@6cd66f6a[row={org.example.model.SudokuField@2c1a8529[value=7],org.example.model.SudokuField@6d7865d6[value=8],org.example.model.SudokuField@45e639ee[value=9],org.example.model.SudokuField@77f03916[value=0],org.example.model.SudokuField@fbbd90c[value=0],org.example.model.SudokuField@21c34bf8[value=0],org.example.model.SudokuField@559e3f67[value=0],org.example.model.SudokuField@23d0944b[value=0],org.example.model.SudokuField@72f24a84[value=0]}], org.example.model.SudokuRow@d512c1[row={org.example.model.SudokuField@6d9428f3[value=0],org.example.model.SudokuField@4ac19bc6[value=0],org.example.model.SudokuField@2a075e70[value=0],org.example.model.SudokuField@492c9892[value=0],org.example.model.SudokuField@533e2f4[value=0],org.example.model.SudokuField@436a563f[value=0],org.example.model.SudokuField@538e74fc[value=0],org.example.model.SudokuField@7ecb9e17[value=0],org.example.model.SudokuField@6475e778[value=0]}], org.example.model.SudokuRow@578b2dec[row={org.example.model.SudokuField@55b62db8[value=0],org.example.model.SudokuField@772f3a3f[value=0],org.example.model.SudokuField@3caa4d85[value=0],org.example.model.SudokuField@356fa0d1[value=0],org.example.model.SudokuField@51508029[value=0],org.example.model.SudokuField@5f20b6fe[value=0],org.example.model.SudokuField@31880efa[value=0],org.example.model.SudokuField@79295932[value=0],org.example.model.SudokuField@2cadcff6[value=0]}], org.example.model.SudokuRow@66863941[row={org.example.model.SudokuField@7ee2423[value=0],org.example.model.SudokuField@343d1d25[value=0],org.example.model.SudokuField@762da62b[value=0],org.example.model.SudokuField@e5c5e6[value=0],org.example.model.SudokuField@76dc36e5[value=0],org.example.model.SudokuField@2a54c92e[value=0],org.example.model.SudokuField@31533eb1[value=0],org.example.model.SudokuField@1fb71788[value=0],org.example.model.SudokuField@8cb7185[value=0]}], org.example.model.SudokuRow@39f4a7c4[row={org.example.model.SudokuField@2c54c497[value=0],org.example.model.SudokuField@b788dc2[value=0],org.example.model.SudokuField@58ec8271[value=0],org.example.model.SudokuField@a44effb[value=0],org.example.model.SudokuField@3ee258[value=0],org.example.model.SudokuField@4f676900[value=0],org.example.model.SudokuField@73a49597[value=0],org.example.model.SudokuField@5eb2972f[value=0],org.example.model.SudokuField@29699283[value=0]}], org.example.model.SudokuRow@111fe921[row={org.example.model.SudokuField@a6dffdb[value=0],org.example.model.SudokuField@40ac0a56[value=0],org.example.model.SudokuField@25b4754a[value=0],org.example.model.SudokuField@6ec3a4c2[value=0],org.example.model.SudokuField@bb50de6[value=0],org.example.model.SudokuField@2b6b487c[value=0],org.example.model.SudokuField@2d73767e[value=0],org.example.model.SudokuField@5e6522a6[value=0],org.example.model.SudokuField@7d1cdeb1[value=0]}], org.example.model.SudokuRow@1ff542a3[row={org.example.model.SudokuField@3a3316b6[value=0],org.example.model.SudokuField@4db46344[value=0],org.example.model.SudokuField@56c6d515[value=0],org.example.model.SudokuField@702b656a[value=0],org.example.model.SudokuField@528f5b7f[value=0],org.example.model.SudokuField@3ccfac29[value=0],org.example.model.SudokuField@5c41b8d8[value=0],org.example.model.SudokuField@77ea960f[value=0],org.example.model.SudokuField@5f166f2e[value=0]}]],columns=[org.example.model.SudokuColumn@48ee3c2d[column={org.example.model.SudokuField@71d99732[value=1],org.example.model.SudokuField@1b28cff[value=4],org.example.model.SudokuField@2c1a8529[value=7],org.example.model.SudokuField@6d9428f3[value=0],org.example.model.SudokuField@55b62db8[value=0],org.example.model.SudokuField@7ee2423[value=0],org.example.model.SudokuField@2c54c497[value=0],org.example.model.SudokuField@a6dffdb[value=0],org.example.model.SudokuField@3a3316b6[value=0]}], org.example.model.SudokuColumn@54387873[column={org.example.model.SudokuField@4eac65db[value=2],org.example.model.SudokuField@73dbe25[value=5],org.example.model.SudokuField@6d7865d6[value=8],org.example.model.SudokuField@4ac19bc6[value=0],org.example.model.SudokuField@772f3a3f[value=0],org.example.model.SudokuField@343d1d25[value=0],org.example.model.SudokuField@b788dc2[value=0],org.example.model.SudokuField@40ac0a56[value=0],org.example.model.SudokuField@4db46344[value=0]}], org.example.model.SudokuColumn@3a80c534[column={org.example.model.SudokuField@dde6f87[value=3],org.example.model.SudokuField@bfd97fb[value=6],org.example.model.SudokuField@45e639ee[value=9],org.example.model.SudokuField@2a075e70[value=0],org.example.model.SudokuField@3caa4d85[value=0],org.example.model.SudokuField@762da62b[value=0],org.example.model.SudokuField@58ec8271[value=0],org.example.model.SudokuField@25b4754a[value=0],org.example.model.SudokuField@56c6d515[value=0]}], org.example.model.SudokuColumn@fd5689d[column={org.example.model.SudokuField@7884f722[value=0],org.example.model.SudokuField@6bfdaa7a[value=0],org.example.model.SudokuField@77f03916[value=0],org.example.model.SudokuField@492c9892[value=0],org.example.model.SudokuField@356fa0d1[value=0],org.example.model.SudokuField@e5c5e6[value=0],org.example.model.SudokuField@a44effb[value=0],org.example.model.SudokuField@6ec3a4c2[value=0],org.example.model.SudokuField@702b656a[value=0]}], org.example.model.SudokuColumn@36e3321e[column={org.example.model.SudokuField@16029e2f[value=0],org.example.model.SudokuField@7e3d168e[value=0],org.example.model.SudokuField@fbbd90c[value=0],org.example.model.SudokuField@533e2f4[value=0],org.example.model.SudokuField@51508029[value=0],org.example.model.SudokuField@76dc36e5[value=0],org.example.model.SudokuField@3ee258[value=0],org.example.model.SudokuField@bb50de6[value=0],org.example.model.SudokuField@528f5b7f[value=0]}], org.example.model.SudokuColumn@218f2f51[column={org.example.model.SudokuField@3b2db389[value=0],org.example.model.SudokuField@149b53fa[value=0],org.example.model.SudokuField@21c34bf8[value=0],org.example.model.SudokuField@436a563f[value=0],org.example.model.SudokuField@5f20b6fe[value=0],org.example.model.SudokuField@2a54c92e[value=0],org.example.model.SudokuField@4f676900[value=0],org.example.model.SudokuField@2b6b487c[value=0],org.example.model.SudokuField@3ccfac29[value=0]}], org.example.model.SudokuColumn@1d9af731[column={org.example.model.SudokuField@45f1413c[value=0],org.example.model.SudokuField@73be4cdd[value=0],org.example.model.SudokuField@559e3f67[value=0],org.example.model.SudokuField@538e74fc[value=0],org.example.model.SudokuField@31880efa[value=0],org.example.model.SudokuField@31533eb1[value=0],org.example.model.SudokuField@73a49597[value=0],org.example.model.SudokuField@2d73767e[value=0],org.example.model.SudokuField@5c41b8d8[value=0]}], org.example.model.SudokuColumn@39afe59f[column={org.example.model.SudokuField@1a139347[value=0],org.example.model.SudokuField@751686aa[value=0],org.example.model.SudokuField@23d0944b[value=0],org.example.model.SudokuField@7ecb9e17[value=0],org.example.model.SudokuField@79295932[value=0],org.example.model.SudokuField@1fb71788[value=0],org.example.model.SudokuField@5eb2972f[value=0],org.example.model.SudokuField@5e6522a6[value=0],org.example.model.SudokuField@77ea960f[value=0]}], org.example.model.SudokuColumn@16f34376[column={org.example.model.SudokuField@186295cc[value=0],org.example.model.SudokuField@638977e0[value=0],org.example.model.SudokuField@72f24a84[value=0],org.example.model.SudokuField@6475e778[value=0],org.example.model.SudokuField@2cadcff6[value=0],org.example.model.SudokuField@8cb7185[value=0],org.example.model.SudokuField@29699283[value=0],org.example.model.SudokuField@7d1cdeb1[value=0],org.example.model.SudokuField@5f166f2e[value=0]}]],boxes=[org.example.model.SudokuBox@4ede035e[box={org.example.model.SudokuField@71d99732[value=1],org.example.model.SudokuField@4eac65db[value=2],org.example.model.SudokuField@dde6f87[value=3],org.example.model.SudokuField@1b28cff[value=4],org.example.model.SudokuField@73dbe25[value=5],org.example.model.SudokuField@bfd97fb[value=6],org.example.model.SudokuField@2c1a8529[value=7],org.example.model.SudokuField@6d7865d6[value=8],org.example.model.SudokuField@45e639ee[value=9]}], org.example.model.SudokuBox@43756cb[box={org.example.model.SudokuField@7884f722[value=0],org.example.model.SudokuField@16029e2f[value=0],org.example.model.SudokuField@3b2db389[value=0],org.example.model.SudokuField@6bfdaa7a[value=0],org.example.model.SudokuField@7e3d168e[value=0],org.example.model.SudokuField@149b53fa[value=0],org.example.model.SudokuField@77f03916[value=0],org.example.model.SudokuField@fbbd90c[value=0],org.example.model.SudokuField@21c34bf8[value=0]}], org.example.model.SudokuBox@4272d8cf[box={org.example.model.SudokuField@45f1413c[value=0],org.example.model.SudokuField@1a139347[value=0],org.example.model.SudokuField@186295cc[value=0],org.example.model.SudokuField@73be4cdd[value=0],org.example.model.SudokuField@751686aa[value=0],org.example.model.SudokuField@638977e0[value=0],org.example.model.SudokuField@559e3f67[value=0],org.example.model.SudokuField@23d0944b[value=0],org.example.model.SudokuField@72f24a84[value=0]}], org.example.model.SudokuBox@4e96cb04[box={org.example.model.SudokuField@6d9428f3[value=0],org.example.model.SudokuField@4ac19bc6[value=0],org.example.model.SudokuField@2a075e70[value=0],org.example.model.SudokuField@55b62db8[value=0],org.example.model.SudokuField@772f3a3f[value=0],org.example.model.SudokuField@3caa4d85[value=0],org.example.model.SudokuField@7ee2423[value=0],org.example.model.SudokuField@343d1d25[value=0],org.example.model.SudokuField@762da62b[value=0]}], org.example.model.SudokuBox@70ecf57b[box={org.example.model.SudokuField@492c9892[value=0],org.example.model.SudokuField@533e2f4[value=0],org.example.model.SudokuField@436a563f[value=0],org.example.model.SudokuField@356fa0d1[value=0],org.example.model.SudokuField@51508029[value=0],org.example.model.SudokuField@5f20b6fe[value=0],org.example.model.SudokuField@e5c5e6[value=0],org.example.model.SudokuField@76dc36e5[value=0],org.example.model.SudokuField@2a54c92e[value=0]}], org.example.model.SudokuBox@4e5364a3[box={org.example.model.SudokuField@538e74fc[value=0],org.example.model.SudokuField@7ecb9e17[value=0],org.example.model.SudokuField@6475e778[value=0],org.example.model.SudokuField@31880efa[value=0],org.example.model.SudokuField@79295932[value=0],org.example.model.SudokuField@2cadcff6[value=0],org.example.model.SudokuField@31533eb1[value=0],org.example.model.SudokuField@1fb71788[value=0],org.example.model.SudokuField@8cb7185[value=0]}], org.example.model.SudokuBox@1a336906[box={org.example.model.SudokuField@2c54c497[value=0],org.example.model.SudokuField@b788dc2[value=0],org.example.model.SudokuField@58ec8271[value=0],org.example.model.SudokuField@a6dffdb[value=0],org.example.model.SudokuField@40ac0a56[value=0],org.example.model.SudokuField@25b4754a[value=0],org.example.model.SudokuField@3a3316b6[value=0],org.example.model.SudokuField@4db46344[value=0],org.example.model.SudokuField@56c6d515[value=0]}], org.example.model.SudokuBox@62054faf[box={org.example.model.SudokuField@a44effb[value=0],org.example.model.SudokuField@3ee258[value=0],org.example.model.SudokuField@4f676900[value=0],org.example.model.SudokuField@6ec3a4c2[value=0],org.example.model.SudokuField@bb50de6[value=0],org.example.model.SudokuField@2b6b487c[value=0],org.example.model.SudokuField@702b656a[value=0],org.example.model.SudokuField@528f5b7f[value=0],org.example.model.SudokuField@3ccfac29[value=0]}], org.example.model.SudokuBox@75d539b9[box={org.example.model.SudokuField@73a49597[value=0],org.example.model.SudokuField@5eb2972f[value=0],org.example.model.SudokuField@29699283[value=0],org.example.model.SudokuField@2d73767e[value=0],org.example.model.SudokuField@5e6522a6[value=0],org.example.model.SudokuField@7d1cdeb1[value=0],org.example.model.SudokuField@5c41b8d8[value=0],org.example.model.SudokuField@77ea960f[value=0],org.example.model.SudokuField@5f166f2e[value=0]}]]]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 245831500
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n2 8 3 6 5 1 4 7 9 \n7 6 4 8 2 9 5 3 1 \n1 9 5 3 4 7 2 6 8 \n6 1 8 2 7 5 9 4 3 \n9 4 7 1 3 8 6 5 2 \n5 3 2 4 9 6 1 8 7 \n4 2 1 7 6 3 8 9 5 \n3 5 6 9 8 2 7 1 4 \n8 7 9 5 1 4 3 2 6 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 247829400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 247829400
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 2 3 0 0 0 0 0 0 \n4 5 6 0 0 0 0 0 0 \n7 8 9 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n0 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 258357100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 0 0 0 0 0 0 0 0 \n2 0 0 0 0 0 0 0 0 \n3 0 0 0 0 0 0 0 0 \n4 0 0 0 0 0 0 0 0 \n5 0 0 0 0 0 0 0 0 \n6 0 0 0 0 0 0 0 0 \n7 0 0 0 0 0 0 0 0 \n8 0 0 0 0 0 0 0 0 \n9 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 258357100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.BacktrackingSudokuSolver",
+  "message" : "Board looks like that right now:\n1 0 0 0 0 0 0 0 0 \n2 0 0 0 0 0 0 0 0 \n3 0 0 0 0 0 0 0 0 \n4 0 0 0 0 0 0 0 0 \n5 0 0 0 0 0 0 0 0 \n6 0 0 0 0 0 0 0 0 \n7 0 0 0 0 0 0 0 0 \n8 0 0 0 0 0 0 0 0 \n9 0 0 0 0 0 0 0 0 \n",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 266944800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoxTest",
+  "message" : "Box1 toString: org.example.model.SudokuBox@20f63ddc[box={org.example.model.SudokuField@210c1b9d[value=1],org.example.model.SudokuField@69bc4024[value=2],org.example.model.SudokuField@3578a45b[value=3],org.example.model.SudokuField@24f177f5[value=4],org.example.model.SudokuField@65e05005[value=5],org.example.model.SudokuField@6ed691fd[value=6],org.example.model.SudokuField@1efcba00[value=7],org.example.model.SudokuField@311d28f5[value=8],org.example.model.SudokuField@569a26ab[value=9]}]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 267945300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuBoxTest",
+  "message" : "Box2 toString: org.example.model.SudokuBox@c190cfc[box={org.example.model.SudokuField@77ce8bc5[value=1],org.example.model.SudokuField@2fcc5f49[value=2],org.example.model.SudokuField@28e48b65[value=3],org.example.model.SudokuField@6cde0c69[value=4],org.example.model.SudokuField@6f4d2294[value=5],org.example.model.SudokuField@22361e23[value=6],org.example.model.SudokuField@2e0516a3[value=7],org.example.model.SudokuField@32a4ea4e[value=8],org.example.model.SudokuField@347b370c[value=9]}]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 290006800
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuColumnTest",
+  "message" : "Col1 toString: org.example.model.SudokuColumn@20184ade[column={org.example.model.SudokuField@35fb3209[value=1],org.example.model.SudokuField@5855b0ed[value=2],org.example.model.SudokuField@92fd091[value=3],org.example.model.SudokuField@6b0325d0[value=4],org.example.model.SudokuField@70439c3[value=5],org.example.model.SudokuField@72a33316[value=6],org.example.model.SudokuField@57fce8b[value=7],org.example.model.SudokuField@77204651[value=8],org.example.model.SudokuField@51cca357[value=9]}]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 291005200
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuColumnTest",
+  "message" : "Col2 toString: org.example.model.SudokuColumn@3a9c11fb[column={org.example.model.SudokuField@416c8bb5[value=1],org.example.model.SudokuField@340b4f07[value=2],org.example.model.SudokuField@e994ca[value=3],org.example.model.SudokuField@5a205ee5[value=4],org.example.model.SudokuField@7fb44737[value=5],org.example.model.SudokuField@11295cb1[value=6],org.example.model.SudokuField@5daad59a[value=7],org.example.model.SudokuField@5256fbc[value=8],org.example.model.SudokuField@58f50dd0[value=9]}]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 313573100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Test1 toString: org.example.model.SudokuField@3620eab[value=1]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 314570100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Test2 toString: org.example.model.SudokuField@8ef1d58[value=1]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 323087200
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Listener: java.beans.PropertyChangeEvent[propertyName=fieldValue; oldValue=0; newValue=1; propagationId=null; source=org.example.model.SudokuField@56f2c9e8[value=1]]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 324100300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuFieldTest",
+  "message" : "Listener: java.beans.PropertyChangeEvent[propertyName=fieldValue; oldValue=1; newValue=2; propagationId=null; source=org.example.model.SudokuField@56f2c9e8[value=2]]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 334621100
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuRowTest",
+  "message" : "Row 1 toString: org.example.model.SudokuRow@350342e0[row={org.example.model.SudokuField@5d297d4d[value=1],org.example.model.SudokuField@1dd44289[value=2],org.example.model.SudokuField@6cc56b32[value=3],org.example.model.SudokuField@43fe2008[value=4],org.example.model.SudokuField@552bee2f[value=5],org.example.model.SudokuField@6a543e09[value=6],org.example.model.SudokuField@2d0f548a[value=7],org.example.model.SudokuField@1fc3df43[value=8],org.example.model.SudokuField@15130002[value=9]}]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
+{
+  "instant" : {
+    "epochSecond" : 1736714272,
+    "nanoOfSecond" : 335622300
+  },
+  "thread" : "main",
+  "level" : "INFO",
+  "loggerName" : "org.example.model.SudokuRowTest",
+  "message" : "Row 2 toString: org.example.model.SudokuRow@5e7cd0df[row={org.example.model.SudokuField@900649e[value=1],org.example.model.SudokuField@8b89b3a[value=2],org.example.model.SudokuField@526893f[value=3],org.example.model.SudokuField@3de45b6c[value=4],org.example.model.SudokuField@37caecda[value=5],org.example.model.SudokuField@7be7c052[value=6],org.example.model.SudokuField@4ab9d160[value=7],org.example.model.SudokuField@5599dc60[value=8],org.example.model.SudokuField@35554635[value=9]}]",
+  "endOfBatch" : false,
+  "loggerFqcn" : "org.apache.logging.slf4j.Log4jLogger",
+  "threadId" : 1,
+  "threadPriority" : 5
+}
